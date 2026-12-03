@@ -1,0 +1,4741 @@
+[
+  {
+    "id": "01-01",
+    "day": 1,
+    "kanji": "一",
+    "reading": "いち",
+    "meaning": "satu"
+  },
+  {
+    "id": "01-02",
+    "day": 1,
+    "kanji": "二",
+    "reading": "に",
+    "meaning": "dua"
+  },
+  {
+    "id": "01-03",
+    "day": 1,
+    "kanji": "三",
+    "reading": "さん",
+    "meaning": "tiga"
+  },
+  {
+    "id": "01-04",
+    "day": 1,
+    "kanji": "四",
+    "reading": "よん",
+    "meaning": "empat"
+  },
+  {
+    "id": "01-05",
+    "day": 1,
+    "kanji": "五",
+    "reading": "ご",
+    "meaning": "lima"
+  },
+  {
+    "id": "01-06",
+    "day": 1,
+    "kanji": "六",
+    "reading": "ろく",
+    "meaning": "enam"
+  },
+  {
+    "id": "01-07",
+    "day": 1,
+    "kanji": "七",
+    "reading": "なな、しち",
+    "meaning": "tujuh"
+  },
+  {
+    "id": "01-08",
+    "day": 1,
+    "kanji": "八",
+    "reading": "はち",
+    "meaning": "delapan"
+  },
+  {
+    "id": "01-09",
+    "day": 1,
+    "kanji": "九",
+    "reading": "きゅう、く",
+    "meaning": "sembilan"
+  },
+  {
+    "id": "01-10",
+    "day": 1,
+    "kanji": "十",
+    "reading": "じゅう",
+    "meaning": "sepuluh"
+  },
+  {
+    "id": "01-11",
+    "day": 1,
+    "kanji": "百",
+    "reading": "ひゃく",
+    "meaning": "ratusan"
+  },
+  {
+    "id": "01-12",
+    "day": 1,
+    "kanji": "千",
+    "reading": "せん",
+    "meaning": "ribuan"
+  },
+  {
+    "id": "01-13",
+    "day": 1,
+    "kanji": "万",
+    "reading": "まん",
+    "meaning": "puluhan ribu"
+  },
+  {
+    "id": "01-14",
+    "day": 1,
+    "kanji": "円",
+    "reading": "えん",
+    "meaning": "yen"
+  },
+  {
+    "id": "01-15",
+    "day": 1,
+    "kanji": "何枚",
+    "reading": "なんまい",
+    "meaning": "berapa lembar?"
+  },
+  {
+    "id": "01-16",
+    "day": 1,
+    "kanji": "何人",
+    "reading": "なんにん",
+    "meaning": "berapa orang?"
+  },
+  {
+    "id": "01-17",
+    "day": 1,
+    "kanji": "一人",
+    "reading": "ひとり",
+    "meaning": "satu orang"
+  },
+  {
+    "id": "01-18",
+    "day": 1,
+    "kanji": "二人",
+    "reading": "ふたり",
+    "meaning": "dua orang"
+  },
+  {
+    "id": "01-19",
+    "day": 1,
+    "kanji": "一つ",
+    "reading": "ひとつ",
+    "meaning": "1 buah"
+  },
+  {
+    "id": "01-20",
+    "day": 1,
+    "kanji": "二つ",
+    "reading": "ふたつ",
+    "meaning": "2 buah"
+  },
+  {
+    "id": "01-21",
+    "day": 1,
+    "kanji": "上",
+    "reading": "うえ",
+    "meaning": "atas"
+  },
+  {
+    "id": "01-22",
+    "day": 1,
+    "kanji": "下",
+    "reading": "した",
+    "meaning": "bawah"
+  },
+  {
+    "id": "01-23",
+    "day": 1,
+    "kanji": "前",
+    "reading": "まえ",
+    "meaning": "depan"
+  },
+  {
+    "id": "01-24",
+    "day": 1,
+    "kanji": "後ろ",
+    "reading": "うしろ",
+    "meaning": "belakang"
+  },
+  {
+    "id": "01-25",
+    "day": 1,
+    "kanji": "右",
+    "reading": "みぎ",
+    "meaning": "kanan"
+  },
+  {
+    "id": "01-26",
+    "day": 1,
+    "kanji": "左",
+    "reading": "ひだり",
+    "meaning": "kiri"
+  },
+  {
+    "id": "01-27",
+    "day": 1,
+    "kanji": "中",
+    "reading": "なか",
+    "meaning": "dalam"
+  },
+  {
+    "id": "01-28",
+    "day": 1,
+    "kanji": "外",
+    "reading": "そと",
+    "meaning": "luar"
+  },
+  {
+    "id": "01-29",
+    "day": 1,
+    "kanji": "隣",
+    "reading": "となり",
+    "meaning": "sebelah"
+  },
+  {
+    "id": "01-30",
+    "day": 1,
+    "kanji": "間",
+    "reading": "あいだ",
+    "meaning": "di antara"
+  },
+  {
+    "id": "02-01",
+    "day": 2,
+    "kanji": "分",
+    "reading": "ふん、ぷん",
+    "meaning": "satuan menit"
+  },
+  {
+    "id": "02-02",
+    "day": 2,
+    "kanji": "時",
+    "reading": "じ",
+    "meaning": "satuan jam"
+  },
+  {
+    "id": "02-03",
+    "day": 2,
+    "kanji": "半",
+    "reading": "はん",
+    "meaning": "separuh"
+  },
+  {
+    "id": "02-04",
+    "day": 2,
+    "kanji": "今",
+    "reading": "いま",
+    "meaning": "sekarang"
+  },
+  {
+    "id": "02-05",
+    "day": 2,
+    "kanji": "時間",
+    "reading": "じかん",
+    "meaning": "waktu"
+  },
+  {
+    "id": "02-06",
+    "day": 2,
+    "kanji": "午前",
+    "reading": "ごぜん",
+    "meaning": "pagi (AM) iam"
+  },
+  {
+    "id": "02-07",
+    "day": 2,
+    "kanji": "午後",
+    "reading": "ごご",
+    "meaning": "siang/ sore/ malam (PM) jam"
+  },
+  {
+    "id": "02-08",
+    "day": 2,
+    "kanji": "日曜日",
+    "reading": "にちようび",
+    "meaning": "Minggu"
+  },
+  {
+    "id": "02-09",
+    "day": 2,
+    "kanji": "月曜日",
+    "reading": "げつようび",
+    "meaning": "Senin"
+  },
+  {
+    "id": "02-10",
+    "day": 2,
+    "kanji": "火曜日",
+    "reading": "かようび",
+    "meaning": "Selasa"
+  },
+  {
+    "id": "02-11",
+    "day": 2,
+    "kanji": "水曜日",
+    "reading": "すいようび",
+    "meaning": "Rabu"
+  },
+  {
+    "id": "02-12",
+    "day": 2,
+    "kanji": "木曜日",
+    "reading": "もくようび",
+    "meaning": "Kamis"
+  },
+  {
+    "id": "02-13",
+    "day": 2,
+    "kanji": "金曜日",
+    "reading": "きんようび",
+    "meaning": "Jumat"
+  },
+  {
+    "id": "02-14",
+    "day": 2,
+    "kanji": "土曜日",
+    "reading": "どようび",
+    "meaning": "Sabtu"
+  },
+  {
+    "id": "02-15",
+    "day": 2,
+    "kanji": "一日",
+    "reading": "ついたち",
+    "meaning": "tanggal 1"
+  },
+  {
+    "id": "02-16",
+    "day": 2,
+    "kanji": "二日",
+    "reading": "ふつか",
+    "meaning": "tanggal 2"
+  },
+  {
+    "id": "02-17",
+    "day": 2,
+    "kanji": "三日",
+    "reading": "みっか",
+    "meaning": "tanggal 3"
+  },
+  {
+    "id": "02-18",
+    "day": 2,
+    "kanji": "四日",
+    "reading": "よっか",
+    "meaning": "tanggal 4"
+  },
+  {
+    "id": "02-19",
+    "day": 2,
+    "kanji": "五日",
+    "reading": "いつか",
+    "meaning": "tanggal 5"
+  },
+  {
+    "id": "02-20",
+    "day": 2,
+    "kanji": "六日",
+    "reading": "むいか",
+    "meaning": "tanggal 6"
+  },
+  {
+    "id": "02-21",
+    "day": 2,
+    "kanji": "七日",
+    "reading": "なのか",
+    "meaning": "tanggal 7"
+  },
+  {
+    "id": "02-22",
+    "day": 2,
+    "kanji": "八日",
+    "reading": "ようか",
+    "meaning": "tanggal 8"
+  },
+  {
+    "id": "02-23",
+    "day": 2,
+    "kanji": "九日",
+    "reading": "ここのか",
+    "meaning": "tanggal 9"
+  },
+  {
+    "id": "02-24",
+    "day": 2,
+    "kanji": "十日",
+    "reading": "とおか",
+    "meaning": "tanggal 10"
+  },
+  {
+    "id": "02-25",
+    "day": 2,
+    "kanji": "何日",
+    "reading": "なんにち",
+    "meaning": "tanggal berapa?"
+  },
+  {
+    "id": "02-26",
+    "day": 2,
+    "kanji": "十一日",
+    "reading": "じゅういちにち",
+    "meaning": "tanggal 11"
+  },
+  {
+    "id": "02-27",
+    "day": 2,
+    "kanji": "十四日",
+    "reading": "じゅうよっか",
+    "meaning": "tanggal 14"
+  },
+  {
+    "id": "02-28",
+    "day": 2,
+    "kanji": "二十日",
+    "reading": "はつか",
+    "meaning": "tanggal 20"
+  },
+  {
+    "id": "02-29",
+    "day": 2,
+    "kanji": "二十一日",
+    "reading": "にじゅういちにち",
+    "meaning": "tanggal 21"
+  },
+  {
+    "id": "02-30",
+    "day": 2,
+    "kanji": "休みの日",
+    "reading": "やすみのひ",
+    "meaning": "hari Iibur"
+  },
+  {
+    "id": "02-31",
+    "day": 2,
+    "kanji": "何月",
+    "reading": "なんがつ",
+    "meaning": "bulan berapa?"
+  },
+  {
+    "id": "02-32",
+    "day": 2,
+    "kanji": "一月",
+    "reading": "いちがつ",
+    "meaning": "Januari"
+  },
+  {
+    "id": "02-33",
+    "day": 2,
+    "kanji": "四月",
+    "reading": "しがつ",
+    "meaning": "April"
+  },
+  {
+    "id": "02-34",
+    "day": 2,
+    "kanji": "九月",
+    "reading": "くがつ",
+    "meaning": "September"
+  },
+  {
+    "id": "02-35",
+    "day": 2,
+    "kanji": "2020年",
+    "reading": "にせんにじゅうねん",
+    "meaning": "tahun 2020"
+  },
+  {
+    "id": "02-36",
+    "day": 2,
+    "kanji": "一週間",
+    "reading": "いっしゅうかん",
+    "meaning": "selama 1 minggu"
+  },
+  {
+    "id": "02-37",
+    "day": 2,
+    "kanji": "二週間",
+    "reading": "にしゅうかん",
+    "meaning": "selama 2 minggu"
+  },
+  {
+    "id": "02-38",
+    "day": 2,
+    "kanji": "一か月",
+    "reading": "いっかげつ",
+    "meaning": "selama 1 bulan"
+  },
+  {
+    "id": "02-39",
+    "day": 2,
+    "kanji": "二か月",
+    "reading": "にかげつ",
+    "meaning": "selama 2 bulan"
+  },
+  {
+    "id": "02-40",
+    "day": 2,
+    "kanji": "誕生日",
+    "reading": "たんじょうび",
+    "meaning": "hari ulang tahun"
+  },
+  {
+    "id": "03-01",
+    "day": 3,
+    "kanji": "明日",
+    "reading": "あした",
+    "meaning": "besok"
+  },
+  {
+    "id": "03-02",
+    "day": 3,
+    "kanji": "来月",
+    "reading": "らいげつ",
+    "meaning": "bulan depan"
+  },
+  {
+    "id": "03-03",
+    "day": 3,
+    "kanji": "今月",
+    "reading": "こんげつ",
+    "meaning": "bulan ini"
+  },
+  {
+    "id": "03-04",
+    "day": 3,
+    "kanji": "先月",
+    "reading": "せんげつ",
+    "meaning": "bulan lalu"
+  },
+  {
+    "id": "03-05",
+    "day": 3,
+    "kanji": "今日",
+    "reading": "きょう",
+    "meaning": "hari ini"
+  },
+  {
+    "id": "03-06",
+    "day": 3,
+    "kanji": "昨日",
+    "reading": "きのう",
+    "meaning": "kemarin"
+  },
+  {
+    "id": "03-07",
+    "day": 3,
+    "kanji": "夜",
+    "reading": "よる",
+    "meaning": "malam"
+  },
+  {
+    "id": "03-08",
+    "day": 3,
+    "kanji": "今晩",
+    "reading": "こんばん",
+    "meaning": "malam ini"
+  },
+  {
+    "id": "03-09",
+    "day": 3,
+    "kanji": "来週",
+    "reading": "らいしゅう",
+    "meaning": "minggu depan"
+  },
+  {
+    "id": "03-10",
+    "day": 3,
+    "kanji": "今週",
+    "reading": "こんしゅう",
+    "meaning": "minggu ini"
+  },
+  {
+    "id": "03-11",
+    "day": 3,
+    "kanji": "先週",
+    "reading": "せんしゅう",
+    "meaning": "minggu lalu"
+  },
+  {
+    "id": "03-12",
+    "day": 3,
+    "kanji": "朝",
+    "reading": "あさ",
+    "meaning": "pagi"
+  },
+  {
+    "id": "03-13",
+    "day": 3,
+    "kanji": "毎日",
+    "reading": "まいにち",
+    "meaning": "setiap hari"
+  },
+  {
+    "id": "03-14",
+    "day": 3,
+    "kanji": "毎晩",
+    "reading": "まいばん",
+    "meaning": "setiap malam"
+  },
+  {
+    "id": "03-15",
+    "day": 3,
+    "kanji": "毎朝",
+    "reading": "まいあさ",
+    "meaning": "setiap pagi"
+  },
+  {
+    "id": "03-16",
+    "day": 3,
+    "kanji": "昼",
+    "reading": "ひる",
+    "meaning": "siang"
+  },
+  {
+    "id": "03-17",
+    "day": 3,
+    "kanji": "今朝",
+    "reading": "けさ",
+    "meaning": "tadi pagi"
+  },
+  {
+    "id": "03-18",
+    "day": 3,
+    "kanji": "来年",
+    "reading": "らいねん",
+    "meaning": "tahun depan"
+  },
+  {
+    "id": "03-19",
+    "day": 3,
+    "kanji": "今年",
+    "reading": "ことし",
+    "meaning": "tahun ini"
+  },
+  {
+    "id": "03-20",
+    "day": 3,
+    "kanji": "去年",
+    "reading": "きょねん",
+    "meaning": "tahun lalu"
+  },
+  {
+    "id": "04-01",
+    "day": 4,
+    "kanji": "多い",
+    "reading": "おおい",
+    "meaning": "banyak"
+  },
+  {
+    "id": "04-02",
+    "day": 4,
+    "kanji": "新しい",
+    "reading": "あたらしい",
+    "meaning": "baru"
+  },
+  {
+    "id": "04-03",
+    "day": 4,
+    "kanji": "大きい",
+    "reading": "おおきい",
+    "meaning": "besar"
+  },
+  {
+    "id": "04-04",
+    "day": 4,
+    "kanji": "青い",
+    "reading": "あおい",
+    "meaning": "biru"
+  },
+  {
+    "id": "04-05",
+    "day": 4,
+    "kanji": "近い",
+    "reading": "ちかい",
+    "meaning": "dekat"
+  },
+  {
+    "id": "04-06",
+    "day": 4,
+    "kanji": "黒い",
+    "reading": "くろい",
+    "meaning": "hitam"
+  },
+  {
+    "id": "04-07",
+    "day": 4,
+    "kanji": "小さい",
+    "reading": "ちいさい",
+    "meaning": "kecil"
+  },
+  {
+    "id": "04-08",
+    "day": 4,
+    "kanji": "強い",
+    "reading": "つよい",
+    "meaning": "kuat"
+  },
+  {
+    "id": "04-09",
+    "day": 4,
+    "kanji": "古い",
+    "reading": "ふるい",
+    "meaning": "lama, kuno"
+  },
+  {
+    "id": "04-10",
+    "day": 4,
+    "kanji": "広い",
+    "reading": "ひろい",
+    "meaning": "luas"
+  },
+  {
+    "id": "04-11",
+    "day": 4,
+    "kanji": "弱い",
+    "reading": "よわい",
+    "meaning": "lemah"
+  },
+  {
+    "id": "04-12",
+    "day": 4,
+    "kanji": "甘い",
+    "reading": "あまい",
+    "meaning": "manis"
+  },
+  {
+    "id": "04-13",
+    "day": 4,
+    "kanji": "眠い",
+    "reading": "ねむい",
+    "meaning": "mengantuk"
+  },
+  {
+    "id": "04-14",
+    "day": 4,
+    "kanji": "赤い",
+    "reading": "あかい",
+    "meaning": "merah"
+  },
+  {
+    "id": "04-15",
+    "day": 4,
+    "kanji": "安い",
+    "reading": "やすい",
+    "meaning": "murah"
+  },
+  {
+    "id": "04-16",
+    "day": 4,
+    "kanji": "長い",
+    "reading": "ながい",
+    "meaning": "panjang"
+  },
+  {
+    "id": "04-17",
+    "day": 4,
+    "kanji": "辛い",
+    "reading": "からい",
+    "meaning": "pedas"
+  },
+  {
+    "id": "04-18",
+    "day": 4,
+    "kanji": "短い",
+    "reading": "みじかい",
+    "meaning": "pendek"
+  },
+  {
+    "id": "04-19",
+    "day": 4,
+    "kanji": "白い",
+    "reading": "しろい",
+    "meaning": "putih"
+  },
+  {
+    "id": "04-20",
+    "day": 4,
+    "kanji": "少ない",
+    "reading": "すくない",
+    "meaning": "sedikit"
+  },
+  {
+    "id": "04-21",
+    "day": 4,
+    "kanji": "少し",
+    "reading": "すこし",
+    "meaning": "sedikit"
+  },
+  {
+    "id": "04-22",
+    "day": 4,
+    "kanji": "狭い",
+    "reading": "せまい",
+    "meaning": "sempit"
+  },
+  {
+    "id": "04-23",
+    "day": 4,
+    "kanji": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "sibuk"
+  },
+  {
+    "id": "04-24",
+    "day": 4,
+    "kanji": "難しい",
+    "reading": "むずかしい",
+    "meaning": "sulit"
+  },
+  {
+    "id": "04-25",
+    "day": 4,
+    "kanji": "高い",
+    "reading": "たかい",
+    "meaning": "tinggi, mahal"
+  },
+  {
+    "id": "05-01",
+    "day": 5,
+    "kanji": "上手",
+    "reading": "じょうず",
+    "meaning": "ahli (skill)"
+  },
+  {
+    "id": "05-02",
+    "day": 5,
+    "kanji": "危ない",
+    "reading": "あぶない",
+    "meaning": "bahaya"
+  },
+  {
+    "id": "05-03",
+    "day": 5,
+    "kanji": "嫌い",
+    "reading": "きらい",
+    "meaning": "benci"
+  },
+  {
+    "id": "05-04",
+    "day": 5,
+    "kanji": "重い",
+    "reading": "おもい",
+    "meaning": "berat"
+  },
+  {
+    "id": "05-05",
+    "day": 5,
+    "kanji": "大変",
+    "reading": "たいへん",
+    "meaning": "berat (untuk dilakukan)"
+  },
+  {
+    "id": "05-06",
+    "day": 5,
+    "kanji": "色々",
+    "reading": "いろいろ",
+    "meaning": "bermacam-macam"
+  },
+  {
+    "id": "05-07",
+    "day": 5,
+    "kanji": "速い",
+    "reading": "はやい",
+    "meaning": "cepat (berkaitan dengan kecepatan benda bergerak)"
+  },
+  {
+    "id": "05-08",
+    "day": 5,
+    "kanji": "早い",
+    "reading": "はやい",
+    "meaning": "cepat, lebih awal"
+  },
+  {
+    "id": "05-09",
+    "day": 5,
+    "kanji": "冷たい",
+    "reading": "つめたい",
+    "meaning": "dingin (untuk benda)"
+  },
+  {
+    "id": "05-10",
+    "day": 5,
+    "kanji": "寒い",
+    "reading": "さむい",
+    "meaning": "dingin (untuk udara)"
+  },
+  {
+    "id": "05-11",
+    "day": 5,
+    "kanji": "暖かい",
+    "reading": "あたたかい",
+    "meaning": "hangat"
+  },
+  {
+    "id": "05-12",
+    "day": 5,
+    "kanji": "遠い",
+    "reading": "とおい",
+    "meaning": "jauh"
+  },
+  {
+    "id": "05-13",
+    "day": 5,
+    "kanji": "悪い",
+    "reading": "わるい",
+    "meaning": "jelek, buruk"
+  },
+  {
+    "id": "05-14",
+    "day": 5,
+    "kanji": "遅い",
+    "reading": "おそい",
+    "meaning": "lamban, lama"
+  },
+  {
+    "id": "05-15",
+    "day": 5,
+    "kanji": "面白い",
+    "reading": "おもしろい",
+    "meaning": "menarik"
+  },
+  {
+    "id": "05-16",
+    "day": 5,
+    "kanji": "苦しい",
+    "reading": "くるしい",
+    "meaning": "menderita"
+  },
+  {
+    "id": "05-17",
+    "day": 5,
+    "kanji": "楽しい",
+    "reading": "たのしい",
+    "meaning": "menyenangkan"
+  },
+  {
+    "id": "05-18",
+    "day": 5,
+    "kanji": "若い",
+    "reading": "わかい",
+    "meaning": "muda"
+  },
+  {
+    "id": "05-19",
+    "day": 5,
+    "kanji": "易しい",
+    "reading": "やさしい",
+    "meaning": "mudah"
+  },
+  {
+    "id": "05-20",
+    "day": 5,
+    "kanji": "簡単",
+    "reading": "かんたん",
+    "meaning": "mudah, simpel"
+  },
+  {
+    "id": "05-21",
+    "day": 5,
+    "kanji": "暑い",
+    "reading": "あつい",
+    "meaning": "panas"
+  },
+  {
+    "id": "05-22",
+    "day": 5,
+    "kanji": "便利",
+    "reading": "べんり",
+    "meaning": "praktis"
+  },
+  {
+    "id": "05-23",
+    "day": 5,
+    "kanji": "親切",
+    "reading": "しんせつ",
+    "meaning": "ramah"
+  },
+  {
+    "id": "05-24",
+    "day": 5,
+    "kanji": "低い",
+    "reading": "ひくい",
+    "meaning": "rendah"
+  },
+  {
+    "id": "05-25",
+    "day": 5,
+    "kanji": "軽い",
+    "reading": "かるい",
+    "meaning": "ringan, enteng (berat benda)"
+  },
+  {
+    "id": "05-26",
+    "day": 5,
+    "kanji": "楽",
+    "reading": "らく",
+    "meaning": "ringan (untuk dilakukan)"
+  },
+  {
+    "id": "05-27",
+    "day": 5,
+    "kanji": "元気",
+    "reading": "げんき",
+    "meaning": "sehat, bersemangat"
+  },
+  {
+    "id": "05-28",
+    "day": 5,
+    "kanji": "涼しい",
+    "reading": "すずしい",
+    "meaning": "sejuk"
+  },
+  {
+    "id": "05-29",
+    "day": 5,
+    "kanji": "好き",
+    "reading": "すき",
+    "meaning": "suki"
+  },
+  {
+    "id": "05-30",
+    "day": 5,
+    "kanji": "厚い",
+    "reading": "あつい",
+    "meaning": "tebal"
+  },
+  {
+    "id": "05-31",
+    "day": 5,
+    "kanji": "静か",
+    "reading": "しずか",
+    "meaning": "tenang, sepi, pendiam"
+  },
+  {
+    "id": "05-32",
+    "day": 5,
+    "kanji": "明るい",
+    "reading": "あかるい",
+    "meaning": "terang, ceria"
+  },
+  {
+    "id": "05-33",
+    "day": 5,
+    "kanji": "有名",
+    "reading": "ゆうめい",
+    "meaning": "terkenal"
+  },
+  {
+    "id": "05-34",
+    "day": 5,
+    "kanji": "下手",
+    "reading": "へた",
+    "meaning": "tidak ahli (skill) tidak bisa"
+  },
+  {
+    "id": "05-35",
+    "day": 5,
+    "kanji": "不便",
+    "reading": "ふべん",
+    "meaning": "tidak praktis"
+  },
+  {
+    "id": "06-01",
+    "day": 6,
+    "kanji": "父",
+    "reading": "ちち",
+    "meaning": "ayah saya"
+  },
+  {
+    "id": "06-02",
+    "day": 6,
+    "kanji": "お父さん",
+    "reading": "おとうさん",
+    "meaning": "ayah (sapaan)"
+  },
+  {
+    "id": "06-03",
+    "day": 6,
+    "kanji": "母",
+    "reading": "はは",
+    "meaning": "ibu saya"
+  },
+  {
+    "id": "06-04",
+    "day": 6,
+    "kanji": "お母さん",
+    "reading": "おかあさん",
+    "meaning": "ibu (sapaan)"
+  },
+  {
+    "id": "06-05",
+    "day": 6,
+    "kanji": "兄",
+    "reading": "あに",
+    "meaning": "kakak laki-laki saya"
+  },
+  {
+    "id": "06-06",
+    "day": 6,
+    "kanji": "お兄さん",
+    "reading": "おにいさん",
+    "meaning": "kakak laki-laki (sapaan)"
+  },
+  {
+    "id": "06-07",
+    "day": 6,
+    "kanji": "姉",
+    "reading": "あね",
+    "meaning": "kakak perempuan saya"
+  },
+  {
+    "id": "06-08",
+    "day": 6,
+    "kanji": "お姉さん",
+    "reading": "おねえさん",
+    "meaning": "kakak perempuan (sapaan)"
+  },
+  {
+    "id": "06-09",
+    "day": 6,
+    "kanji": "弟",
+    "reading": "おとうと",
+    "meaning": "adik laki-laki saya"
+  },
+  {
+    "id": "06-10",
+    "day": 6,
+    "kanji": "弟さん",
+    "reading": "おとうとさん",
+    "meaning": "adik laki-laki orang lain"
+  },
+  {
+    "id": "06-11",
+    "day": 6,
+    "kanji": "妹",
+    "reading": "いもうと",
+    "meaning": "adik perempuan saya"
+  },
+  {
+    "id": "06-12",
+    "day": 6,
+    "kanji": "妹さん",
+    "reading": "いもうとさん",
+    "meaning": "adik perempuan orang lain"
+  },
+  {
+    "id": "06-13",
+    "day": 6,
+    "kanji": "何人",
+    "reading": "なんにん",
+    "meaning": "berapa orang?"
+  },
+  {
+    "id": "06-14",
+    "day": 6,
+    "kanji": "ご主人",
+    "reading": "ごしゅじん",
+    "meaning": "suami orang lain"
+  },
+  {
+    "id": "06-15",
+    "day": 6,
+    "kanji": "奥さん",
+    "reading": "おくさん",
+    "meaning": "istri orang lain"
+  },
+  {
+    "id": "06-16",
+    "day": 6,
+    "kanji": "夫",
+    "reading": "おっと",
+    "meaning": "suami saya"
+  },
+  {
+    "id": "06-17",
+    "day": 6,
+    "kanji": "妻",
+    "reading": "つま",
+    "meaning": "istri saya"
+  },
+  {
+    "id": "06-18",
+    "day": 6,
+    "kanji": "家族",
+    "reading": "かぞく",
+    "meaning": "keluarga"
+  },
+  {
+    "id": "06-19",
+    "day": 6,
+    "kanji": "両親",
+    "reading": "りょうしん",
+    "meaning": "kedua orang tua"
+  },
+  {
+    "id": "06-20",
+    "day": 6,
+    "kanji": "兄弟",
+    "reading": "きょうだい",
+    "meaning": "saudara kandung"
+  },
+  {
+    "id": "06-21",
+    "day": 6,
+    "kanji": "住所",
+    "reading": "じゅうしょ",
+    "meaning": "alamat rumah"
+  },
+  {
+    "id": "06-22",
+    "day": 6,
+    "kanji": "台所",
+    "reading": "だいどころ",
+    "meaning": "dapur"
+  },
+  {
+    "id": "06-23",
+    "day": 6,
+    "kanji": "居間",
+    "reading": "いま",
+    "meaning": "ruang keluarga"
+  },
+  {
+    "id": "06-24",
+    "day": 6,
+    "kanji": "部屋",
+    "reading": "へや",
+    "meaning": "kamar"
+  },
+  {
+    "id": "06-25",
+    "day": 6,
+    "kanji": "お風呂",
+    "reading": "おふろ",
+    "meaning": "bak mandi"
+  },
+  {
+    "id": "06-26",
+    "day": 6,
+    "kanji": "庭",
+    "reading": "にわ",
+    "meaning": "halaman rumah"
+  },
+  {
+    "id": "06-27",
+    "day": 6,
+    "kanji": "窓",
+    "reading": "まど",
+    "meaning": "jendela"
+  },
+  {
+    "id": "06-28",
+    "day": 6,
+    "kanji": "電気",
+    "reading": "でんき",
+    "meaning": "lampu, listrik"
+  },
+  {
+    "id": "06-29",
+    "day": 6,
+    "kanji": "行きます",
+    "reading": "いきます",
+    "meaning": "pergi"
+  },
+  {
+    "id": "06-30",
+    "day": 6,
+    "kanji": "来ます",
+    "reading": "きます",
+    "meaning": "datang"
+  },
+  {
+    "id": "06-31",
+    "day": 6,
+    "kanji": "帰ります",
+    "reading": "かえります",
+    "meaning": "pulang"
+  },
+  {
+    "id": "06-32",
+    "day": 6,
+    "kanji": "働きます",
+    "reading": "はたらきます",
+    "meaning": "bekerja"
+  },
+  {
+    "id": "06-33",
+    "day": 6,
+    "kanji": "教えます",
+    "reading": "おしえます",
+    "meaning": "mengajar, memberi tahu"
+  },
+  {
+    "id": "06-34",
+    "day": 6,
+    "kanji": "寝ます",
+    "reading": "ねます",
+    "meaning": "tidur"
+  },
+  {
+    "id": "06-35",
+    "day": 6,
+    "kanji": "起きます",
+    "reading": "おきます",
+    "meaning": "bangun"
+  },
+  {
+    "id": "06-36",
+    "day": 6,
+    "kanji": "知ります",
+    "reading": "しります",
+    "meaning": "mengetahui, mengenal"
+  },
+  {
+    "id": "06-37",
+    "day": 6,
+    "kanji": "消します",
+    "reading": "けします",
+    "meaning": "mematikan, menghapus"
+  },
+  {
+    "id": "06-38",
+    "day": 6,
+    "kanji": "着ます",
+    "reading": "きます",
+    "meaning": "memakai baju"
+  },
+  {
+    "id": "06-39",
+    "day": 6,
+    "kanji": "開けます",
+    "reading": "あけます",
+    "meaning": "membuka"
+  },
+  {
+    "id": "06-40",
+    "day": 6,
+    "kanji": "閉めます",
+    "reading": "しめます",
+    "meaning": "menutup"
+  },
+  {
+    "id": "06-41",
+    "day": 6,
+    "kanji": "勉強します",
+    "reading": "べんきょうします",
+    "meaning": "belajar"
+  },
+  {
+    "id": "06-42",
+    "day": 6,
+    "kanji": "掃除します",
+    "reading": "そうじします",
+    "meaning": "membersihkan"
+  },
+  {
+    "id": "06-43",
+    "day": 6,
+    "kanji": "洗濯します",
+    "reading": "せんたくします",
+    "meaning": "mencuci baju"
+  },
+  {
+    "id": "06-44",
+    "day": 6,
+    "kanji": "作ります",
+    "reading": "つくります",
+    "meaning": "membuat"
+  },
+  {
+    "id": "06-45",
+    "day": 6,
+    "kanji": "洗います",
+    "reading": "あらいます",
+    "meaning": "mencuci"
+  },
+  {
+    "id": "06-46",
+    "day": 6,
+    "kanji": "入ります",
+    "reading": "はいります",
+    "meaning": "masuk"
+  },
+  {
+    "id": "06-47",
+    "day": 6,
+    "kanji": "入れます",
+    "reading": "いれます",
+    "meaning": "memasukkan"
+  },
+  {
+    "id": "06-48",
+    "day": 6,
+    "kanji": "出ます",
+    "reading": "でます",
+    "meaning": "keluar"
+  },
+  {
+    "id": "06-49",
+    "day": 6,
+    "kanji": "出します",
+    "reading": "だします",
+    "meaning": "mengeluarkan, mengirim"
+  },
+  {
+    "id": "06-50",
+    "day": 6,
+    "kanji": "住みます",
+    "reading": "すみます",
+    "meaning": "tinggal"
+  },
+  {
+    "id": "06-51",
+    "day": 6,
+    "kanji": "自分で",
+    "reading": "じぶんで",
+    "meaning": "sendiri"
+  },
+  {
+    "id": "06-52",
+    "day": 6,
+    "kanji": "一人で",
+    "reading": "ひとりで",
+    "meaning": "sendirian"
+  },
+  {
+    "id": "06-53",
+    "day": 6,
+    "kanji": "朝ご飯",
+    "reading": "あさごはん",
+    "meaning": "makan pagi"
+  },
+  {
+    "id": "06-54",
+    "day": 6,
+    "kanji": "昼ご飯",
+    "reading": "ひるごはん",
+    "meaning": "makan siang"
+  },
+  {
+    "id": "07-01",
+    "day": 7,
+    "kanji": "学校",
+    "reading": "がっこう",
+    "meaning": "sekolah"
+  },
+  {
+    "id": "07-02",
+    "day": 7,
+    "kanji": "小学校",
+    "reading": "しょうがっこう",
+    "meaning": "sekolah dasar"
+  },
+  {
+    "id": "07-03",
+    "day": 7,
+    "kanji": "中学校",
+    "reading": "ちゅうがっこう",
+    "meaning": "SMP"
+  },
+  {
+    "id": "07-04",
+    "day": 7,
+    "kanji": "高校",
+    "reading": "こうこう",
+    "meaning": "SMA"
+  },
+  {
+    "id": "07-05",
+    "day": 7,
+    "kanji": "学生",
+    "reading": "がくせい",
+    "meaning": "siswa, pelajar"
+  },
+  {
+    "id": "07-06",
+    "day": 7,
+    "kanji": "小学生",
+    "reading": "しょうがくせい",
+    "meaning": "siswa SD"
+  },
+  {
+    "id": "07-07",
+    "day": 7,
+    "kanji": "中学生",
+    "reading": "ちゅうがくせい",
+    "meaning": "siswa SMP"
+  },
+  {
+    "id": "07-08",
+    "day": 7,
+    "kanji": "高校生",
+    "reading": "こうこうせい",
+    "meaning": "siswa SMA"
+  },
+  {
+    "id": "07-09",
+    "day": 7,
+    "kanji": "大学生",
+    "reading": "だいがくせい",
+    "meaning": "mahasiswa"
+  },
+  {
+    "id": "07-10",
+    "day": 7,
+    "kanji": "留学生",
+    "reading": "りゅうがくせい",
+    "meaning": "pelajar asing"
+  },
+  {
+    "id": "07-11",
+    "day": 7,
+    "kanji": "友達",
+    "reading": "ともだち",
+    "meaning": "teman"
+  },
+  {
+    "id": "07-12",
+    "day": 7,
+    "kanji": "〜年生",
+    "reading": "〜ねんせい",
+    "meaning": "tingkat kelas"
+  },
+  {
+    "id": "07-13",
+    "day": 7,
+    "kanji": "教室",
+    "reading": "きょうしつ",
+    "meaning": "ruang kelas"
+  },
+  {
+    "id": "07-14",
+    "day": 7,
+    "kanji": "図書館",
+    "reading": "としょかん",
+    "meaning": "perpustakaan"
+  },
+  {
+    "id": "07-15",
+    "day": 7,
+    "kanji": "お手洗い",
+    "reading": "おてあらい",
+    "meaning": "toilet"
+  },
+  {
+    "id": "07-16",
+    "day": 7,
+    "kanji": "名前",
+    "reading": "なまえ",
+    "meaning": "nama"
+  },
+  {
+    "id": "07-17",
+    "day": 7,
+    "kanji": "宿題",
+    "reading": "しゅくだい",
+    "meaning": "PR"
+  },
+  {
+    "id": "07-18",
+    "day": 7,
+    "kanji": "質問",
+    "reading": "しつもん",
+    "meaning": "pertanyaan"
+  },
+  {
+    "id": "07-19",
+    "day": 7,
+    "kanji": "問題",
+    "reading": "もんだい",
+    "meaning": "soal, masalah"
+  },
+  {
+    "id": "07-20",
+    "day": 7,
+    "kanji": "紙",
+    "reading": "かみ",
+    "meaning": "kertas"
+  },
+  {
+    "id": "07-21",
+    "day": 7,
+    "kanji": "手紙",
+    "reading": "てがみ",
+    "meaning": "surat"
+  },
+  {
+    "id": "07-22",
+    "day": 7,
+    "kanji": "本",
+    "reading": "ほん",
+    "meaning": "buku"
+  },
+  {
+    "id": "07-23",
+    "day": 7,
+    "kanji": "電子辞書",
+    "reading": "でんしじしょ",
+    "meaning": "kamus elektronik"
+  },
+  {
+    "id": "07-24",
+    "day": 7,
+    "kanji": "ごみ箱",
+    "reading": "ごみばこ",
+    "meaning": "kotak sampah"
+  },
+  {
+    "id": "07-25",
+    "day": 7,
+    "kanji": "言葉",
+    "reading": "ことば",
+    "meaning": "kosakata"
+  },
+  {
+    "id": "07-26",
+    "day": 7,
+    "kanji": "弁当",
+    "reading": "べんとう",
+    "meaning": "nasi bekal"
+  },
+  {
+    "id": "07-27",
+    "day": 7,
+    "kanji": "意味",
+    "reading": "いみ",
+    "meaning": "arti"
+  },
+  {
+    "id": "07-28",
+    "day": 7,
+    "kanji": "難しい",
+    "reading": "むずかしい",
+    "meaning": "sulit"
+  },
+  {
+    "id": "07-29",
+    "day": 7,
+    "kanji": "正しい",
+    "reading": "ただしい",
+    "meaning": "benar"
+  },
+  {
+    "id": "07-30",
+    "day": 7,
+    "kanji": "簡単",
+    "reading": "かんたん",
+    "meaning": "mudah, simpel"
+  },
+  {
+    "id": "07-31",
+    "day": 7,
+    "kanji": "面白い",
+    "reading": "おもしろい",
+    "meaning": "menarik, seru"
+  },
+  {
+    "id": "07-32",
+    "day": 7,
+    "kanji": "易しい",
+    "reading": "やさしい",
+    "meaning": "mudah"
+  },
+  {
+    "id": "07-33",
+    "day": 7,
+    "kanji": "歴史",
+    "reading": "れきし",
+    "meaning": "sejarah"
+  },
+  {
+    "id": "07-34",
+    "day": 7,
+    "kanji": "数学",
+    "reading": "すうがく",
+    "meaning": "matematika"
+  },
+  {
+    "id": "07-35",
+    "day": 7,
+    "kanji": "日本語",
+    "reading": "にほんご",
+    "meaning": "bahasa Jepang"
+  },
+  {
+    "id": "07-36",
+    "day": 7,
+    "kanji": "英語",
+    "reading": "えいご",
+    "meaning": "bahasa Inggris"
+  },
+  {
+    "id": "07-37",
+    "day": 7,
+    "kanji": "会話",
+    "reading": "かいわ",
+    "meaning": "percakapan"
+  },
+  {
+    "id": "07-38",
+    "day": 7,
+    "kanji": "練習",
+    "reading": "れんしゅう",
+    "meaning": "latihan"
+  },
+  {
+    "id": "07-39",
+    "day": 7,
+    "kanji": "文化",
+    "reading": "ぶんか",
+    "meaning": "budaya"
+  },
+  {
+    "id": "07-40",
+    "day": 7,
+    "kanji": "文学",
+    "reading": "ぶんがく",
+    "meaning": "sastra"
+  },
+  {
+    "id": "07-41",
+    "day": 7,
+    "kanji": "〜点",
+    "reading": "〜てん",
+    "meaning": "satuan nilai"
+  },
+  {
+    "id": "07-42",
+    "day": 7,
+    "kanji": "試験",
+    "reading": "しけん",
+    "meaning": "ujian"
+  },
+  {
+    "id": "07-43",
+    "day": 7,
+    "kanji": "読みます",
+    "reading": "よみます",
+    "meaning": "membaca"
+  },
+  {
+    "id": "07-44",
+    "day": 7,
+    "kanji": "書きます",
+    "reading": "かきます",
+    "meaning": "menulis"
+  },
+  {
+    "id": "07-45",
+    "day": 7,
+    "kanji": "返します",
+    "reading": "かえします",
+    "meaning": "mengembalikan"
+  },
+  {
+    "id": "07-46",
+    "day": 7,
+    "kanji": "聞きます",
+    "reading": "ききます",
+    "meaning": "mendengarkan, bertanya"
+  },
+  {
+    "id": "07-47",
+    "day": 7,
+    "kanji": "宿題を出します",
+    "reading": "しゅくだいをだします",
+    "meaning": "mengumpulkan PR"
+  },
+  {
+    "id": "07-48",
+    "day": 7,
+    "kanji": "休みます",
+    "reading": "やすみます",
+    "meaning": "beristirahat, libur"
+  },
+  {
+    "id": "07-49",
+    "day": 7,
+    "kanji": "借ります",
+    "reading": "かります",
+    "meaning": "meminjam"
+  },
+  {
+    "id": "07-50",
+    "day": 7,
+    "kanji": "答えます",
+    "reading": "こたえます",
+    "meaning": "menjawab"
+  },
+  {
+    "id": "07-51",
+    "day": 7,
+    "kanji": "座ります",
+    "reading": "すわります",
+    "meaning": "duduk"
+  },
+  {
+    "id": "07-52",
+    "day": 7,
+    "kanji": "立ちます",
+    "reading": "たちます",
+    "meaning": "berdiri"
+  },
+  {
+    "id": "07-53",
+    "day": 7,
+    "kanji": "呼びます",
+    "reading": "よびます",
+    "meaning": "memanggil"
+  },
+  {
+    "id": "07-54",
+    "day": 7,
+    "kanji": "教えます",
+    "reading": "おしえます",
+    "meaning": "mengajar, memberi tahu"
+  },
+  {
+    "id": "07-55",
+    "day": 7,
+    "kanji": "習います",
+    "reading": "ならいます",
+    "meaning": "mempelajari"
+  },
+  {
+    "id": "07-56",
+    "day": 7,
+    "kanji": "留学します",
+    "reading": "りゅうがくします",
+    "meaning": "belajar ke luar negeri"
+  },
+  {
+    "id": "07-57",
+    "day": 7,
+    "kanji": "卒業します",
+    "reading": "そつぎょうします",
+    "meaning": "lulus dari sekolah"
+  },
+  {
+    "id": "07-58",
+    "day": 7,
+    "kanji": "下手",
+    "reading": "へた",
+    "meaning": "tidak ahli"
+  },
+  {
+    "id": "07-59",
+    "day": 7,
+    "kanji": "合格します",
+    "reading": "ごうかくします",
+    "meaning": "lulus ujian"
+  },
+  {
+    "id": "07-60",
+    "day": 7,
+    "kanji": "失敗します",
+    "reading": "しっぱいします",
+    "meaning": "gagal"
+  },
+  {
+    "id": "08-01",
+    "day": 8,
+    "kanji": "山",
+    "reading": "やま",
+    "meaning": "gunung"
+  },
+  {
+    "id": "08-02",
+    "day": 8,
+    "kanji": "川",
+    "reading": "かわ",
+    "meaning": "sungai"
+  },
+  {
+    "id": "08-03",
+    "day": 8,
+    "kanji": "海",
+    "reading": "うみ",
+    "meaning": "laut"
+  },
+  {
+    "id": "08-04",
+    "day": 8,
+    "kanji": "雨",
+    "reading": "あめ",
+    "meaning": "hujan"
+  },
+  {
+    "id": "08-05",
+    "day": 8,
+    "kanji": "雪",
+    "reading": "ゆき",
+    "meaning": "salju"
+  },
+  {
+    "id": "08-06",
+    "day": 8,
+    "kanji": "雲",
+    "reading": "くも",
+    "meaning": "awan"
+  },
+  {
+    "id": "08-07",
+    "day": 8,
+    "kanji": "空",
+    "reading": "そら",
+    "meaning": "langit"
+  },
+  {
+    "id": "08-08",
+    "day": 8,
+    "kanji": "風",
+    "reading": "かぜ",
+    "meaning": "angin"
+  },
+  {
+    "id": "08-09",
+    "day": 8,
+    "kanji": "日",
+    "reading": "ひ",
+    "meaning": "matahari"
+  },
+  {
+    "id": "08-10",
+    "day": 8,
+    "kanji": "月",
+    "reading": "つき",
+    "meaning": "bulan"
+  },
+  {
+    "id": "08-11",
+    "day": 8,
+    "kanji": "火",
+    "reading": "ひ",
+    "meaning": "api"
+  },
+  {
+    "id": "08-12",
+    "day": 8,
+    "kanji": "水",
+    "reading": "みず",
+    "meaning": "air"
+  },
+  {
+    "id": "08-13",
+    "day": 8,
+    "kanji": "木",
+    "reading": "き",
+    "meaning": "pohon"
+  },
+  {
+    "id": "08-14",
+    "day": 8,
+    "kanji": "花",
+    "reading": "はな",
+    "meaning": "bunga"
+  },
+  {
+    "id": "08-15",
+    "day": 8,
+    "kanji": "犬",
+    "reading": "いぬ",
+    "meaning": "anjing"
+  },
+  {
+    "id": "08-16",
+    "day": 8,
+    "kanji": "猫",
+    "reading": "ねこ",
+    "meaning": "kucing"
+  },
+  {
+    "id": "08-17",
+    "day": 8,
+    "kanji": "北",
+    "reading": "きた",
+    "meaning": "utara"
+  },
+  {
+    "id": "08-18",
+    "day": 8,
+    "kanji": "南",
+    "reading": "みなみ",
+    "meaning": "selatan"
+  },
+  {
+    "id": "08-19",
+    "day": 8,
+    "kanji": "東",
+    "reading": "ひがし",
+    "meaning": "timur"
+  },
+  {
+    "id": "08-20",
+    "day": 8,
+    "kanji": "西",
+    "reading": "にし",
+    "meaning": "barat"
+  },
+  {
+    "id": "08-21",
+    "day": 8,
+    "kanji": "森",
+    "reading": "もり",
+    "meaning": "hutan"
+  },
+  {
+    "id": "08-22",
+    "day": 8,
+    "kanji": "天気",
+    "reading": "てんき",
+    "meaning": "cuaca"
+  },
+  {
+    "id": "08-23",
+    "day": 8,
+    "kanji": "空気",
+    "reading": "くうき",
+    "meaning": "udara"
+  },
+  {
+    "id": "08-24",
+    "day": 8,
+    "kanji": "声",
+    "reading": "こえ",
+    "meaning": "suara"
+  },
+  {
+    "id": "08-25",
+    "day": 8,
+    "kanji": "音",
+    "reading": "おと",
+    "meaning": "bunyi"
+  },
+  {
+    "id": "08-26",
+    "day": 8,
+    "kanji": "絵",
+    "reading": "え",
+    "meaning": "gambar, lukisan"
+  },
+  {
+    "id": "08-27",
+    "day": 8,
+    "kanji": "歌",
+    "reading": "うた",
+    "meaning": "lagu"
+  },
+  {
+    "id": "08-28",
+    "day": 8,
+    "kanji": "料理",
+    "reading": "りょうり",
+    "meaning": "masakan"
+  },
+  {
+    "id": "08-29",
+    "day": 8,
+    "kanji": "音楽",
+    "reading": "おんがく",
+    "meaning": "musik"
+  },
+  {
+    "id": "08-30",
+    "day": 8,
+    "kanji": "写真",
+    "reading": "しゃしん",
+    "meaning": "foto"
+  },
+  {
+    "id": "08-31",
+    "day": 8,
+    "kanji": "映画",
+    "reading": "えいが",
+    "meaning": "film"
+  },
+  {
+    "id": "08-32",
+    "day": 8,
+    "kanji": "時計",
+    "reading": "とけい",
+    "meaning": "jam"
+  },
+  {
+    "id": "08-33",
+    "day": 8,
+    "kanji": "小説",
+    "reading": "しょうせつ",
+    "meaning": "novel"
+  },
+  {
+    "id": "08-34",
+    "day": 8,
+    "kanji": "釣り",
+    "reading": "つり",
+    "meaning": "memancing"
+  },
+  {
+    "id": "08-35",
+    "day": 8,
+    "kanji": "生け花",
+    "reading": "いけばな",
+    "meaning": "seni merangkai bunga"
+  },
+  {
+    "id": "08-36",
+    "day": 8,
+    "kanji": "見えます",
+    "reading": "みえます",
+    "meaning": "terlihat"
+  },
+  {
+    "id": "08-37",
+    "day": 8,
+    "kanji": "降ります",
+    "reading": "ふります",
+    "meaning": "turun (hujan atau salju)"
+  },
+  {
+    "id": "08-38",
+    "day": 8,
+    "kanji": "聞こえます",
+    "reading": "きこえます",
+    "meaning": "terdengar"
+  },
+  {
+    "id": "08-39",
+    "day": 8,
+    "kanji": "歌います",
+    "reading": "うたいます",
+    "meaning": "menyanyi"
+  },
+  {
+    "id": "08-40",
+    "day": 8,
+    "kanji": "弾きます",
+    "reading": "ひきます",
+    "meaning": "memainkan alat musik"
+  },
+  {
+    "id": "08-41",
+    "day": 8,
+    "kanji": "走ります",
+    "reading": "はしります",
+    "meaning": "berlari"
+  },
+  {
+    "id": "08-42",
+    "day": 8,
+    "kanji": "集めます",
+    "reading": "あつめます",
+    "meaning": "mengumpulkan"
+  },
+  {
+    "id": "08-43",
+    "day": 8,
+    "kanji": "描きます",
+    "reading": "かきます",
+    "meaning": "menggambar, melukis"
+  },
+  {
+    "id": "08-44",
+    "day": 8,
+    "kanji": "買い物します",
+    "reading": "かいものします",
+    "meaning": "berbelanja"
+  },
+  {
+    "id": "08-45",
+    "day": 8,
+    "kanji": "散歩します",
+    "reading": "さんぽします",
+    "meaning": "jalan-jalan"
+  },
+  {
+    "id": "08-46",
+    "day": 8,
+    "kanji": "運動します",
+    "reading": "うんどうします",
+    "meaning": "berolahraga"
+  },
+  {
+    "id": "08-47",
+    "day": 8,
+    "kanji": "登ります",
+    "reading": "のぼります",
+    "meaning": "mendaki"
+  },
+  {
+    "id": "08-48",
+    "day": 8,
+    "kanji": "喫茶店",
+    "reading": "きっさてん",
+    "meaning": "kafe"
+  },
+  {
+    "id": "08-49",
+    "day": 8,
+    "kanji": "公園",
+    "reading": "こうえん",
+    "meaning": "taman"
+  },
+  {
+    "id": "08-50",
+    "day": 8,
+    "kanji": "動物園",
+    "reading": "どうぶつえん",
+    "meaning": "kebun binatang"
+  },
+  {
+    "id": "09-01",
+    "day": 9,
+    "kanji": "春",
+    "reading": "はる",
+    "meaning": "musim semi"
+  },
+  {
+    "id": "09-02",
+    "day": 9,
+    "kanji": "夏",
+    "reading": "なつ",
+    "meaning": "musim panas"
+  },
+  {
+    "id": "09-03",
+    "day": 9,
+    "kanji": "秋",
+    "reading": "あき",
+    "meaning": "musim gugur"
+  },
+  {
+    "id": "09-04",
+    "day": 9,
+    "kanji": "冬",
+    "reading": "ふゆ",
+    "meaning": "musim dingin"
+  },
+  {
+    "id": "09-05",
+    "day": 9,
+    "kanji": "島",
+    "reading": "しま",
+    "meaning": "pulau"
+  },
+  {
+    "id": "09-06",
+    "day": 9,
+    "kanji": "田舎",
+    "reading": "いなか",
+    "meaning": "desa, kampung"
+  },
+  {
+    "id": "09-07",
+    "day": 9,
+    "kanji": "町",
+    "reading": "まち",
+    "meaning": "kota"
+  },
+  {
+    "id": "09-08",
+    "day": 9,
+    "kanji": "道",
+    "reading": "みち",
+    "meaning": "jalan"
+  },
+  {
+    "id": "09-09",
+    "day": 9,
+    "kanji": "空港",
+    "reading": "くうこう",
+    "meaning": "bandara"
+  },
+  {
+    "id": "09-10",
+    "day": 9,
+    "kanji": "店",
+    "reading": "みせ",
+    "meaning": "toko"
+  },
+  {
+    "id": "09-11",
+    "day": 9,
+    "kanji": "お寺",
+    "reading": "おてら",
+    "meaning": "kuil Buddha"
+  },
+  {
+    "id": "09-12",
+    "day": 9,
+    "kanji": "神社",
+    "reading": "じんじゃ",
+    "meaning": "kuil Shinto"
+  },
+  {
+    "id": "09-13",
+    "day": 9,
+    "kanji": "駅",
+    "reading": "えき",
+    "meaning": "stasiun"
+  },
+  {
+    "id": "09-14",
+    "day": 9,
+    "kanji": "電車",
+    "reading": "でんしゃ",
+    "meaning": "kereta"
+  },
+  {
+    "id": "09-15",
+    "day": 9,
+    "kanji": "地下鉄",
+    "reading": "ちかてつ",
+    "meaning": "kereta bawah tanah"
+  },
+  {
+    "id": "09-16",
+    "day": 9,
+    "kanji": "切符",
+    "reading": "きっぷ",
+    "meaning": "karcis, tiket"
+  },
+  {
+    "id": "09-17",
+    "day": 9,
+    "kanji": "出口",
+    "reading": "でぐち",
+    "meaning": "pintu keluar"
+  },
+  {
+    "id": "09-18",
+    "day": 9,
+    "kanji": "入口",
+    "reading": "いりぐち",
+    "meaning": "pintu masuk"
+  },
+  {
+    "id": "09-19",
+    "day": 9,
+    "kanji": "旅館",
+    "reading": "りょかん",
+    "meaning": "penginapan tradisional khas Jepang"
+  },
+  {
+    "id": "09-20",
+    "day": 9,
+    "kanji": "東京",
+    "reading": "とうきょう",
+    "meaning": "Tokyo"
+  },
+  {
+    "id": "09-21",
+    "day": 9,
+    "kanji": "京都",
+    "reading": "きょうと",
+    "meaning": "Kyoto"
+  },
+  {
+    "id": "09-22",
+    "day": 9,
+    "kanji": "北海道",
+    "reading": "ほっかいどう",
+    "meaning": "Hokkaido"
+  },
+  {
+    "id": "09-23",
+    "day": 9,
+    "kanji": "中国",
+    "reading": "ちゅうごく",
+    "meaning": "Cina"
+  },
+  {
+    "id": "09-24",
+    "day": 9,
+    "kanji": "韓国",
+    "reading": "かんこく",
+    "meaning": "Korea"
+  },
+  {
+    "id": "09-25",
+    "day": 9,
+    "kanji": "初めて",
+    "reading": "はじめて",
+    "meaning": "pertama kali"
+  },
+  {
+    "id": "09-26",
+    "day": 9,
+    "kanji": "イギリス人",
+    "reading": "イギリスじん",
+    "meaning": "orang Inggris"
+  },
+  {
+    "id": "09-27",
+    "day": 9,
+    "kanji": "外国人",
+    "reading": "がいこくじん",
+    "meaning": "orang asing"
+  },
+  {
+    "id": "09-28",
+    "day": 9,
+    "kanji": "お客さん",
+    "reading": "おきゃくさん",
+    "meaning": "tamu"
+  },
+  {
+    "id": "09-29",
+    "day": 9,
+    "kanji": "休みの日",
+    "reading": "やすみのひ",
+    "meaning": "hari libur"
+  },
+  {
+    "id": "09-30",
+    "day": 9,
+    "kanji": "連休",
+    "reading": "れんきゅう",
+    "meaning": "libur panjang"
+  },
+  {
+    "id": "09-31",
+    "day": 9,
+    "kanji": "海外",
+    "reading": "かいがい",
+    "meaning": "luar negeri"
+  },
+  {
+    "id": "09-32",
+    "day": 9,
+    "kanji": "世界中",
+    "reading": "せかいじゅう",
+    "meaning": "seluruh dunia"
+  },
+  {
+    "id": "09-33",
+    "day": 9,
+    "kanji": "観光地",
+    "reading": "かんこうち",
+    "meaning": "tempat wisata"
+  },
+  {
+    "id": "09-34",
+    "day": 9,
+    "kanji": "冬休み",
+    "reading": "ふゆやすみ",
+    "meaning": "libur musim dingin"
+  },
+  {
+    "id": "09-35",
+    "day": 9,
+    "kanji": "夏休み",
+    "reading": "なつやすみ",
+    "meaning": "libur musim panas"
+  },
+  {
+    "id": "09-36",
+    "day": 9,
+    "kanji": "〜度",
+    "reading": "〜ど",
+    "meaning": "derajat"
+  },
+  {
+    "id": "09-37",
+    "day": 9,
+    "kanji": "一年中",
+    "reading": "いちねんじゅう",
+    "meaning": "satu tahun penuh"
+  },
+  {
+    "id": "09-38",
+    "day": 9,
+    "kanji": "お土産",
+    "reading": "おみやげ",
+    "meaning": "oleh-oleh"
+  },
+  {
+    "id": "09-39",
+    "day": 9,
+    "kanji": "有名",
+    "reading": "ゆうめい",
+    "meaning": "terkenal"
+  },
+  {
+    "id": "09-40",
+    "day": 9,
+    "kanji": "泊まります",
+    "reading": "とまります",
+    "meaning": "menginap"
+  },
+  {
+    "id": "09-41",
+    "day": 9,
+    "kanji": "旅行します",
+    "reading": "りょこうします",
+    "meaning": "bepergian"
+  },
+  {
+    "id": "09-42",
+    "day": 9,
+    "kanji": "予約します",
+    "reading": "よやくします",
+    "meaning": "memesan, melakukan reservasi"
+  },
+  {
+    "id": "09-43",
+    "day": 9,
+    "kanji": "売ります",
+    "reading": "うります",
+    "meaning": "menjual"
+  },
+  {
+    "id": "09-44",
+    "day": 9,
+    "kanji": "案内します",
+    "reading": "あんないします",
+    "meaning": "memandu"
+  },
+  {
+    "id": "09-45",
+    "day": 9,
+    "kanji": "着きます",
+    "reading": "つきます",
+    "meaning": "tiba"
+  },
+  {
+    "id": "09-46",
+    "day": 9,
+    "kanji": "到着します",
+    "reading": "とうちゃくします",
+    "meaning": "tiba"
+  },
+  {
+    "id": "09-47",
+    "day": 9,
+    "kanji": "変えます",
+    "reading": "かえます",
+    "meaning": "mengubah, menukar"
+  },
+  {
+    "id": "09-48",
+    "day": 9,
+    "kanji": "調べます",
+    "reading": "しらべます",
+    "meaning": "mencari informasi"
+  },
+  {
+    "id": "09-49",
+    "day": 9,
+    "kanji": "乗ります",
+    "reading": "のります",
+    "meaning": "naik kendaraan"
+  },
+  {
+    "id": "10-03",
+    "day": 10,
+    "kanji": "誕生日",
+    "reading": "たんじょうび",
+    "meaning": "hari ulang tahun"
+  },
+  {
+    "id": "10-08",
+    "day": 10,
+    "kanji": "結婚式",
+    "reading": "けっこんしき",
+    "meaning": "upacara pernikahan"
+  },
+  {
+    "id": "10-09",
+    "day": 10,
+    "kanji": "お祝い",
+    "reading": "おいわい",
+    "meaning": "perayaan"
+  },
+  {
+    "id": "10-13",
+    "day": 10,
+    "kanji": "着物",
+    "reading": "きもの",
+    "meaning": "kimono"
+  },
+  {
+    "id": "10-15",
+    "day": 10,
+    "kanji": "時計",
+    "reading": "とけい",
+    "meaning": "jam"
+  },
+  {
+    "id": "10-16",
+    "day": 10,
+    "kanji": "服",
+    "reading": "ふく",
+    "meaning": "baju"
+  },
+  {
+    "id": "10-17",
+    "day": 10,
+    "kanji": "お茶",
+    "reading": "おちゃ",
+    "meaning": "teh hijau"
+  },
+  {
+    "id": "10-18",
+    "day": 10,
+    "kanji": "お酒",
+    "reading": "おさけ",
+    "meaning": "sake"
+  },
+  {
+    "id": "10-19",
+    "day": 10,
+    "kanji": "お寺",
+    "reading": "おてら",
+    "meaning": "kuil Buddha"
+  },
+  {
+    "id": "10-20",
+    "day": 10,
+    "kanji": "神社",
+    "reading": "じんじゃ",
+    "meaning": "kuil Shinto"
+  },
+  {
+    "id": "10-22",
+    "day": 10,
+    "kanji": "貸します",
+    "reading": "かします",
+    "meaning": "meminjamkan"
+  },
+  {
+    "id": "10-26",
+    "day": 10,
+    "kanji": "選びます",
+    "reading": "えらびます",
+    "meaning": "memilih"
+  },
+  {
+    "id": "10-27",
+    "day": 10,
+    "kanji": "来ます",
+    "reading": "きます",
+    "meaning": "mengenakan (baju)"
+  },
+  {
+    "id": "10-28",
+    "day": 10,
+    "kanji": "楽しい",
+    "reading": "たのしい",
+    "meaning": "menyenangkan, fun"
+  },
+  {
+    "id": "10-30",
+    "day": 10,
+    "kanji": "特別",
+    "reading": "とくべつ",
+    "meaning": "spesial, khusus"
+  },
+  {
+    "id": "11-01",
+    "day": 11,
+    "kanji": "土よう日",
+    "reading": "どようび",
+    "meaning": "hari Sabtu"
+  },
+  {
+    "id": "11-02",
+    "day": 11,
+    "kanji": "一度",
+    "reading": "いちど",
+    "meaning": "satu kali"
+  },
+  {
+    "id": "11-03",
+    "day": 11,
+    "kanji": "週末",
+    "reading": "しゅうまつ",
+    "meaning": "akhir pekan"
+  },
+  {
+    "id": "11-04",
+    "day": 11,
+    "kanji": "本屋",
+    "reading": "ほんや",
+    "meaning": "toko buku"
+  },
+  {
+    "id": "11-05",
+    "day": 11,
+    "kanji": "時間",
+    "reading": "じかん",
+    "meaning": "waktu"
+  },
+  {
+    "id": "11-06",
+    "day": 11,
+    "kanji": "明日",
+    "reading": "あした",
+    "meaning": "besok"
+  },
+  {
+    "id": "11-07",
+    "day": 11,
+    "kanji": "今度",
+    "reading": "こんど",
+    "meaning": "lain kali, berikutnya"
+  },
+  {
+    "id": "11-08",
+    "day": 11,
+    "kanji": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "sibuk"
+  },
+  {
+    "id": "11-10",
+    "day": 11,
+    "kanji": "小説",
+    "reading": "しょうせつ",
+    "meaning": "novel"
+  },
+  {
+    "id": "11-11",
+    "day": 11,
+    "kanji": "映画",
+    "reading": "えいが",
+    "meaning": "film"
+  },
+  {
+    "id": "11-12",
+    "day": 11,
+    "kanji": "映画館",
+    "reading": "えいがかん",
+    "meaning": "gedung bioskop"
+  },
+  {
+    "id": "11-13",
+    "day": 11,
+    "kanji": "だいどころ",
+    "reading": "だいどころ",
+    "meaning": "dapur"
+  },
+  {
+    "id": "11-17",
+    "day": 11,
+    "kanji": "寝ます",
+    "reading": "ねます",
+    "meaning": "tidur"
+  },
+  {
+    "id": "11-18",
+    "day": 11,
+    "kanji": "起きる",
+    "reading": "おきる",
+    "meaning": "bangun"
+  },
+  {
+    "id": "11-19",
+    "day": 11,
+    "kanji": "作る",
+    "reading": "つくる",
+    "meaning": "membuat"
+  },
+  {
+    "id": "11-26",
+    "day": 11,
+    "kanji": "注文",
+    "reading": "ちゅうもん",
+    "meaning": "memesan"
+  },
+  {
+    "id": "11-29",
+    "day": 11,
+    "kanji": "勉強します",
+    "reading": "べんきょうします",
+    "meaning": "belajar"
+  },
+  {
+    "id": "12-01",
+    "day": 12,
+    "kanji": "頭",
+    "reading": "あたま",
+    "meaning": "kepala"
+  },
+  {
+    "id": "12-02",
+    "day": 12,
+    "kanji": "舌",
+    "reading": "した",
+    "meaning": "lidah"
+  },
+  {
+    "id": "12-03",
+    "day": 12,
+    "kanji": "顔",
+    "reading": "かお",
+    "meaning": "wajah"
+  },
+  {
+    "id": "12-04",
+    "day": 12,
+    "kanji": "目",
+    "reading": "め",
+    "meaning": "mata"
+  },
+  {
+    "id": "12-05",
+    "day": 12,
+    "kanji": "耳",
+    "reading": "みみ",
+    "meaning": "telinga"
+  },
+  {
+    "id": "12-06",
+    "day": 12,
+    "kanji": "口",
+    "reading": "くち",
+    "meaning": "mulut"
+  },
+  {
+    "id": "12-07",
+    "day": 12,
+    "kanji": "歯",
+    "reading": "は",
+    "meaning": "gigi"
+  },
+  {
+    "id": "12-08",
+    "day": 12,
+    "kanji": "肩",
+    "reading": "かた",
+    "meaning": "bahu"
+  },
+  {
+    "id": "12-09",
+    "day": 12,
+    "kanji": "手",
+    "reading": "て",
+    "meaning": "tangan"
+  },
+  {
+    "id": "12-10",
+    "day": 12,
+    "kanji": "指",
+    "reading": "ゆび",
+    "meaning": "jari"
+  },
+  {
+    "id": "12-11",
+    "day": 12,
+    "kanji": "体",
+    "reading": "からだ",
+    "meaning": "tubuh"
+  },
+  {
+    "id": "12-12",
+    "day": 12,
+    "kanji": "足",
+    "reading": "あし",
+    "meaning": "kaki"
+  },
+  {
+    "id": "12-13",
+    "day": 12,
+    "kanji": "血",
+    "reading": "ち",
+    "meaning": "darah"
+  },
+  {
+    "id": "12-14",
+    "day": 12,
+    "kanji": "痛い",
+    "reading": "いたい",
+    "meaning": "sakit (kata sifat)"
+  },
+  {
+    "id": "12-15",
+    "day": 12,
+    "kanji": "病気",
+    "reading": "びょうき",
+    "meaning": "sakit (kata benda)"
+  },
+  {
+    "id": "12-16",
+    "day": 12,
+    "kanji": "風邪",
+    "reading": "かぜ",
+    "meaning": "masuk angin, flu"
+  },
+  {
+    "id": "12-17",
+    "day": 12,
+    "kanji": "体重",
+    "reading": "たいじゅう",
+    "meaning": "berat badan"
+  },
+  {
+    "id": "12-18",
+    "day": 12,
+    "kanji": "熱",
+    "reading": "ねつ",
+    "meaning": "panas, demam"
+  },
+  {
+    "id": "12-19",
+    "day": 12,
+    "kanji": "調子",
+    "reading": "ちょうし",
+    "meaning": "kondisi"
+  },
+  {
+    "id": "12-20",
+    "day": 12,
+    "kanji": "悪い",
+    "reading": "わるい",
+    "meaning": "jelek, buruk"
+  },
+  {
+    "id": "12-21",
+    "day": 12,
+    "kanji": "薬",
+    "reading": "くすり",
+    "meaning": "obat"
+  },
+  {
+    "id": "12-22",
+    "day": 12,
+    "kanji": "目薬",
+    "reading": "めぐすり",
+    "meaning": "obat mata"
+  },
+  {
+    "id": "12-23",
+    "day": 12,
+    "kanji": "病院",
+    "reading": "びょういん",
+    "meaning": "rumah sakit"
+  },
+  {
+    "id": "12-24",
+    "day": 12,
+    "kanji": "医者",
+    "reading": "いしゃ",
+    "meaning": "dokter"
+  },
+  {
+    "id": "12-25",
+    "day": 12,
+    "kanji": "事故",
+    "reading": "じこ",
+    "meaning": "kecelakaan"
+  },
+  {
+    "id": "12-26",
+    "day": 12,
+    "kanji": "救急車",
+    "reading": "きゅうきゅうしゃ",
+    "meaning": "ambulans"
+  },
+  {
+    "id": "12-27",
+    "day": 12,
+    "kanji": "体温計",
+    "reading": "たいおんけい",
+    "meaning": "termometer"
+  },
+  {
+    "id": "12-28",
+    "day": 12,
+    "kanji": "体温",
+    "reading": "たいおん",
+    "meaning": "suhu tubuh"
+  },
+  {
+    "id": "12-29",
+    "day": 12,
+    "kanji": "薬屋",
+    "reading": "くすりや",
+    "meaning": "toko obat"
+  },
+  {
+    "id": "12-30",
+    "day": 12,
+    "kanji": "〜回",
+    "reading": "〜かい",
+    "meaning": "kali (frekuensi)"
+  },
+  {
+    "id": "12-31",
+    "day": 12,
+    "kanji": "大丈夫",
+    "reading": "だいじょうぶ",
+    "meaning": "tidak apa-apa"
+  },
+  {
+    "id": "12-32",
+    "day": 12,
+    "kanji": "動きます",
+    "reading": "うごきます",
+    "meaning": "bergerak"
+  },
+  {
+    "id": "12-33",
+    "day": 12,
+    "kanji": "運動します",
+    "reading": "うんどうします",
+    "meaning": "berolahraga"
+  },
+  {
+    "id": "12-34",
+    "day": 12,
+    "kanji": "治ります",
+    "reading": "なおります",
+    "meaning": "sembuh"
+  },
+  {
+    "id": "12-35",
+    "day": 12,
+    "kanji": "冷やします",
+    "reading": "ひやします",
+    "meaning": "mendinginkan"
+  },
+  {
+    "id": "12-36",
+    "day": 12,
+    "kanji": "疲れます",
+    "reading": "つかれます",
+    "meaning": "lelah"
+  },
+  {
+    "id": "12-37",
+    "day": 12,
+    "kanji": "休みます",
+    "reading": "やすみます",
+    "meaning": "beristirahat, libur"
+  },
+  {
+    "id": "12-38",
+    "day": 12,
+    "kanji": "診ます",
+    "reading": "みます",
+    "meaning": "memeriksa kesehatan"
+  },
+  {
+    "id": "12-39",
+    "day": 12,
+    "kanji": "入院します",
+    "reading": "にゅういんします",
+    "meaning": "dirawat di rumah sakit"
+  },
+  {
+    "id": "12-40",
+    "day": 12,
+    "kanji": "退院します",
+    "reading": "たいいんします",
+    "meaning": "keluar dari rumah sakit"
+  },
+  {
+    "id": "12-41",
+    "day": 12,
+    "kanji": "元気",
+    "reading": "げんき",
+    "meaning": "sehat, bersemangat"
+  },
+  {
+    "id": "12-42",
+    "day": 12,
+    "kanji": "背が高い",
+    "reading": "せがたかい",
+    "meaning": "bertubuh tinggi"
+  },
+  {
+    "id": "12-43",
+    "day": 12,
+    "kanji": "眠い",
+    "reading": "ねむい",
+    "meaning": "mengantuk"
+  },
+  {
+    "id": "12-44",
+    "day": 12,
+    "kanji": "太い",
+    "reading": "ふとい",
+    "meaning": "gemuk"
+  },
+  {
+    "id": "12-45",
+    "day": 12,
+    "kanji": "大変",
+    "reading": "たいへん",
+    "meaning": "berat untuk dilakukan"
+  },
+  {
+    "id": "13-01",
+    "day": 13,
+    "kanji": "料理",
+    "reading": "りょうり",
+    "meaning": "masakan"
+  },
+  {
+    "id": "13-02",
+    "day": 13,
+    "kanji": "卵",
+    "reading": "たまご",
+    "meaning": "telur"
+  },
+  {
+    "id": "13-03",
+    "day": 13,
+    "kanji": "塩",
+    "reading": "しお",
+    "meaning": "garam"
+  },
+  {
+    "id": "13-04",
+    "day": 13,
+    "kanji": "砂糖",
+    "reading": "さとう",
+    "meaning": "gula"
+  },
+  {
+    "id": "13-05",
+    "day": 13,
+    "kanji": "食べ物",
+    "reading": "たべもの",
+    "meaning": "makanan"
+  },
+  {
+    "id": "13-06",
+    "day": 13,
+    "kanji": "飲み物",
+    "reading": "のみもの",
+    "meaning": "minuman"
+  },
+  {
+    "id": "13-07",
+    "day": 13,
+    "kanji": "魚",
+    "reading": "さかな",
+    "meaning": "ikan"
+  },
+  {
+    "id": "13-08",
+    "day": 13,
+    "kanji": "牛肉",
+    "reading": "ぎゅうにく",
+    "meaning": "daging sapi"
+  },
+  {
+    "id": "13-09",
+    "day": 13,
+    "kanji": "豚肉",
+    "reading": "ぶたにく",
+    "meaning": "daging babi"
+  },
+  {
+    "id": "13-10",
+    "day": 13,
+    "kanji": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "meaning": "susu sapi"
+  },
+  {
+    "id": "13-11",
+    "day": 13,
+    "kanji": "豆腐",
+    "reading": "とうふ",
+    "meaning": "tahu"
+  },
+  {
+    "id": "13-12",
+    "day": 13,
+    "kanji": "生",
+    "reading": "なま",
+    "meaning": "mentah"
+  },
+  {
+    "id": "13-13",
+    "day": 13,
+    "kanji": "水",
+    "reading": "みず",
+    "meaning": "air"
+  },
+  {
+    "id": "13-14",
+    "day": 13,
+    "kanji": "お湯",
+    "reading": "おゆ",
+    "meaning": "air panas"
+  },
+  {
+    "id": "13-15",
+    "day": 13,
+    "kanji": "酒",
+    "reading": "さけ",
+    "meaning": "sake"
+  },
+  {
+    "id": "13-16",
+    "day": 13,
+    "kanji": "野菜",
+    "reading": "やさい",
+    "meaning": "sayur"
+  },
+  {
+    "id": "13-17",
+    "day": 13,
+    "kanji": "果物",
+    "reading": "くだもの",
+    "meaning": "buah-buahan"
+  },
+  {
+    "id": "13-18",
+    "day": 13,
+    "kanji": "和食",
+    "reading": "わしょく",
+    "meaning": "makanan ala Jepang"
+  },
+  {
+    "id": "13-19",
+    "day": 13,
+    "kanji": "洋食",
+    "reading": "ようしょく",
+    "meaning": "makanan ala Barat"
+  },
+  {
+    "id": "13-20",
+    "day": 13,
+    "kanji": "味",
+    "reading": "あじ",
+    "meaning": "rasa"
+  },
+  {
+    "id": "13-21",
+    "day": 13,
+    "kanji": "甘い",
+    "reading": "あまい",
+    "meaning": "manis"
+  },
+  {
+    "id": "13-22",
+    "day": 13,
+    "kanji": "苦い",
+    "reading": "にがい",
+    "meaning": "pahit"
+  },
+  {
+    "id": "13-23",
+    "day": 13,
+    "kanji": "辛い",
+    "reading": "からい",
+    "meaning": "pedas"
+  },
+  {
+    "id": "13-24",
+    "day": 13,
+    "kanji": "塩辛い",
+    "reading": "しおからい",
+    "meaning": "asin"
+  },
+  {
+    "id": "13-25",
+    "day": 13,
+    "kanji": "熱い",
+    "reading": "あつい",
+    "meaning": "panas (benda)"
+  },
+  {
+    "id": "13-26",
+    "day": 13,
+    "kanji": "冷たい",
+    "reading": "つめたい",
+    "meaning": "dingin (benda)"
+  },
+  {
+    "id": "13-27",
+    "day": 13,
+    "kanji": "少し",
+    "reading": "すこし",
+    "meaning": "sedikit"
+  },
+  {
+    "id": "13-28",
+    "day": 13,
+    "kanji": "自分",
+    "reading": "じぶん",
+    "meaning": "diri sendiri"
+  },
+  {
+    "id": "13-29",
+    "day": 13,
+    "kanji": "八百屋",
+    "reading": "やおや",
+    "meaning": "toko sayur"
+  },
+  {
+    "id": "13-30",
+    "day": 13,
+    "kanji": "肉屋",
+    "reading": "にくや",
+    "meaning": "toko daging"
+  },
+  {
+    "id": "13-31",
+    "day": 13,
+    "kanji": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "meaning": "lemari es"
+  },
+  {
+    "id": "13-32",
+    "day": 13,
+    "kanji": "油",
+    "reading": "あぶら",
+    "meaning": "minyak"
+  },
+  {
+    "id": "13-33",
+    "day": 13,
+    "kanji": "玉ねぎ",
+    "reading": "たまねぎ",
+    "meaning": "bawang bombai"
+  },
+  {
+    "id": "13-34",
+    "day": 13,
+    "kanji": "お皿",
+    "reading": "おさら",
+    "meaning": "piring"
+  },
+  {
+    "id": "13-35",
+    "day": 13,
+    "kanji": "切ります",
+    "reading": "きります",
+    "meaning": "memotong, mengiris"
+  },
+  {
+    "id": "13-36",
+    "day": 13,
+    "kanji": "作ります",
+    "reading": "つくります",
+    "meaning": "membuat"
+  },
+  {
+    "id": "13-37",
+    "day": 13,
+    "kanji": "洗います",
+    "reading": "あらいます",
+    "meaning": "mencuci"
+  },
+  {
+    "id": "13-38",
+    "day": 13,
+    "kanji": "使います",
+    "reading": "つかいます",
+    "meaning": "menggunakan"
+  },
+  {
+    "id": "13-39",
+    "day": 13,
+    "kanji": "焼きます",
+    "reading": "やきます",
+    "meaning": "memanggang"
+  },
+  {
+    "id": "13-40",
+    "day": 13,
+    "kanji": "飲みます",
+    "reading": "のみます",
+    "meaning": "minum"
+  },
+  {
+    "id": "14-01",
+    "day": 14,
+    "kanji": "会います",
+    "reading": "あいます",
+    "meaning": "bertemu"
+  },
+  {
+    "id": "14-02",
+    "day": 14,
+    "kanji": "知ります",
+    "reading": "しります",
+    "meaning": "mengetahui, mengenal"
+  },
+  {
+    "id": "14-11",
+    "day": 14,
+    "kanji": "帰ります",
+    "reading": "かえります",
+    "meaning": "pulang"
+  },
+  {
+    "id": "14-12",
+    "day": 14,
+    "kanji": "休みます",
+    "reading": "やすみます",
+    "meaning": "beristirahat, Iibur"
+  },
+  {
+    "id": "14-13",
+    "day": 14,
+    "kanji": "出かけます",
+    "reading": "でかけます",
+    "meaning": "pergi keluar"
+  },
+  {
+    "id": "14-14",
+    "day": 14,
+    "kanji": "出ます",
+    "reading": "でます",
+    "meaning": "keluar"
+  },
+  {
+    "id": "14-18",
+    "day": 14,
+    "kanji": "貸します",
+    "reading": "かします",
+    "meaning": "meminjamkan"
+  },
+  {
+    "id": "14-19",
+    "day": 14,
+    "kanji": "友だち",
+    "reading": "ともだち",
+    "meaning": "teman"
+  },
+  {
+    "id": "14-20",
+    "day": 14,
+    "kanji": "やくそく",
+    "reading": "やくそく",
+    "meaning": "janji"
+  },
+  {
+    "id": "14-22",
+    "day": 14,
+    "kanji": "本屋",
+    "reading": "ほんや",
+    "meaning": "toko buku"
+  },
+  {
+    "id": "14-26",
+    "day": 14,
+    "kanji": "傘",
+    "reading": "かさ",
+    "meaning": "payung"
+  },
+  {
+    "id": "14-28",
+    "day": 14,
+    "kanji": "旅行",
+    "reading": "りょこう",
+    "meaning": "traveling"
+  },
+  {
+    "id": "15-02",
+    "day": 15,
+    "kanji": "道具",
+    "reading": "どうぐ",
+    "meaning": "peralatan"
+  },
+  {
+    "id": "15-05",
+    "day": 15,
+    "kanji": "せんたく機",
+    "reading": "せんたくき",
+    "meaning": "mesin cuci"
+  },
+  {
+    "id": "15-06",
+    "day": 15,
+    "kanji": "コピー機",
+    "reading": "コピーき",
+    "meaning": "mesin fotokopi"
+  },
+  {
+    "id": "15-07",
+    "day": 15,
+    "kanji": "電話",
+    "reading": "でんわ",
+    "meaning": "telepon"
+  },
+  {
+    "id": "15-09",
+    "day": 15,
+    "kanji": "電子レンジ",
+    "reading": "でんしレンジ",
+    "meaning": "microwave"
+  },
+  {
+    "id": "15-15",
+    "day": 15,
+    "kanji": "音",
+    "reading": "おと",
+    "meaning": "bunyi"
+  },
+  {
+    "id": "15-16",
+    "day": 15,
+    "kanji": "自転車",
+    "reading": "じてんしゃ",
+    "meaning": "sepeda"
+  },
+  {
+    "id": "15-19",
+    "day": 15,
+    "kanji": "不便",
+    "reading": "ふべん",
+    "meaning": "tidak praktis"
+  },
+  {
+    "id": "15-20",
+    "day": 15,
+    "kanji": "重い",
+    "reading": "おもい",
+    "meaning": "berat"
+  },
+  {
+    "id": "15-21",
+    "day": 15,
+    "kanji": "軽い",
+    "reading": "かるい",
+    "meaning": "ringan"
+  },
+  {
+    "id": "16-01",
+    "day": 16,
+    "kanji": "大学",
+    "reading": "だいがく",
+    "meaning": "universitas"
+  },
+  {
+    "id": "16-02",
+    "day": 16,
+    "kanji": "数学",
+    "reading": "すうがく",
+    "meaning": "matematika"
+  },
+  {
+    "id": "16-03",
+    "day": 16,
+    "kanji": "会話",
+    "reading": "かいわ",
+    "meaning": "percakapan"
+  },
+  {
+    "id": "16-04",
+    "day": 16,
+    "kanji": "漢字",
+    "reading": "かんじ",
+    "meaning": "huruf kanji"
+  },
+  {
+    "id": "16-05",
+    "day": 16,
+    "kanji": "授業",
+    "reading": "じゅぎょう",
+    "meaning": "pelajaran"
+  },
+  {
+    "id": "16-06",
+    "day": 16,
+    "kanji": "試験",
+    "reading": "しけん",
+    "meaning": "ujian"
+  },
+  {
+    "id": "16-07",
+    "day": 16,
+    "kanji": "練習",
+    "reading": "れんしゅう",
+    "meaning": "latihan, praktik"
+  },
+  {
+    "id": "16-08",
+    "day": 16,
+    "kanji": "質問",
+    "reading": "しつもん",
+    "meaning": "pertanyaan"
+  },
+  {
+    "id": "16-09",
+    "day": 16,
+    "kanji": "答え",
+    "reading": "こたえ",
+    "meaning": "jawaban"
+  },
+  {
+    "id": "16-10",
+    "day": 16,
+    "kanji": "問題",
+    "reading": "もんだい",
+    "meaning": "soal, masalah"
+  },
+  {
+    "id": "16-11",
+    "day": 16,
+    "kanji": "結果",
+    "reading": "けっか",
+    "meaning": "hasil"
+  },
+  {
+    "id": "16-12",
+    "day": 16,
+    "kanji": "入学試験",
+    "reading": "にゅうがくしけん",
+    "meaning": "ujian masuk"
+  },
+  {
+    "id": "16-13",
+    "day": 16,
+    "kanji": "申し込み",
+    "reading": "もうしこみ",
+    "meaning": "pendaftaran"
+  },
+  {
+    "id": "16-14",
+    "day": 16,
+    "kanji": "受験票",
+    "reading": "じゅけんひょう",
+    "meaning": "kartu ujian"
+  },
+  {
+    "id": "16-15",
+    "day": 16,
+    "kanji": "受験料",
+    "reading": "じゅけんりょう",
+    "meaning": "biaya ujian"
+  },
+  {
+    "id": "16-16",
+    "day": 16,
+    "kanji": "身分証明書",
+    "reading": "みぶんしょうめいしょ",
+    "meaning": "kartu identitas"
+  },
+  {
+    "id": "16-17",
+    "day": 16,
+    "kanji": "お知らせ",
+    "reading": "おしらせ",
+    "meaning": "pengumuman"
+  },
+  {
+    "id": "16-18",
+    "day": 16,
+    "kanji": "難しい",
+    "reading": "むずかしい",
+    "meaning": "sulit"
+  },
+  {
+    "id": "16-19",
+    "day": 16,
+    "kanji": "簡単",
+    "reading": "かんたん",
+    "meaning": "mudah, simpel"
+  },
+  {
+    "id": "16-20",
+    "day": 16,
+    "kanji": "覚えます",
+    "reading": "おぼえます",
+    "meaning": "mengingat, menghafal"
+  },
+  {
+    "id": "16-21",
+    "day": 16,
+    "kanji": "受けます",
+    "reading": "うけます",
+    "meaning": "mengikuti ujian, menerima"
+  },
+  {
+    "id": "16-22",
+    "day": 16,
+    "kanji": "始まります",
+    "reading": "はじまります",
+    "meaning": "mulai"
+  },
+  {
+    "id": "16-23",
+    "day": 16,
+    "kanji": "座ります",
+    "reading": "すわります",
+    "meaning": "duduk"
+  },
+  {
+    "id": "16-24",
+    "day": 16,
+    "kanji": "答えます",
+    "reading": "こたえます",
+    "meaning": "menjawab"
+  },
+  {
+    "id": "16-25",
+    "day": 16,
+    "kanji": "記入します",
+    "reading": "きにゅうします",
+    "meaning": "mengisi formulir"
+  },
+  {
+    "id": "16-26",
+    "day": 16,
+    "kanji": "申し込みます",
+    "reading": "もうしこみます",
+    "meaning": "mendaftar"
+  },
+  {
+    "id": "16-27",
+    "day": 16,
+    "kanji": "合格します",
+    "reading": "ごうかくします",
+    "meaning": "lulus ujian"
+  },
+  {
+    "id": "16-28",
+    "day": 16,
+    "kanji": "不合格します",
+    "reading": "ふごうかくします",
+    "meaning": "tidak lulus ujian"
+  },
+  {
+    "id": "16-29",
+    "day": 16,
+    "kanji": "失敗します",
+    "reading": "しっぱいします",
+    "meaning": "gagal"
+  },
+  {
+    "id": "16-30",
+    "day": 16,
+    "kanji": "成功します",
+    "reading": "せいこうします",
+    "meaning": "berhasil"
+  },
+  {
+    "id": "18-02",
+    "day": 18,
+    "kanji": "結婚式",
+    "reading": "けっこんしき",
+    "meaning": "upacara pernikahan"
+  },
+  {
+    "id": "18-08",
+    "day": 18,
+    "kanji": "お祝い",
+    "reading": "おいわい",
+    "meaning": "perayaan"
+  },
+  {
+    "id": "18-10",
+    "day": 18,
+    "kanji": "着物",
+    "reading": "きもの",
+    "meaning": "kimono"
+  },
+  {
+    "id": "18-11",
+    "day": 18,
+    "kanji": "誕生日",
+    "reading": "たんじょうび",
+    "meaning": "hari ulang tahun"
+  },
+  {
+    "id": "18-14",
+    "day": 18,
+    "kanji": "時計",
+    "reading": "とけい",
+    "meaning": "jam"
+  },
+  {
+    "id": "18-16",
+    "day": 18,
+    "kanji": "客",
+    "reading": "きゃく",
+    "meaning": "tamu"
+  },
+  {
+    "id": "18-17",
+    "day": 18,
+    "kanji": "楽しい",
+    "reading": "たのしい",
+    "meaning": "menyenangkan"
+  },
+  {
+    "id": "18-18",
+    "day": 18,
+    "kanji": "特別",
+    "reading": "とくべつ",
+    "meaning": "spesial"
+  },
+  {
+    "id": "18-25",
+    "day": 18,
+    "kanji": "伝える",
+    "reading": "つたえる",
+    "meaning": "menyampaikan"
+  },
+  {
+    "id": "19-01",
+    "day": 19,
+    "kanji": "銀行",
+    "reading": "ぎんこう",
+    "meaning": "bank"
+  },
+  {
+    "id": "19-14",
+    "day": 19,
+    "kanji": "住所",
+    "reading": "じゅうしょ",
+    "meaning": "alamat rumah"
+  },
+  {
+    "id": "19-17",
+    "day": 19,
+    "kanji": "近く",
+    "reading": "ちかく",
+    "meaning": "di dekat"
+  },
+  {
+    "id": "19-19",
+    "day": 19,
+    "kanji": "不便",
+    "reading": "ふべん",
+    "meaning": "tidak praktis"
+  },
+  {
+    "id": "19-20",
+    "day": 19,
+    "kanji": "無料",
+    "reading": "むりょう",
+    "meaning": "gratis"
+  },
+  {
+    "id": "19-29",
+    "day": 19,
+    "kanji": "返します",
+    "reading": "かえします",
+    "meaning": "mengembalikan"
+  },
+  {
+    "id": "20-01",
+    "day": 20,
+    "kanji": "悪い",
+    "reading": "わるい",
+    "meaning": "buruk, jelek"
+  },
+  {
+    "id": "20-04",
+    "day": 20,
+    "kanji": "新しい",
+    "reading": "あたらしい",
+    "meaning": "baru"
+  },
+  {
+    "id": "20-05",
+    "day": 20,
+    "kanji": "古い",
+    "reading": "ふるい",
+    "meaning": "lama, lawas"
+  },
+  {
+    "id": "20-06",
+    "day": 20,
+    "kanji": "早く",
+    "reading": "はやく",
+    "meaning": "cepat"
+  },
+  {
+    "id": "20-08",
+    "day": 20,
+    "kanji": "急に",
+    "reading": "きゅうに",
+    "meaning": "tiba-tiba"
+  },
+  {
+    "id": "20-10",
+    "day": 20,
+    "kanji": "電話",
+    "reading": "でんわ",
+    "meaning": "telepon"
+  },
+  {
+    "id": "20-11",
+    "day": 20,
+    "kanji": "電気",
+    "reading": "でんき",
+    "meaning": "lampu, listrik"
+  },
+  {
+    "id": "20-13",
+    "day": 20,
+    "kanji": "無料",
+    "reading": "むりょう",
+    "meaning": "gratis"
+  },
+  {
+    "id": "20-15",
+    "day": 20,
+    "kanji": "写真",
+    "reading": "しゃしん",
+    "meaning": "foto"
+  },
+  {
+    "id": "20-19",
+    "day": 20,
+    "kanji": "料金",
+    "reading": "りょうきん",
+    "meaning": "biaya"
+  },
+  {
+    "id": "20-20",
+    "day": 20,
+    "kanji": "止まります",
+    "reading": "とまります",
+    "meaning": "berhenti"
+  },
+  {
+    "id": "20-25",
+    "day": 20,
+    "kanji": "教えます",
+    "reading": "おしえます",
+    "meaning": "mengajari"
+  },
+  {
+    "id": "21-01",
+    "day": 21,
+    "kanji": "決めます",
+    "reading": "きめます",
+    "meaning": "memutuskan"
+  },
+  {
+    "id": "21-02",
+    "day": 21,
+    "kanji": "出発する",
+    "reading": "しゅっぱつする",
+    "meaning": "berangkat"
+  },
+  {
+    "id": "21-04",
+    "day": 21,
+    "kanji": "働く",
+    "reading": "はたらく",
+    "meaning": "bekerja"
+  },
+  {
+    "id": "21-07",
+    "day": 21,
+    "kanji": "予約します",
+    "reading": "よやくします",
+    "meaning": "melakukan reservasi, booking"
+  },
+  {
+    "id": "21-11",
+    "day": 21,
+    "kanji": "勉強します",
+    "reading": "べんきょうします",
+    "meaning": "belajar"
+  },
+  {
+    "id": "21-12",
+    "day": 21,
+    "kanji": "帰ります",
+    "reading": "かえります",
+    "meaning": "pulang"
+  },
+  {
+    "id": "21-18",
+    "day": 21,
+    "kanji": "旅館",
+    "reading": "りょかん",
+    "meaning": "hotel khas Jepang"
+  },
+  {
+    "id": "21-20",
+    "day": 21,
+    "kanji": "仕事",
+    "reading": "しごと",
+    "meaning": "pekerjaan"
+  },
+  {
+    "id": "21-21",
+    "day": 21,
+    "kanji": "予定",
+    "reading": "よてい",
+    "meaning": "jadwal, agenda"
+  },
+  {
+    "id": "21-22",
+    "day": 21,
+    "kanji": "ひこうき",
+    "reading": "ひこうき",
+    "meaning": "pesawat"
+  },
+  {
+    "id": "21-25",
+    "day": 21,
+    "kanji": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "sibuk"
+  },
+  {
+    "id": "21-26",
+    "day": 21,
+    "kanji": "今度",
+    "reading": "こんど",
+    "meaning": "(waktu) berikutnya"
+  },
+  {
+    "id": "21-27",
+    "day": 21,
+    "kanji": "毎月",
+    "reading": "まいつき",
+    "meaning": "setiap bulan"
+  },
+  {
+    "id": "21-28",
+    "day": 21,
+    "kanji": "今週",
+    "reading": "こんしゅう",
+    "meaning": "minggu ini"
+  },
+  {
+    "id": "21-29",
+    "day": 21,
+    "kanji": "週末",
+    "reading": "しゅうまつ",
+    "meaning": "akhir pekan"
+  },
+  {
+    "id": "21-30",
+    "day": 21,
+    "kanji": "終わり",
+    "reading": "おわり",
+    "meaning": "akhir"
+  },
+  {
+    "id": "22-05",
+    "day": 22,
+    "kanji": "急ぎます",
+    "reading": "いそぎます",
+    "meaning": "bergegas"
+  },
+  {
+    "id": "22-10",
+    "day": 22,
+    "kanji": "説明する",
+    "reading": "せつめいする",
+    "meaning": "menjelaskan"
+  },
+  {
+    "id": "22-11",
+    "day": 22,
+    "kanji": "自動車",
+    "reading": "じどうしゃ",
+    "meaning": "mobil"
+  },
+  {
+    "id": "22-13",
+    "day": 22,
+    "kanji": "こうじょう",
+    "reading": "こうじょう",
+    "meaning": "pabrik"
+  },
+  {
+    "id": "22-14",
+    "day": 22,
+    "kanji": "道具",
+    "reading": "どうぐ",
+    "meaning": "peralatan"
+  },
+  {
+    "id": "22-18",
+    "day": 22,
+    "kanji": "地図",
+    "reading": "ちず",
+    "meaning": "peta"
+  },
+  {
+    "id": "22-19",
+    "day": 22,
+    "kanji": "工事",
+    "reading": "こうじ",
+    "meaning": "kerja konstruksi"
+  },
+  {
+    "id": "22-20",
+    "day": 22,
+    "kanji": "危ない",
+    "reading": "あぶない",
+    "meaning": "berbahaya"
+  },
+  {
+    "id": "22-21",
+    "day": 22,
+    "kanji": "重い",
+    "reading": "おもい",
+    "meaning": "berat"
+  },
+  {
+    "id": "22-22",
+    "day": 22,
+    "kanji": "軽い",
+    "reading": "かるい",
+    "meaning": "ringan"
+  },
+  {
+    "id": "22-23",
+    "day": 22,
+    "kanji": "早く",
+    "reading": "はやく",
+    "meaning": "cepat"
+  },
+  {
+    "id": "22-24",
+    "day": 22,
+    "kanji": "日",
+    "reading": "にち",
+    "meaning": "gelap"
+  },
+  {
+    "id": "22-25",
+    "day": 22,
+    "kanji": "明るい",
+    "reading": "あかるい",
+    "meaning": "terang"
+  },
+  {
+    "id": "23-08",
+    "day": 23,
+    "kanji": "結婚",
+    "reading": "けっこん",
+    "meaning": "menikah"
+  },
+  {
+    "id": "23-12",
+    "day": 23,
+    "kanji": "伝える",
+    "reading": "つたえる",
+    "meaning": "menyampaikan"
+  },
+  {
+    "id": "23-13",
+    "day": 23,
+    "kanji": "考えます",
+    "reading": "かんがえます",
+    "meaning": "memikirkan"
+  },
+  {
+    "id": "23-18",
+    "day": 23,
+    "kanji": "幸せ",
+    "reading": "しあわせ",
+    "meaning": "bahagia (happy)"
+  },
+  {
+    "id": "23-19",
+    "day": 23,
+    "kanji": "特別",
+    "reading": "とくべつ",
+    "meaning": "spesial, khusus"
+  },
+  {
+    "id": "23-21",
+    "day": 23,
+    "kanji": "悪い",
+    "reading": "わるい",
+    "meaning": "buruk, jelek"
+  },
+  {
+    "id": "23-25",
+    "day": 23,
+    "kanji": "全部",
+    "reading": "ぜんぶ",
+    "meaning": "semuanya"
+  },
+  {
+    "id": "23-34",
+    "day": 23,
+    "kanji": "声",
+    "reading": "こえ",
+    "meaning": "suara"
+  },
+  {
+    "id": "23-36",
+    "day": 23,
+    "kanji": "やくそく",
+    "reading": "やくそく",
+    "meaning": "janji"
+  },
+  {
+    "id": "24-01",
+    "day": 24,
+    "kanji": "死にます",
+    "reading": "しにます",
+    "meaning": "mati, tewas"
+  },
+  {
+    "id": "24-02",
+    "day": 24,
+    "kanji": "亡くなります",
+    "reading": "なくなります",
+    "meaning": "meninggal"
+  },
+  {
+    "id": "24-03",
+    "day": 24,
+    "kanji": "消えます",
+    "reading": "きえます",
+    "meaning": "padam, mati"
+  },
+  {
+    "id": "24-04",
+    "day": 24,
+    "kanji": "焼けます",
+    "reading": "やけます",
+    "meaning": "terbakar"
+  },
+  {
+    "id": "24-05",
+    "day": 24,
+    "kanji": "助けます",
+    "reading": "たすけます",
+    "meaning": "menolong"
+  },
+  {
+    "id": "24-06",
+    "day": 24,
+    "kanji": "起きます",
+    "reading": "おきます",
+    "meaning": "terjadi"
+  },
+  {
+    "id": "24-07",
+    "day": 24,
+    "kanji": "遅れます",
+    "reading": "おくれます",
+    "meaning": "terlambat"
+  },
+  {
+    "id": "24-08",
+    "day": 24,
+    "kanji": "折れます",
+    "reading": "おれます",
+    "meaning": "patah"
+  },
+  {
+    "id": "24-09",
+    "day": 24,
+    "kanji": "切れます",
+    "reading": "きれます",
+    "meaning": "putus"
+  },
+  {
+    "id": "24-10",
+    "day": 24,
+    "kanji": "落ちます",
+    "reading": "おちます",
+    "meaning": "jatuh"
+  },
+  {
+    "id": "24-11",
+    "day": 24,
+    "kanji": "飛びます",
+    "reading": "とびます",
+    "meaning": "terbang"
+  },
+  {
+    "id": "24-12",
+    "day": 24,
+    "kanji": "入院します",
+    "reading": "にゅういんします",
+    "meaning": "dirawat di rumah sakit"
+  },
+  {
+    "id": "24-13",
+    "day": 24,
+    "kanji": "退院します",
+    "reading": "たいいんします",
+    "meaning": "keluar dari rumah sakit"
+  },
+  {
+    "id": "24-14",
+    "day": 24,
+    "kanji": "火事",
+    "reading": "かじ",
+    "meaning": "kebakaran"
+  },
+  {
+    "id": "24-15",
+    "day": 24,
+    "kanji": "事故",
+    "reading": "じこ",
+    "meaning": "kecelakaan"
+  },
+  {
+    "id": "24-16",
+    "day": 24,
+    "kanji": "交通",
+    "reading": "こうつう",
+    "meaning": "lalu lintas"
+  },
+  {
+    "id": "24-17",
+    "day": 24,
+    "kanji": "建物",
+    "reading": "たてもの",
+    "meaning": "bangunan"
+  },
+  {
+    "id": "24-18",
+    "day": 24,
+    "kanji": "救急車",
+    "reading": "きゅうきゅうしゃ",
+    "meaning": "ambulans"
+  },
+  {
+    "id": "24-19",
+    "day": 24,
+    "kanji": "雪",
+    "reading": "ゆき",
+    "meaning": "salju"
+  },
+  {
+    "id": "24-20",
+    "day": 24,
+    "kanji": "台風",
+    "reading": "たいふう",
+    "meaning": "angin topan"
+  },
+  {
+    "id": "24-21",
+    "day": 24,
+    "kanji": "原因",
+    "reading": "げんいん",
+    "meaning": "penyebab"
+  },
+  {
+    "id": "24-22",
+    "day": 24,
+    "kanji": "病院",
+    "reading": "びょういん",
+    "meaning": "rumah sakit"
+  },
+  {
+    "id": "24-23",
+    "day": 24,
+    "kanji": "波",
+    "reading": "なみ",
+    "meaning": "ombak"
+  },
+  {
+    "id": "24-24",
+    "day": 24,
+    "kanji": "天気予報",
+    "reading": "てんきよほう",
+    "meaning": "perkiraan cuaca"
+  },
+  {
+    "id": "24-25",
+    "day": 24,
+    "kanji": "森",
+    "reading": "もり",
+    "meaning": "hutan"
+  },
+  {
+    "id": "24-26",
+    "day": 24,
+    "kanji": "危ない",
+    "reading": "あぶない",
+    "meaning": "berbahaya"
+  },
+  {
+    "id": "24-27",
+    "day": 24,
+    "kanji": "安全",
+    "reading": "あんぜん",
+    "meaning": "aman"
+  },
+  {
+    "id": "24-28",
+    "day": 24,
+    "kanji": "暗い",
+    "reading": "くらい",
+    "meaning": "gelap"
+  },
+  {
+    "id": "24-29",
+    "day": 24,
+    "kanji": "悪い",
+    "reading": "わるい",
+    "meaning": "buruk, jelek"
+  },
+  {
+    "id": "24-30",
+    "day": 24,
+    "kanji": "寒い",
+    "reading": "さむい",
+    "meaning": "dingin"
+  },
+  {
+    "id": "25-12",
+    "day": 25,
+    "kanji": "近く",
+    "reading": "ちかく",
+    "meaning": "dekat"
+  },
+  {
+    "id": "25-14",
+    "day": 25,
+    "kanji": "せまい",
+    "reading": "せまい",
+    "meaning": "sempit"
+  },
+  {
+    "id": "25-15",
+    "day": 25,
+    "kanji": "広い",
+    "reading": "ひろい",
+    "meaning": "luas"
+  },
+  {
+    "id": "25-17",
+    "day": 25,
+    "kanji": "住所",
+    "reading": "じゅうしょ",
+    "meaning": "alamat rumah"
+  },
+  {
+    "id": "26-04",
+    "day": 26,
+    "kanji": "働く",
+    "reading": "はたらく",
+    "meaning": "bekerja"
+  },
+  {
+    "id": "26-05",
+    "day": 26,
+    "kanji": "入ります",
+    "reading": "いります",
+    "meaning": "memerlukan"
+  },
+  {
+    "id": "26-06",
+    "day": 26,
+    "kanji": "運転します",
+    "reading": "うんてんします",
+    "meaning": "menyetir"
+  },
+  {
+    "id": "26-07",
+    "day": 26,
+    "kanji": "捨てる",
+    "reading": "すてる",
+    "meaning": "membuang"
+  },
+  {
+    "id": "26-11",
+    "day": 26,
+    "kanji": "運動する",
+    "reading": "うんどうする",
+    "meaning": "berolahraga"
+  },
+  {
+    "id": "26-12",
+    "day": 26,
+    "kanji": "乗ります",
+    "reading": "のります",
+    "meaning": "naik"
+  },
+  {
+    "id": "26-13",
+    "day": 26,
+    "kanji": "寝ます",
+    "reading": "ねます",
+    "meaning": "tidur"
+  },
+  {
+    "id": "26-14",
+    "day": 26,
+    "kanji": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "sibuk"
+  },
+  {
+    "id": "26-16",
+    "day": 26,
+    "kanji": "必要",
+    "reading": "ひつよう",
+    "meaning": "diperlukan"
+  },
+  {
+    "id": "26-20",
+    "day": 26,
+    "kanji": "週末",
+    "reading": "しゅうまつ",
+    "meaning": "akhir pekan"
+  },
+  {
+    "id": "26-22",
+    "day": 26,
+    "kanji": "料理",
+    "reading": "りょうり",
+    "meaning": "masakan"
+  },
+  {
+    "id": "26-24",
+    "day": 26,
+    "kanji": "時間",
+    "reading": "じかん",
+    "meaning": "waktu"
+  },
+  {
+    "id": "26-25",
+    "day": 26,
+    "kanji": "生活",
+    "reading": "せいかつ",
+    "meaning": "kehidupan sehari-hari"
+  },
+  {
+    "id": "26-26",
+    "day": 26,
+    "kanji": "人生",
+    "reading": "じんせい",
+    "meaning": "kehidupan"
+  },
+  {
+    "id": "27-06",
+    "day": 27,
+    "kanji": "早く",
+    "reading": "はやく",
+    "meaning": "cepat"
+  },
+  {
+    "id": "27-08",
+    "day": 27,
+    "kanji": "生け花",
+    "reading": "いけばな",
+    "meaning": "seni merangkai bunga"
+  },
+  {
+    "id": "27-09",
+    "day": 27,
+    "kanji": "文化",
+    "reading": "ぶんか",
+    "meaning": "budaya"
+  },
+  {
+    "id": "27-11",
+    "day": 27,
+    "kanji": "お寺",
+    "reading": "おてら",
+    "meaning": "kuil Buddha"
+  },
+  {
+    "id": "27-12",
+    "day": 27,
+    "kanji": "神社",
+    "reading": "じんじゃ",
+    "meaning": "kuil Shinto"
+  },
+  {
+    "id": "27-15",
+    "day": 27,
+    "kanji": "すもう",
+    "reading": "すもう",
+    "meaning": "sumo"
+  },
+  {
+    "id": "27-16",
+    "day": 27,
+    "kanji": "着物",
+    "reading": "きもの",
+    "meaning": "kimono"
+  },
+  {
+    "id": "28-01",
+    "day": 28,
+    "kanji": "怒ります",
+    "reading": "おこります",
+    "meaning": "marah"
+  },
+  {
+    "id": "28-02",
+    "day": 28,
+    "kanji": "反対します",
+    "reading": "はんたいします",
+    "meaning": "menentang, tidak setuju"
+  },
+  {
+    "id": "28-03",
+    "day": 28,
+    "kanji": "調べます",
+    "reading": "しらべます",
+    "meaning": "mencari informasi"
+  },
+  {
+    "id": "28-04",
+    "day": 28,
+    "kanji": "下がります",
+    "reading": "さがります",
+    "meaning": "turun"
+  },
+  {
+    "id": "28-05",
+    "day": 28,
+    "kanji": "席を外します",
+    "reading": "せきをはずします",
+    "meaning": "meninggalkan tempat"
+  },
+  {
+    "id": "28-06",
+    "day": 28,
+    "kanji": "修正します",
+    "reading": "しゅうせいします",
+    "meaning": "merevisi"
+  },
+  {
+    "id": "28-07",
+    "day": 28,
+    "kanji": "説明します",
+    "reading": "せつめいします",
+    "meaning": "menjelaskan"
+  },
+  {
+    "id": "28-08",
+    "day": 28,
+    "kanji": "守ります",
+    "reading": "まもります",
+    "meaning": "mematuhi"
+  },
+  {
+    "id": "28-09",
+    "day": 28,
+    "kanji": "遅刻します",
+    "reading": "ちこくします",
+    "meaning": "terlambat"
+  },
+  {
+    "id": "28-10",
+    "day": 28,
+    "kanji": "首を切ります",
+    "reading": "くびをきります",
+    "meaning": "memecat"
+  },
+  {
+    "id": "28-11",
+    "day": 28,
+    "kanji": "詳しい",
+    "reading": "くわしい",
+    "meaning": "terperinci"
+  },
+  {
+    "id": "28-12",
+    "day": 28,
+    "kanji": "場合",
+    "reading": "ばあい",
+    "meaning": "keadaan, apabila"
+  },
+  {
+    "id": "28-13",
+    "day": 28,
+    "kanji": "理由",
+    "reading": "りゆう",
+    "meaning": "alasan"
+  },
+  {
+    "id": "28-14",
+    "day": 28,
+    "kanji": "人間関係",
+    "reading": "にんげんかんけい",
+    "meaning": "hubungan antarmanusia"
+  },
+  {
+    "id": "28-15",
+    "day": 28,
+    "kanji": "職場",
+    "reading": "しょくば",
+    "meaning": "tempat kerja"
+  },
+  {
+    "id": "28-16",
+    "day": 28,
+    "kanji": "お知らせ",
+    "reading": "おしらせ",
+    "meaning": "pengumuman"
+  },
+  {
+    "id": "28-17",
+    "day": 28,
+    "kanji": "本社",
+    "reading": "ほんしゃ",
+    "meaning": "kantor pusat"
+  },
+  {
+    "id": "28-18",
+    "day": 28,
+    "kanji": "支店",
+    "reading": "してん",
+    "meaning": "kantor cabang"
+  },
+  {
+    "id": "28-19",
+    "day": 28,
+    "kanji": "担当者",
+    "reading": "たんとうしゃ",
+    "meaning": "penanggung jawab"
+  },
+  {
+    "id": "28-20",
+    "day": 28,
+    "kanji": "意見",
+    "reading": "いけん",
+    "meaning": "pendapat"
+  },
+  {
+    "id": "28-21",
+    "day": 28,
+    "kanji": "外出",
+    "reading": "がいしゅつ",
+    "meaning": "berada di luar kantor"
+  },
+  {
+    "id": "28-22",
+    "day": 28,
+    "kanji": "不在",
+    "reading": "ふざい",
+    "meaning": "tidak berada di tempat"
+  },
+  {
+    "id": "28-23",
+    "day": 28,
+    "kanji": "許可",
+    "reading": "きょか",
+    "meaning": "izin"
+  },
+  {
+    "id": "28-24",
+    "day": 28,
+    "kanji": "規則",
+    "reading": "きそく",
+    "meaning": "peraturan"
+  },
+  {
+    "id": "28-25",
+    "day": 28,
+    "kanji": "原因",
+    "reading": "げんいん",
+    "meaning": "penyebab"
+  }
+]

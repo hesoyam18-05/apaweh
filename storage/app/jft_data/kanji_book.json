@@ -1,0 +1,337 @@
+[
+  {
+    "day": 1,
+    "topic": "Angka dan posisi",
+    "pages": [
+      {
+        "file": "day-01-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Angka dan posisi"
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "topic": "Waktu (bagian 1)",
+    "pages": [
+      {
+        "file": "day-02-1.jpg",
+        "width": 447,
+        "height": 1280,
+        "label": "Waktu (bagian 1)"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "topic": "Waktu (bagian 2)",
+    "pages": [
+      {
+        "file": "day-03-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Waktu (bagian 2)"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "topic": "Kata sifat (bagian 1)",
+    "pages": [
+      {
+        "file": "day-04-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Kata sifat (bagian 1)"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "topic": "Kata sifat (bagian 2)",
+    "pages": [
+      {
+        "file": "day-05-1.jpg",
+        "width": 483,
+        "height": 1280,
+        "label": "Kata sifat (bagian 2)"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "topic": "Anggota keluarga dan aktivitas di rumah",
+    "pages": [
+      {
+        "file": "day-06-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Anggota keluarga"
+      },
+      {
+        "file": "day-06-2.jpg",
+        "width": 510,
+        "height": 1280,
+        "label": "Aktivitas di rumah"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "topic": "Kehidupan sekolah",
+    "pages": [
+      {
+        "file": "day-07-1.jpg",
+        "width": 270,
+        "height": 1055,
+        "label": "Kehidupan sekolah"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "topic": "Alam dan hobi",
+    "pages": [
+      {
+        "file": "day-08-1.jpg",
+        "width": 363,
+        "height": 1280,
+        "label": "Alam dan hobi"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "topic": "Traveling (liburan)",
+    "pages": [
+      {
+        "file": "day-09-1.jpg",
+        "width": 387,
+        "height": 1280,
+        "label": "Traveling (liburan)"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "topic": "Acara perayaan",
+    "pages": [
+      {
+        "file": "day-10-1.jpg",
+        "width": 699,
+        "height": 1600,
+        "label": "Acara perayaan"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "topic": "Aktivitas di akhir pekan",
+    "pages": [
+      {
+        "file": "day-11-1.jpg",
+        "width": 507,
+        "height": 1280,
+        "label": "Aktivitas di akhir pekan"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "topic": "Kesehatan",
+    "pages": [
+      {
+        "file": "day-12-1.jpg",
+        "width": 419,
+        "height": 1280,
+        "label": "Kesehatan"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "topic": "Masakan",
+    "pages": [
+      {
+        "file": "day-13-1.jpg",
+        "width": 464,
+        "height": 1280,
+        "label": "Masakan"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "topic": "Kata kerja sehari-hari (bagian 1)",
+    "pages": [
+      {
+        "file": "day-14-1.jpg",
+        "width": 681,
+        "height": 1600,
+        "label": "Kata kerja sehari-hari (bagian 1)"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "topic": "Kosakata peralatan sehari-hari (bagian 2)",
+    "pages": [
+      {
+        "file": "day-15-1.jpg",
+        "width": 533,
+        "height": 1280,
+        "label": "Kosakata peralatan sehari-hari (bagian 2)"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "topic": "Kosakata ujian",
+    "pages": [
+      {
+        "file": "day-16-1.jpg",
+        "width": 704,
+        "height": 1600,
+        "label": "Kosakata ujian"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "topic": null,
+    "pages": []
+  },
+  {
+    "day": 18,
+    "topic": "Acara perayaan",
+    "pages": [
+      {
+        "file": "day-18-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Acara perayaan"
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "topic": "Aktivitas di bank dan kantor pos",
+    "pages": [
+      {
+        "file": "day-19-1.jpg",
+        "width": 513,
+        "height": 1280,
+        "label": "Aktivitas di bank dan kantor pos"
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "topic": "Internet",
+    "pages": [
+      {
+        "file": "day-20-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Internet"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "topic": "Rencana",
+    "pages": [
+      {
+        "file": "day-21-1.jpg",
+        "width": 714,
+        "height": 1600,
+        "label": "Rencana"
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "topic": "Tempat kerja lapangan",
+    "pages": [
+      {
+        "file": "day-22-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Tempat kerja lapangan"
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "topic": "Perasaan",
+    "pages": [
+      {
+        "file": "day-23-1.jpg",
+        "width": 504,
+        "height": 1280,
+        "label": "Perasaan"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "topic": "Bencana",
+    "pages": [
+      {
+        "file": "day-24-1.jpg",
+        "width": 710,
+        "height": 1600,
+        "label": "Bencana"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "topic": "Pindah rumah",
+    "pages": [
+      {
+        "file": "day-25-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Pindah rumah"
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "topic": "Hitori-gurashi (tinggal sendiri)",
+    "pages": [
+      {
+        "file": "day-26-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Hitori-gurashi (tinggal sendiri)"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "topic": "Budaya Jepang",
+    "pages": [
+      {
+        "file": "day-27-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Budaya Jepang"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "topic": "Permasalahan yang terjadi di tempat kerja",
+    "pages": [
+      {
+        "file": "day-28-1.jpg",
+        "width": 720,
+        "height": 1600,
+        "label": "Permasalahan yang terjadi di tempat kerja"
+      }
+    ]
+  }
+]

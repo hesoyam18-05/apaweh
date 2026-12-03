@@ -1,0 +1,1686 @@
+[
+  {
+    "id": 1,
+    "pattern": "Ｖると",
+    "meaning": "Jika/Kalau (Sebab, Akibat, konstan dan berurutan)",
+    "formation": "Ｖると",
+    "explanation": "Pola kalimat dalam kelompok Vる/ Bentuk kamus: Ｖると.",
+    "level": "A2",
+    "category": "Vる/ Bentuk kamus",
+    "examples": [
+      {
+        "jp": "このボタンを押すと、ドアがしまるんです。",
+        "furigana": "このボタンを押すと、ドアがしまるんです。",
+        "id": "Jika tombol ini ditekan, pintunya tertutup."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "pattern": "Vるつもりです",
+    "meaning": "Berencana",
+    "formation": "Vるつもりです",
+    "explanation": "Pola kalimat dalam kelompok Vる/ Bentuk kamus: Vるつもりです.",
+    "level": "A2",
+    "category": "Vる/ Bentuk kamus",
+    "examples": [
+      {
+        "jp": "とうきょうにいくつもりです。",
+        "furigana": "とうきょうにいくつもりです。",
+        "id": "Saya berencana pergi ke Tokyo."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "pattern": "Ｖることができます",
+    "meaning": "Bisa",
+    "formation": "Ｖることができます",
+    "explanation": "Pola kalimat dalam kelompok Vる/ Bentuk kamus: Ｖることができます.",
+    "level": "A2",
+    "category": "Vる/ Bentuk kamus",
+    "examples": [
+      {
+        "jp": "バドミントンをすることができます。",
+        "furigana": "バドミントンをすることができます。",
+        "id": "Bisa bermain Bulutangkis."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "pattern": "Vるまえに",
+    "meaning": "Sebelum",
+    "formation": "Vるまえに / KBのまえに",
+    "explanation": "Pola kalimat dalam kelompok Vる/ Bentuk kamus: Vるまえに / KBのまえに.",
+    "level": "A2",
+    "category": "Vる/ Bentuk kamus",
+    "examples": [
+      {
+        "jp": "たべるまえにおいのりしましょう。",
+        "furigana": "たべるまえにおいのりしましょう。",
+        "id": "Sebelum makan, mari berdoa."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "pattern": "Ｖるといいです",
+    "meaning": "Bagusnya (Menyarankan)",
+    "formation": "Ｖるといいです",
+    "explanation": "Pola kalimat dalam kelompok Vる/ Bentuk kamus: Ｖるといいです.",
+    "level": "A2",
+    "category": "Vる/ Bentuk kamus",
+    "examples": [
+      {
+        "jp": "おなかがすくとき、たべるといいです。",
+        "furigana": "おなかがすくとき、たべるといいです。",
+        "id": "Ketika perut lapar, bagusnya makan."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "pattern": "Ｖないでください",
+    "meaning": "Tolong jangan.",
+    "formation": "Ｖないでください",
+    "explanation": "Pola kalimat dalam kelompok Vない: Ｖないでください.",
+    "level": "A2",
+    "category": "Vない",
+    "examples": [
+      {
+        "jp": "ここにすわらないでください。",
+        "furigana": "ここにすわらないでください。",
+        "id": "Tolong jangan duduk disini."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "pattern": "なかなか～ません・ない",
+    "meaning": "-",
+    "formation": "なかなか～ません・ない",
+    "explanation": "Pola kalimat dalam kelompok Vない: なかなか～ません・ない.",
+    "level": "A2",
+    "category": "Vない",
+    "examples": [
+      {
+        "jp": "なかなかバスがきません。",
+        "furigana": "なかなかバスがきません。",
+        "id": "Busnya tak kunjung datang."
+      },
+      {
+        "jp": "なかなかあのひとがいかないよ。",
+        "furigana": "なかなかあのひとがいかないよ。",
+        "id": "Orang itu tak kunjung pergi"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "pattern": "Vなければなりません・ならない",
+    "meaning": "Harus.",
+    "formation": "Vなければなりません・ならない / Ｖなくちゃならない / Ｖなくちゃ / Ｖないといけません / Ｖなきゃ / Ｖなくてはいけません",
+    "explanation": "Pola kalimat dalam kelompok Vない: Vなければなりません・ならない / Ｖなくちゃならない / Ｖなくちゃ / Ｖないといけません / Ｖなきゃ / Ｖなくてはいけません.",
+    "level": "A2",
+    "category": "Vない",
+    "examples": [
+      {
+        "jp": "たべなければなりません",
+        "furigana": "たべなければなりません",
+        "id": "-"
+      },
+      {
+        "jp": "たべなくちゃならないたべなきゃ",
+        "furigana": "たべなくちゃならないたべなきゃ",
+        "id": "Harus makan."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "pattern": "しか＋ません・ない",
+    "meaning": "Hanya (Ada rasa penyesalan)",
+    "formation": "しか＋ません・ない",
+    "explanation": "Pola kalimat dalam kelompok Vない: しか＋ません・ない.",
+    "level": "A2",
+    "category": "Vない",
+    "examples": [
+      {
+        "jp": "私は200 漢字しかしりません。",
+        "furigana": "私は200 漢字しかしりません。",
+        "id": "Saya hanya mengetahui 200 Kanji."
+      },
+      {
+        "jp": "けんさんはやさいしかたべません。",
+        "furigana": "けんさんはやさいしかたべません。",
+        "id": "Sdr Ken hanya makan sayur-sayuran."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "pattern": "Ｖたことがあります",
+    "meaning": "Pernah",
+    "formation": "Ｖたことがあります",
+    "explanation": "Pola kalimat dalam kelompok Vた: Ｖたことがあります.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "とうきょうにいたことがあります",
+        "furigana": "とうきょうにいたことがあります",
+        "id": "Saya pernah pergi ke Tokyo."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "pattern": "Vたばかりです",
+    "meaning": "Baru saja",
+    "formation": "Vたばかりです",
+    "explanation": "Pola kalimat dalam kelompok Vた: Vたばかりです.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "たべたばかりです。",
+        "furigana": "たべたばかりです。",
+        "id": "Baru makan."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "pattern": "Ｖたら",
+    "meaning": "Kalau (Pengandaian, kejadian secara terbatas)",
+    "formation": "Ｖたら",
+    "explanation": "Pola kalimat dalam kelompok Vた: Ｖたら.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "とうきょうにいったらおかしをかってください。",
+        "furigana": "とうきょうにいったらおかしをかってください。",
+        "id": "Kalau pergi ke Tokyo, tolong beli cemilan."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "pattern": "Vたり、Ｖたりします",
+    "meaning": "Saya melakukan, melakukan",
+    "formation": "Vたり、Ｖたりします",
+    "explanation": "Pola kalimat dalam kelompok Vた: Vたり、Ｖたりします.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "きょうはサワーをあびたり、ごはんをたべたりしました。",
+        "furigana": "きょうはサワーをあびたり、ごはんをたべたりしました。",
+        "id": "Hari ini saya mandi, dan makan."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "pattern": "Ｖたあとで",
+    "meaning": "Setelah",
+    "formation": "Ｖたあとで / ＫＢのあとで",
+    "explanation": "Pola kalimat dalam kelompok Vた: Ｖたあとで / ＫＢのあとで.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "ごはんをたべたあとで、てをあらってください",
+        "furigana": "ごはんをたべたあとで、てをあらってください",
+        "id": "Setelah makan, tolong cuci tangan."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "pattern": "Vたまま",
+    "meaning": "Dibiarkan begitu saja",
+    "formation": "Vたまま",
+    "explanation": "Pola kalimat dalam kelompok Vた: Vたまま.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "このでんきはすいたままです。",
+        "furigana": "このでんきはすいたままです。",
+        "id": "Lampu ini dibiarkan menyala begitu saja."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "pattern": "Ｖたらいいです",
+    "meaning": "bagusnya",
+    "formation": "Ｖたらいいです",
+    "explanation": "Pola kalimat dalam kelompok Vた: Ｖたらいいです.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "とうきょうにいったらいいです。",
+        "furigana": "とうきょうにいったらいいです。",
+        "id": "Bagusnya pergi ke Tokyo."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "pattern": "Ｖたちゃだめ",
+    "meaning": "Jangan",
+    "formation": "Ｖたちゃだめ / Ｖだじゃだめ",
+    "explanation": "Pola kalimat dalam kelompok Vた: Ｖたちゃだめ / Ｖだじゃだめ.",
+    "level": "A2",
+    "category": "Vた",
+    "examples": [
+      {
+        "jp": "このたべものはたべちゃだめです。",
+        "furigana": "このたべものはたべちゃだめです。",
+        "id": "Jangan makan makanan ini"
+      },
+      {
+        "jp": "あぶないですから、このかわでおよいじゃでめです。",
+        "furigana": "あぶないですから、このかわでおよいじゃでめです。",
+        "id": "Karena berbahaya, jangan berenang di sungai ini."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "pattern": "Ｖてください",
+    "meaning": "Tolong",
+    "formation": "Ｖてください",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてください.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "このたべものはてべてください。",
+        "furigana": "このたべものはてべてください。",
+        "id": "Tolong makan makanan ini."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "pattern": "Vてもいいですか",
+    "meaning": "Bolehkah?",
+    "formation": "Vてもいいですか",
+    "explanation": "Pola kalimat dalam kelompok Vて: Vてもいいですか.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "このたべものはたべてもいいですか。",
+        "furigana": "このたべものはたべてもいいですか。",
+        "id": "Bolehkah saya makan makanan ini?"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "pattern": "Ｖています",
+    "meaning": "Sedang",
+    "formation": "Ｖています",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖています.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "ラメンをたべています。",
+        "furigana": "ラメンをたべています。",
+        "id": "Saya sedang makan ramen."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "pattern": "Vてから",
+    "meaning": "Setelah",
+    "formation": "Vてから",
+    "explanation": "Pola kalimat dalam kelompok Vて: Vてから.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "たべてから、わたしはともだちとあそびます。",
+        "furigana": "たべてから、わたしはともだちとあそびます。",
+        "id": "Setelah makan, saya dan teman bermain."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "pattern": "Ｖても",
+    "meaning": "Meskipun",
+    "formation": "Ｖても / KSい+くても / KSな+でも / KB +でも",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖても / KSい+くても / KSな+でも / KB +でも.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "たべても、まだおなかがすいています。",
+        "furigana": "たべても、まだおなかがすいています。",
+        "id": "Meskipun makan, masih lapar."
+      },
+      {
+        "jp": "たかくても、あのかばんをかいました。",
+        "furigana": "たかくても、あのかばんをかいました。",
+        "id": "Meskipun mahal, saya tetap membeli tas itu."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "pattern": "Ｖてあげます",
+    "meaning": "Memberikan+KK tambahan",
+    "formation": "Ｖてあげます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてあげます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "わたしはさとうさんにほんをかしてあげます",
+        "furigana": "わたしはさとうさんにほんをかしてあげます",
+        "id": "Saya meminjamkan (Memberi) buku kepada Sdr Sato"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "pattern": "Ｖてもらいます",
+    "meaning": "Menerima+KK tambahan",
+    "formation": "Ｖてもらいます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてもらいます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "わたしはさとうさんにほんをかりてもらいます。",
+        "furigana": "わたしはさとうさんにほんをかりてもらいます。",
+        "id": "Saya meminjam (menerima) buku dari Sdr Satou."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "pattern": "Ｖてくれます",
+    "meaning": "Memberikan + KK tambahan (Untuk saya)",
+    "formation": "Ｖてくれます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてくれます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "さとうさんはわたしにほんをかりてくれます。",
+        "furigana": "さとうさんはわたしにほんをかりてくれます。",
+        "id": "Sdr Satou meminjamkan (Memberi) buku kepada saya"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "pattern": "Ｖて",
+    "meaning": "Karena",
+    "formation": "Ｖて / KSい+くて / KSな+ で / KB + で",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖて / KSい+くて / KSな+ で / KB + で.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "たべて、おなかがいっぱいです。",
+        "furigana": "たべて、おなかがいっぱいです。",
+        "id": "Karena makan, saya kenyang."
+      },
+      {
+        "jp": "からくて、たべられません。",
+        "furigana": "からくて、たべられません。",
+        "id": "Karena pedas, saya tidak bisa makan."
+      },
+      {
+        "jp": "じこで、このでんしゃがうごかない。",
+        "furigana": "じこで、このでんしゃがうごかない。",
+        "id": "Karena kecelakaan, Kereta ini tidak bergerak."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "pattern": "Ｖてもらえませんか。",
+    "meaning": "Sudikah",
+    "formation": "Ｖてもらえませんか。",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてもらえませんか。.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "わたしにおしえてもらえませんか。",
+        "furigana": "わたしにおしえてもらえませんか。",
+        "id": "Sudikah/maukah memberitahu saya?"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "pattern": "Ｖてみます",
+    "meaning": "mencoba",
+    "formation": "Ｖてみます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてみます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "とうきょうにいってみたいです。",
+        "furigana": "とうきょうにいってみたいです。",
+        "id": "Ingin mencoba pergi ke Tokyo."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "pattern": "Ｖてはいけません",
+    "meaning": "Dilarang",
+    "formation": "Ｖてはいけません",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてはいけません.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "きょうしつにはいてはいけません",
+        "furigana": "きょうしつにはいてはいけません",
+        "id": "Dilarang masuk ke kelas."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "pattern": "Ｖていきます",
+    "meaning": "-",
+    "formation": "Ｖていきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖていきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "ここから、あるいていきます。",
+        "furigana": "ここから、あるいていきます。",
+        "id": "Pergi dari sini dengan berjalan kaki"
+      },
+      {
+        "jp": "ジャカルタからスラバヤまででんしゃにのっていきます。",
+        "furigana": "ジャカルタからスラバヤまででんしゃにのっていきます。",
+        "id": "Pergi dari Jakarta sampai Surabaya dengan Kereta Api."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "pattern": "Ｖていきます",
+    "meaning": "-",
+    "formation": "Ｖていきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖていきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "かわいふくをきていきます。",
+        "furigana": "かわいふくをきていきます。",
+        "id": "Pergi dengan memakai pakaian cantik."
+      },
+      {
+        "jp": "ぼうしをかぶっていきます。",
+        "furigana": "ぼうしをかぶっていきます。",
+        "id": "Pergi dengan memakai topi."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "pattern": "Ｖていきます",
+    "meaning": "-",
+    "formation": "Ｖていきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖていきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "おなかがすきました。レストランでたべていきます。",
+        "furigana": "おなかがすきました。レストランでたべていきます。",
+        "id": "Saya lapar. Akan pergi makan di Restaurant."
+      },
+      {
+        "jp": "としょかんでべんきょうしていきます。",
+        "furigana": "としょかんでべんきょうしていきます。",
+        "id": "Akan pergi belajar di Perpustakaan."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "pattern": "Ｖてきます",
+    "meaning": "-",
+    "formation": "Ｖてきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "ここまであるいてきました。",
+        "furigana": "ここまであるいてきました。",
+        "id": "Datang sampai di sini dengan berjalan kaki."
+      },
+      {
+        "jp": "デポクからジャカルタまででんしゃにのってきました。",
+        "furigana": "デポクからジャカルタまででんしゃにのってきました。",
+        "id": "Datang Dari Depok sampai Jakarta dengan Kereta api."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "pattern": "Ｖてきます",
+    "meaning": "-",
+    "formation": "Ｖてきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "かわいふくをきてきました。",
+        "furigana": "かわいふくをきてきました。",
+        "id": "Datang dengan memakai pakaian cantik."
+      },
+      {
+        "jp": "ぼうしをかぶってきました。",
+        "furigana": "ぼうしをかぶってきました。",
+        "id": "Datang dengan memakai topi."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "pattern": "Ｖてきます",
+    "meaning": "-",
+    "formation": "Ｖてきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "ラメンをかってきます。",
+        "furigana": "ラメンをかってきます。",
+        "id": "Membeli ramen dan Kembali lagi."
+      },
+      {
+        "jp": "トイレにいってきてもいいですか。",
+        "furigana": "トイレにいってきてもいいですか。",
+        "id": "Bolehkah saya pergi ke toilet (datang kembali)"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "pattern": "Ｖているひと",
+    "meaning": "-",
+    "formation": "Ｖているひと",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖているひと.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "やまださんはあのコピーしているひとです。",
+        "furigana": "やまださんはあのコピーしているひとです。",
+        "id": "Sdr Yamada adalah orang yang sedang mengkopi itu."
+      },
+      {
+        "jp": "グプタさんはあのすわっているひとです。",
+        "furigana": "グプタさんはあのすわっているひとです。",
+        "id": "Sdr Gupta adalah orang yang sedang duduk itu."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "pattern": "まだＶています",
+    "meaning": "-",
+    "formation": "まだＶています",
+    "explanation": "Pola kalimat dalam kelompok Vて: まだＶています.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "わたしはまだたべていますね。",
+        "furigana": "わたしはまだたべていますね。",
+        "id": "Saya masih makan."
+      },
+      {
+        "jp": "きのこさんはまだこのほんをよんでいます。",
+        "furigana": "きのこさんはまだこのほんをよんでいます。",
+        "id": "Sdr Kinoko masih membaca buku ini."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "pattern": "まだＶていません",
+    "meaning": "-",
+    "formation": "まだＶていません",
+    "explanation": "Pola kalimat dalam kelompok Vて: まだＶていません.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "もうたべましたか",
+        "furigana": "もうたべましたか",
+        "id": "B:"
+      },
+      {
+        "jp": "いいえ、まだたべていません。",
+        "furigana": "いいえ、まだたべていません。",
+        "id": "A: Apakah sudah makan? B: Belum."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "pattern": "Ｖてしまいました・しまった",
+    "meaning": "-",
+    "formation": "Ｖてしまいました・しまった",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてしまいました・しまった.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "わたしのさいふをわすれてしまいました。",
+        "furigana": "わたしのさいふをわすれてしまいました。",
+        "id": "Saya lupa (ketinggalan) dompet saya. (Menyesal)"
+      },
+      {
+        "jp": "さいふをなくしてしまいました",
+        "furigana": "さいふをなくしてしまいました",
+        "id": "Kehilangan dompet (Menyesal)"
+      },
+      {
+        "jp": "みちにまよってしまいました。",
+        "furigana": "みちにまよってしまいました。",
+        "id": "Tersesat di jalan (Menyatakan penderitaan dan rasa kesal)"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "pattern": "Ｖておきます",
+    "meaning": "-",
+    "formation": "Ｖておきます",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖておきます.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "たべるまえにてをあらっておきます。",
+        "furigana": "たべるまえにてをあらっておきます。",
+        "id": "Sebelum makan mencuci tangan terlebih dahulu."
+      },
+      {
+        "jp": "あそんだあとで、サワーをあびておいてください",
+        "furigana": "あそんだあとで、サワーをあびておいてください",
+        "id": "Setelah bermain, tolong mandi terlebih dahulu."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "pattern": "Ｖてありがとう= Terimakasih karena",
+    "meaning": "-",
+    "formation": "Ｖてありがとう= Terimakasih karena / Ｖてすみません= Maaf karena / Ｖてよかった= Syukurlah karena",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてありがとう= Terimakasih karena / Ｖてすみません= Maaf karena / Ｖてよかった= Syukurlah karena.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "ここにきてありがとう。",
+        "furigana": "ここにきてありがとう。",
+        "id": "Terimakasih karena (sudah) datang kesini."
+      },
+      {
+        "jp": "おくれてすみません。",
+        "furigana": "おくれてすみません。",
+        "id": "Maaf karena terlambat."
+      },
+      {
+        "jp": "ごうかくしてよかったね。",
+        "furigana": "ごうかくしてよかったね。",
+        "id": "Syukurlah karena lulus."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "pattern": "Ｖてあります",
+    "meaning": "-",
+    "formation": "Ｖてあります",
+    "explanation": "Pola kalimat dalam kelompok Vて: Ｖてあります.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "つくえのうえにパソコンがおいてあります。",
+        "furigana": "つくえのうえにパソコンがおいてあります。",
+        "id": "Komputer terletak di atas meja."
+      },
+      {
+        "jp": "ドアがあけてあります。",
+        "furigana": "ドアがあけてあります。",
+        "id": "Pintu terbuka."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "pattern": "どんなに/いくら",
+    "meaning": "-",
+    "formation": "どんなに/いくら",
+    "explanation": "Pola kalimat dalam kelompok Vて: どんなに/いくら.",
+    "level": "A2",
+    "category": "Vて",
+    "examples": [
+      {
+        "jp": "Vくても",
+        "furigana": "Vくても",
+        "id": "-"
+      },
+      {
+        "jp": "KSいくても",
+        "furigana": "KSいくても",
+        "id": "-"
+      },
+      {
+        "jp": "KSなでも",
+        "furigana": "KSなでも",
+        "id": "-"
+      },
+      {
+        "jp": "KB でもいくらたべてもおなかがいっぱいになりません。",
+        "furigana": "KB でもいくらたべてもおなかがいっぱいになりません。",
+        "id": "Sebanyak apapun yang saya makan, perutku sama sekali tidak kenyang."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "pattern": "ますMenjadi たい",
+    "meaning": "-",
+    "formation": "ますMenjadi たい",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi たい.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "とうきょうにいきたいです。",
+        "furigana": "とうきょうにいきたいです。",
+        "id": "Saya ingin pergi ke Tokyo."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "pattern": "ますMenjadi ながら",
+    "meaning": "-",
+    "formation": "ますMenjadi ながら",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi ながら.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "たべながらきいてください。",
+        "furigana": "たべながらきいてください。",
+        "id": "Sambil makan, tolong dengarkan."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "pattern": "ますMenjadi やすい",
+    "meaning": "-",
+    "formation": "ますMenjadi やすい",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi やすい.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "このまちはすみやすいですね。",
+        "furigana": "このまちはすみやすいですね。",
+        "id": "Kota ini mudah ditinggali (Nyaman)."
+      },
+      {
+        "jp": "ますMenjadi にくい",
+        "furigana": "ますMenjadi にくい",
+        "id": "Arti: Sulit di~"
+      },
+      {
+        "jp": "このはしはつかいにくいです。",
+        "furigana": "このはしはつかいにくいです。",
+        "id": "Sumpit ini sulit digunakan."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "pattern": "ますMenjadi すぎる",
+    "meaning": "-",
+    "formation": "ますMenjadi すぎる",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi すぎる.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "タバコをすいすぎます。",
+        "furigana": "タバコをすいすぎます。",
+        "id": "Terlalu banyak merokok."
+      },
+      {
+        "jp": "KS-い+すぎる",
+        "furigana": "KS-い+すぎる",
+        "id": "-"
+      },
+      {
+        "jp": "KS-な+すぎるあますぎる。",
+        "furigana": "KS-な+すぎるあますぎる。",
+        "id": "Terlalu manis"
+      },
+      {
+        "jp": "きれいすぎる。",
+        "furigana": "きれいすぎる。",
+        "id": "Terlalu bersih."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "pattern": "ますMenjadi そうです",
+    "meaning": "-",
+    "formation": "ますMenjadi そうです",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi そうです.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "あめがふりそうですね。",
+        "furigana": "あめがふりそうですね。",
+        "id": "Kelihatannya akan turun hujan"
+      },
+      {
+        "jp": "KS-い+そうです",
+        "furigana": "KS-い+そうです",
+        "id": "-"
+      },
+      {
+        "jp": "KS-な+そうですこのほんはおもしろそうですね",
+        "furigana": "KS-な+そうですこのほんはおもしろそうですね",
+        "id": "Kelihatannya buku ini menarik."
+      },
+      {
+        "jp": "かのじょはしんせつそうですね。",
+        "furigana": "かのじょはしんせつそうですね。",
+        "id": "Kelihatannya dia ramah."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "pattern": "ますMenjadi かた",
+    "meaning": "-",
+    "formation": "ますMenjadi かた",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi かた.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "このコピーきのすかいかたはおしえてもらえませんか。",
+        "furigana": "このコピーきのすかいかたはおしえてもらえませんか。",
+        "id": "Maukah anda memberitahu cara menggunakan mesin fotocopy ini?"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "pattern": "ますMenjadi つづける",
+    "meaning": "-",
+    "formation": "ますMenjadi つづける",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi つづける.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "あきちゃんはテレビをみつづけますね。",
+        "furigana": "あきちゃんはテレビをみつづけますね。",
+        "id": "Aki-Chan terus menerus menonton Televisi."
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "pattern": "ますMenjadi にいきます",
+    "meaning": "-",
+    "formation": "ますMenjadi にいきます / ますMenjadi にきます / ますMenjadi にかえります",
+    "explanation": "Pola kalimat dalam kelompok Vます: ますMenjadi にいきます / ますMenjadi にきます / ますMenjadi にかえります.",
+    "level": "A2",
+    "category": "Vます",
+    "examples": [
+      {
+        "jp": "きのう、レストランにたべにいきました。",
+        "furigana": "きのう、レストランにたべにいきました。",
+        "id": "Kemarin, saya pergi makan ke Restaurant."
+      },
+      {
+        "jp": "ともだちはにほんからわたしにおみまいしにきます。",
+        "furigana": "ともだちはにほんからわたしにおみまいしにきます。",
+        "id": "Teman datang dari Jepang untuk menjenguk saya."
+      },
+      {
+        "jp": "いえにシャツをせんたくしにかえります。",
+        "furigana": "いえにシャツをせんたくしにかえります。",
+        "id": "Pulang ke rumah untuk mencuci Baju."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "pattern": "ＶBentuk Biasa とおもいます",
+    "meaning": "Saya rasa, saya kira.",
+    "formation": "ＶBentuk Biasa とおもいます",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: ＶBentuk Biasa とおもいます.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Ｖる",
+        "furigana": "Ｖる",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖない",
+        "furigana": "Ｖない",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖた",
+        "furigana": "Ｖた",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖている",
+        "furigana": "Ｖている",
+        "id": "-"
+      },
+      {
+        "jp": "Sifat い",
+        "furigana": "Sifat い",
+        "id": "-"
+      },
+      {
+        "jp": "Sifat な+ だ",
+        "furigana": "Sifat な+ だ",
+        "id": "-"
+      },
+      {
+        "jp": "KB + だすねおさんはおもしろいひとだとおもいます。",
+        "furigana": "KB + だすねおさんはおもしろいひとだとおもいます。",
+        "id": "Saya rasa Sdr Suneo adalah orang yang ramah."
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "pattern": "ＶBentuk Biasa といいます",
+    "meaning": "Katanya/Berkata.",
+    "formation": "ＶBentuk Biasa といいます",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: ＶBentuk Biasa といいます.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Ｖる",
+        "furigana": "Ｖる",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖない",
+        "furigana": "Ｖない",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖた",
+        "furigana": "Ｖた",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖている",
+        "furigana": "Ｖている",
+        "id": "-"
+      },
+      {
+        "jp": "Sifat い",
+        "furigana": "Sifat い",
+        "id": "-"
+      },
+      {
+        "jp": "Sifat な+ だ",
+        "furigana": "Sifat な+ だ",
+        "id": "-"
+      },
+      {
+        "jp": "KB + だかのじょはきれいだといいます。",
+        "furigana": "KB + だかのじょはきれいだといいます。",
+        "id": "Katanya, Pacar (perempuan) nya cantik."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "pattern": "ＶBentuk Biasa とき",
+    "meaning": "Ketika.",
+    "formation": "ＶBentuk Biasa とき",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: ＶBentuk Biasa とき.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Ｖる",
+        "furigana": "Ｖる",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖない",
+        "furigana": "Ｖない",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖた",
+        "furigana": "Ｖた",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖている",
+        "furigana": "Ｖている",
+        "id": "-"
+      },
+      {
+        "jp": "Sifat い",
+        "furigana": "Sifat い",
+        "id": "-"
+      },
+      {
+        "jp": "Sifat な（な）",
+        "furigana": "Sifat な（な）",
+        "id": "-"
+      },
+      {
+        "jp": "KB + のハンサムなとき、じしんがあるよ。",
+        "furigana": "KB + のハンサムなとき、じしんがあるよ。",
+        "id": "Ketika ganteng, jadi percaya diri."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "pattern": "Ｖる+ KB",
+    "meaning": "Suatu hal yang di~",
+    "formation": "Ｖる+ KB",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる+ KB.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "つくるりょうりです。",
+        "furigana": "つくるりょうりです。",
+        "id": "Masakan yang dibuat/akan dibuat."
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "pattern": "Ｖた+KB",
+    "meaning": "Suatu hal yang sudah di~",
+    "formation": "Ｖた+KB",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖた+KB.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "つくったりょうりです。",
+        "furigana": "つくったりょうりです。",
+        "id": "Masakan yang sudah dibuat."
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "pattern": "V Bentuk Biasa かもしれません。",
+    "meaning": "Mungkin",
+    "formation": "V Bentuk Biasa かもしれません。",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: V Bentuk Biasa かもしれません。.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Ｖる",
+        "furigana": "Ｖる",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖない",
+        "furigana": "Ｖない",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖた",
+        "furigana": "Ｖた",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖているまろこちゃんはあびているかもしれません。",
+        "furigana": "Ｖているまろこちゃんはあびているかもしれません。",
+        "id": "Mungkin Maroko sedang mandi."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "pattern": "Ｖる＋のに",
+    "meaning": "Untuk",
+    "formation": "Ｖる＋のに",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる＋のに.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "JFTにごうかくするのに、ずっとべんきょうしなきゃ。",
+        "furigana": "JFTにごうかくするのに、ずっとべんきょうしなきゃ。",
+        "id": "Untuk lulus JFT, harus belajar terus menerus."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "pattern": "Ｖた＋のに",
+    "meaning": "Padahal~Tetapi~",
+    "formation": "Ｖた＋のに",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖた＋のに.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "いっしょうけんめいべんきょうしたのに、ごうかくしませんでしたね。",
+        "furigana": "いっしょうけんめいべんきょうしたのに、ごうかくしませんでしたね。",
+        "id": "Padahal sudah belajar dengan sungguh, tetapi tidak lulus."
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "pattern": "KS い",
+    "meaning": "Padahal~Tetapi~",
+    "formation": "KS い / KS な(な) / KB+な / V Bentuk Biasa + ため(に)、Kalimat Akibat.",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: KS い / KS な(な) / KB+な / V Bentuk Biasa + ため(に)、Kalimat Akibat..",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Ｖた",
+        "furigana": "Ｖた",
+        "id": "-"
+      },
+      {
+        "jp": "KSい",
+        "furigana": "KSい",
+        "id": "-"
+      },
+      {
+        "jp": "KSな(な)",
+        "furigana": "KSな(な)",
+        "id": "-"
+      },
+      {
+        "jp": "KB+のこうつじこにあったため、かいしゃをやすみました。",
+        "furigana": "KB+のこうつじこにあったため、かいしゃをやすみました。",
+        "id": "Karena mengalami kecelakaan, tidak masuk kerja."
+      },
+      {
+        "jp": "＋のににちようびなのに、がっこうにいきました。",
+        "furigana": "＋のににちようびなのに、がっこうにいきました。",
+        "id": "Padahal hari minggu, tetapi saya berangkat ke sekolah."
+      },
+      {
+        "jp": "すきなのに、“すき” といえません。",
+        "furigana": "すきなのに、“すき” といえません。",
+        "id": "Padahal suka, tapi tidak bisa bilang suka."
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "pattern": "Ｖる＋ために",
+    "meaning": "Untuk",
+    "formation": "Ｖる＋ために",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる＋ために.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "けっこんするためにおかねをためています。",
+        "furigana": "けっこんするためにおかねをためています。",
+        "id": "Saya sedang menabung untuk menikah."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "pattern": "KB のために",
+    "meaning": "Untuk",
+    "formation": "KB のために",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: KB のために.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "けんこうのために、はやくねましょう。",
+        "furigana": "けんこうのために、はやくねましょう。",
+        "id": "Mari tidur cepat untuk kesehatan. Kata Kerja bertemu Kata Sifat"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "pattern": "Ｖる/Ｖない＋のが+ KS Spesial",
+    "meaning": "-",
+    "formation": "Ｖる/Ｖない＋のが+ KS Spesial",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる/Ｖない＋のが+ KS Spesial.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "(すき、きらい、じょうず、へた、おそい、はやい)",
+        "furigana": "(すき、きらい、じょうず、へた、おそい、はやい)",
+        "id": "Arti: Melakukan KK tersebut adalah hal yang (Sesuai KS)"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "pattern": "Ｖる/Ｖない＋のは+ KS Tidak Spesial",
+    "meaning": "-",
+    "formation": "Ｖる/Ｖない＋のは+ KS Tidak Spesial",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる/Ｖない＋のは+ KS Tidak Spesial.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "にほんごをべんきょうするのがすきです。",
+        "furigana": "にほんごをべんきょうするのがすきです。",
+        "id": "Belajar Bahasa Jepang adalah hal yang saya suka."
+      },
+      {
+        "jp": "にほんごをべんきょうするのはおもしろいです。",
+        "furigana": "にほんごをべんきょうするのはおもしろいです。",
+        "id": "Belajar Bahasa Jepang adalah hal yang menarik."
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "pattern": "Ｖた/Ｖない+ ほうがいいです。",
+    "meaning": "-",
+    "formation": "Ｖた/Ｖない+ ほうがいいです。",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖた/Ｖない+ ほうがいいです。.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "くすりをのんだほうがいいです。",
+        "furigana": "くすりをのんだほうがいいです。",
+        "id": "Lebih baik / Bagusnya minum obat."
+      },
+      {
+        "jp": "いえにかえったほうがいいです。",
+        "furigana": "いえにかえったほうがいいです。",
+        "id": "Lebih baik / Bagusnya pulang ke rumah."
+      },
+      {
+        "jp": "ひらがなでかかないほうがいいですが、かんじでかいたほうがいいです。",
+        "furigana": "ひらがなでかかないほうがいいですが、かんじでかいたほうがいいです。",
+        "id": "Lebih baik tidak ditulis dengan Romaji, tetapi bagusnya ditulis dengan Kanji."
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "pattern": "Vられる/Vられない+ ように＋なる。",
+    "meaning": "-",
+    "formation": "Vられる/Vられない+ ように＋なる。",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Vられる/Vられない+ ように＋なる。.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "いもうとはじてんしゃにのれるようになります。",
+        "furigana": "いもうとはじてんしゃにのれるようになります。",
+        "id": "Adik perempuan menjadi bisa naik sepeda."
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "pattern": "~ように、～",
+    "meaning": "-",
+    "formation": "~ように、～",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: ~ように、～.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Vられる/Ｖられない",
+        "furigana": "Vられる/Ｖられない",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖる",
+        "furigana": "Ｖる",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖない",
+        "furigana": "Ｖない",
+        "id": "-"
+      },
+      {
+        "jp": "にほんごがはなせるように、まいにちれんしゅうします。",
+        "furigana": "にほんごがはなせるように、まいにちれんしゅうします。",
+        "id": "Agar bisa berbicara Bahasa Jepang, Setiap hari latihan."
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "pattern": "Ｖる/Ｖない+ ように+します",
+    "meaning": "-",
+    "formation": "Ｖる/Ｖない+ ように+します",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる/Ｖない+ ように+します.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "からだはどんどんふとったので、ダイエットをするようにします。",
+        "furigana": "からだはどんどんふとったので、ダイエットをするようにします。",
+        "id": "Karena badan bertambah besar, berusaha diet."
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "pattern": "Ｖる/ Ｖない＋ように＋しています。",
+    "meaning": "-",
+    "formation": "Ｖる/ Ｖない＋ように＋しています。",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖる/ Ｖない＋ように＋しています。.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "けんこうのために、タバコをすわないようにしています。",
+        "furigana": "けんこうのために、タバコをすわないようにしています。",
+        "id": "Untuk Kesehatan, sedang berusaha untuk tidak merokok"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "pattern": "Ｖ＋おう＋とおもいます",
+    "meaning": "-",
+    "formation": "Ｖ＋おう＋とおもいます",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖ＋おう＋とおもいます.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "かくmenjadi かこう",
+        "furigana": "かくmenjadi かこう",
+        "id": "Golongan II: Vokal “RU” diubah menjadi “You”"
+      },
+      {
+        "jp": "たべるmenjadi たべよう",
+        "furigana": "たべるmenjadi たべよう",
+        "id": "Golongan III"
+      },
+      {
+        "jp": "するmenjadi しよう",
+        "furigana": "するmenjadi しよう",
+        "id": "-"
+      },
+      {
+        "jp": "くるmenjadi こようにほんにいこうとおもっています。",
+        "furigana": "くるmenjadi こようにほんにいこうとおもっています。",
+        "id": "Saya sedang berencana/bermaksud pergi Ke Jepang"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "pattern": "V Bentuk Biasa + Sou desu.",
+    "meaning": "-",
+    "formation": "V Bentuk Biasa + Sou desu. / KSい＋そうです / KSな＋だ＋そうです / KB+だ＋そうです",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: V Bentuk Biasa + Sou desu. / KSい＋そうです / KSな＋だ＋そうです / KB+だ＋そうです.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "チャチャさんはせんせいだそうです。",
+        "furigana": "チャチャさんはせんせいだそうです。",
+        "id": "Katanya, Sdri Chacha adalah seorang guru."
+      },
+      {
+        "jp": "にほんのまちではきれいだそうです。",
+        "furigana": "にほんのまちではきれいだそうです。",
+        "id": "Katanya, Kota di Jepang Bersih."
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "pattern": "Vる＋ところです",
+    "meaning": "-",
+    "formation": "Vる＋ところです",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Vる＋ところです.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "KK Waktu: いまから、これからいまからしゃちょうさまはたべるところです。",
+        "furigana": "KK Waktu: いまから、これからいまからしゃちょうさまはたべるところです。",
+        "id": "Mulai sekarang, Shachou baru aja mau makan."
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "pattern": "Vている＋ところです",
+    "meaning": "-",
+    "formation": "Vている＋ところです",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Vている＋ところです.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "KK Waktu: いまいま、しゃちょうさまはたべているんです。",
+        "furigana": "KK Waktu: いまいま、しゃちょうさまはたべているんです。",
+        "id": "Sekarang, Shachou sedang makan."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "pattern": "Ｖた＋ところです。",
+    "meaning": "-",
+    "formation": "Ｖた＋ところです。",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: Ｖた＋ところです。.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Arti: Baru saja dilakukan (Lebih baru dari Vたばかり)",
+        "furigana": "Arti: Baru saja dilakukan (Lebih baru dari Vたばかり)",
+        "id": "-"
+      },
+      {
+        "jp": "KK Waktu: さっき、たったいまたったいま、けんさんはいえにかえったところです。",
+        "furigana": "KK Waktu: さっき、たったいまたったいま、けんさんはいえにかえったところです。",
+        "id": "Baru saja, Sdr Ken pulang ke rumah."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "pattern": "ＶBentuk biasa＋でしょう/だろう。",
+    "meaning": "-",
+    "formation": "ＶBentuk biasa＋でしょう/だろう。",
+    "explanation": "Pola kalimat dalam kelompok Bentuk Biasa (ふつ）: ＶBentuk biasa＋でしょう/だろう。.",
+    "level": "A2",
+    "category": "Bentuk Biasa (ふつ）",
+    "examples": [
+      {
+        "jp": "Arti : kemungkinan / Perkiraan > dari かも",
+        "furigana": "Arti : kemungkinan / Perkiraan > dari かも",
+        "id": "Syarat:"
+      },
+      {
+        "jp": "Ｖる",
+        "furigana": "Ｖる",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖない",
+        "furigana": "Ｖない",
+        "id": "-"
+      },
+      {
+        "jp": "Ｖた",
+        "furigana": "Ｖた",
+        "id": "-"
+      },
+      {
+        "jp": "KSいKSな",
+        "furigana": "KSいKSな",
+        "id": "KB"
+      },
+      {
+        "jp": "ごごからあめがふるでしょう。",
+        "furigana": "ごごからあめがふるでしょう。",
+        "id": "Mulai siang ini, mungkin akan turun hujan."
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "pattern": "Vえば",
+    "meaning": "Jika/Kalau (Pengandaian secara logis)",
+    "formation": "Vえば / KSい＋ければ",
+    "explanation": "Pola kalimat dalam kelompok Tambahan: Vえば / KSい＋ければ.",
+    "level": "A2",
+    "category": "Tambahan",
+    "examples": [
+      {
+        "jp": "Semua Golongan Vokal “U” menjadi “えば”",
+        "furigana": "Semua Golongan Vokal “U” menjadi “えば”",
+        "id": "-"
+      },
+      {
+        "jp": "いくmenjadi いけば",
+        "furigana": "いくmenjadi いけば",
+        "id": "-"
+      },
+      {
+        "jp": "たべるmenjadi たべれば",
+        "furigana": "たべるmenjadi たべれば",
+        "id": "-"
+      },
+      {
+        "jp": "するmenjadi すれば",
+        "furigana": "するmenjadi すれば",
+        "id": "-"
+      },
+      {
+        "jp": "くるmenjadi くればがんばれば、きっとできる。",
+        "furigana": "くるmenjadi くればがんばれば、きっとできる。",
+        "id": "Kalau bersungguh-sungguh, Pasti bisa."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "pattern": "V Bentuk Biasa+なら",
+    "meaning": "Jika/Kalau (Pendapat pembicara)",
+    "formation": "V Bentuk Biasa+なら / KS+なら / KB+なら",
+    "explanation": "Pola kalimat dalam kelompok Tambahan: V Bentuk Biasa+なら / KS+なら / KB+なら.",
+    "level": "A2",
+    "category": "Tambahan",
+    "examples": [
+      {
+        "jp": "ジャカルタにいくなら、べんりだそうです。",
+        "furigana": "ジャカルタにいくなら、べんりだそうです。",
+        "id": "Kalau pergi ke Jakarta, katanya Praktis."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "pattern": "V Bentuk Biasa +ので",
+    "meaning": "Karena (Lembut dan sopan /Penulisan dan Percakapan)",
+    "formation": "V Bentuk Biasa +ので / KSい＋ので / KSな(な)＋ので / KB+な＋ので",
+    "explanation": "Pola kalimat dalam kelompok Tambahan: V Bentuk Biasa +ので / KSい＋ので / KSな(な)＋ので / KB+な＋ので.",
+    "level": "A2",
+    "category": "Tambahan",
+    "examples": [
+      {
+        "jp": "じこなので、じてんしゃがうごきませんでした。",
+        "furigana": "じこなので、じてんしゃがうごきませんでした。",
+        "id": "Karena Kecelakaan, Kereta Apinya tidak berjalan."
+      },
+      {
+        "jp": "べんきょうしないので、にぶくなります。",
+        "furigana": "べんきょうしないので、にぶくなります。",
+        "id": "Karena tidak belajar, menjadi bodoh."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "pattern": "KS Bertemu KK (します)",
+    "meaning": "KS yang dijadikan KK",
+    "formation": "KS Bertemu KK (します)",
+    "explanation": "Pola kalimat dalam kelompok Tambahan: KS Bertemu KK (します).",
+    "level": "A2",
+    "category": "Tambahan",
+    "examples": [
+      {
+        "jp": "KS い+ く+ します。",
+        "furigana": "KS い+ く+ します。",
+        "id": "-"
+      },
+      {
+        "jp": "KS な+ に+ します。このかみはみじかくしてください。",
+        "furigana": "KS な+ に+ します。このかみはみじかくしてください。",
+        "id": "Tolong pendekin rambut ini."
+      },
+      {
+        "jp": "このきょうしつがきれいにしてください。",
+        "furigana": "このきょうしつがきれいにしてください。",
+        "id": "Tolong bersihkan ruang kelas ini."
+      }
+    ]
+  }
+]
