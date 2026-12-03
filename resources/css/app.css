@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans JP', ui-sans-serif, system-ui, sans-serif;
+    --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+}
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    .font-jp {
+        font-family: var(--font-jp);
+    }
+
+    ruby rt {
+        font-size: 0.6em;
+        font-weight: 500;
+        color: #475569;
+        letter-spacing: 0.02em;
+    }
+}
