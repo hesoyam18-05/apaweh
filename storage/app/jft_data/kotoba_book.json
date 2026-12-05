@@ -1,0 +1,9066 @@
+[
+  {
+    "day": 1,
+    "words": [
+      {
+        "word": "間",
+        "reading": "あいだ",
+        "meaning": "antara"
+      },
+      {
+        "word": "りんご",
+        "reading": "りんご",
+        "meaning": "apel"
+      },
+      {
+        "word": "四月",
+        "reading": "しがつ",
+        "meaning": "April"
+      },
+      {
+        "word": "上",
+        "reading": "うえ",
+        "meaning": "atas"
+      },
+      {
+        "word": "新しい",
+        "reading": "あたらしい",
+        "meaning": "baru"
+      },
+      {
+        "word": "下",
+        "reading": "した",
+        "meaning": "bawah"
+      },
+      {
+        "word": "後ろ",
+        "reading": "うしろ",
+        "meaning": "belakang"
+      },
+      {
+        "word": "買います",
+        "reading": "かいます",
+        "meaning": "membeli"
+      },
+      {
+        "word": "何枚",
+        "reading": "なんまい",
+        "meaning": "berapa lembar?"
+      },
+      {
+        "word": "中",
+        "reading": "なか",
+        "meaning": "dalam"
+      },
+      {
+        "word": "ネクタイ",
+        "reading": "ネクタイ",
+        "meaning": "dasi"
+      },
+      {
+        "word": "資料／データ",
+        "reading": "しりょう／データ",
+        "meaning": "data, dokumen"
+      },
+      {
+        "word": "近い／近く",
+        "reading": "ちかい／ちかく",
+        "meaning": "dekat"
+      },
+      {
+        "word": "財布",
+        "reading": "さいふ",
+        "meaning": "dompet"
+      },
+      {
+        "word": "座ります",
+        "reading": "すわります",
+        "meaning": "duduk"
+      },
+      {
+        "word": "二つ",
+        "reading": "ふたつ",
+        "meaning": "dua buah"
+      },
+      {
+        "word": "庭",
+        "reading": "にわ",
+        "meaning": "halaman rumah"
+      },
+      {
+        "word": "ハンバーガー",
+        "reading": "ハンバーガー",
+        "meaning": "hamburger"
+      },
+      {
+        "word": "みかん",
+        "reading": "みかん",
+        "meaning": "jeruk"
+      },
+      {
+        "word": "姉",
+        "reading": "あね",
+        "meaning": "kakak perempuan saya"
+      },
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "meaning": "kamar"
+      },
+      {
+        "word": "右",
+        "reading": "みぎ",
+        "meaning": "kanan"
+      },
+      {
+        "word": "郵便局",
+        "reading": "ゆうびんきょく",
+        "meaning": "kantor pos"
+      },
+      {
+        "word": "教室／クラス",
+        "reading": "きょうしつ／クラス",
+        "meaning": "kelas"
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "keluarga"
+      },
+      {
+        "word": "左",
+        "reading": "ひだり",
+        "meaning": "kiri"
+      },
+      {
+        "word": "箱",
+        "reading": "はこ",
+        "meaning": "kotak"
+      },
+      {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning": "laci"
+      },
+      {
+        "word": "二階",
+        "reading": "にかい",
+        "meaning": "lantai dua"
+      },
+      {
+        "word": "外",
+        "reading": "そと",
+        "meaning": "luar"
+      },
+      {
+        "word": "高い",
+        "reading": "たかい",
+        "meaning": "mahal"
+      },
+      {
+        "word": "食事します",
+        "reading": "しょくじします",
+        "meaning": "makan"
+      },
+      {
+        "word": "机／テーブル",
+        "reading": "つくえ／テーブル",
+        "meaning": "meja"
+      },
+      {
+        "word": "コピーします",
+        "reading": "コピーします",
+        "meaning": "memfotokopi"
+      },
+      {
+        "word": "赤い",
+        "reading": "あかい",
+        "meaning": "merah"
+      },
+      {
+        "word": "コンビニ",
+        "reading": "コンビニ",
+        "meaning": "minimarket"
+      },
+      {
+        "word": "留学生",
+        "reading": "りゅうがくせい",
+        "meaning": "pelajar asing"
+      },
+      {
+        "word": "消しゴム",
+        "reading": "けしゴム",
+        "meaning": "penghapus karet"
+      },
+      {
+        "word": "鉛筆",
+        "reading": "えんぴつ",
+        "meaning": "pensil"
+      },
+      {
+        "word": "棚",
+        "reading": "たな",
+        "meaning": "rak"
+      },
+      {
+        "word": "賑やか",
+        "reading": "にぎやか",
+        "meaning": "ramai"
+      },
+      {
+        "word": "うち／家",
+        "reading": "うち／いえ",
+        "meaning": "rumah"
+      },
+      {
+        "word": "とても",
+        "reading": "とても",
+        "meaning": "sangat"
+      },
+      {
+        "word": "一人",
+        "reading": "ひとり",
+        "meaning": "satu orang"
+      },
+      {
+        "word": "一台",
+        "reading": "いちだい",
+        "meaning": "satu unit"
+      },
+      {
+        "word": "隣",
+        "reading": "となり",
+        "meaning": "di sebelah"
+      },
+      {
+        "word": "靴",
+        "reading": "くつ",
+        "meaning": "sepatu"
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "meaning": "tadi pagi"
+      },
+      {
+        "word": "階段",
+        "reading": "かいだん",
+        "meaning": "tangga"
+      },
+      {
+        "word": "卵",
+        "reading": "たまご",
+        "meaning": "telur"
+      },
+      {
+        "word": "ベッド",
+        "reading": "ベッド",
+        "meaning": "tempat tidur"
+      },
+      {
+        "word": "有名",
+        "reading": "ゆうめい",
+        "meaning": "terkenal"
+      },
+      {
+        "word": "あまり",
+        "reading": "あまり",
+        "meaning": "tidak begitu (diikuti bentuk negatif)"
+      },
+      {
+        "word": "パン屋",
+        "reading": "パンや",
+        "meaning": "toko roti"
+      },
+      {
+        "word": "洗面台",
+        "reading": "せんめんだい",
+        "meaning": "wastafel"
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "words": [
+      {
+        "word": "英語",
+        "reading": "えいご",
+        "meaning": "bahasa Inggris"
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "meaning": "bahasa Jepang"
+      },
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "bank"
+      },
+      {
+        "word": "働きます",
+        "reading": "はたらきます",
+        "meaning": "bekerja"
+      },
+      {
+        "word": "買い物します",
+        "reading": "かいものします",
+        "meaning": "berbelanja"
+      },
+      {
+        "word": "遊びます",
+        "reading": "あそびます",
+        "meaning": "bermain"
+      },
+      {
+        "word": "今月",
+        "reading": "こんげつ",
+        "meaning": "bulan ini"
+      },
+      {
+        "word": "バス",
+        "reading": "バス",
+        "meaning": "bus"
+      },
+      {
+        "word": "洗います",
+        "reading": "あらいます",
+        "meaning": "mencuci"
+      },
+      {
+        "word": "から",
+        "reading": "から",
+        "meaning": "dari"
+      },
+      {
+        "word": "メール",
+        "reading": "メール",
+        "meaning": "surel"
+      },
+      {
+        "word": "フォーク",
+        "reading": "フォーク",
+        "meaning": "garpu"
+      },
+      {
+        "word": "歯",
+        "reading": "は",
+        "meaning": "gigi"
+      },
+      {
+        "word": "磨きます",
+        "reading": "みがきます",
+        "meaning": "menggosok"
+      },
+      {
+        "word": "誕生日",
+        "reading": "たんじょうび",
+        "meaning": "hari ulang tahun"
+      },
+      {
+        "word": "時計",
+        "reading": "とけい",
+        "meaning": "jam tangan"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaning": "janji"
+      },
+      {
+        "word": "迎えます",
+        "reading": "むかえます",
+        "meaning": "menjemput"
+      },
+      {
+        "word": "アルバイト",
+        "reading": "アルバイト",
+        "meaning": "kerja paruh waktu"
+      },
+      {
+        "word": "プール",
+        "reading": "プール",
+        "meaning": "kolam renang"
+      },
+      {
+        "word": "生まれます",
+        "reading": "うまれます",
+        "meaning": "lahir"
+      },
+      {
+        "word": "レポート",
+        "reading": "レポート",
+        "meaning": "laporan"
+      },
+      {
+        "word": "夜／晩",
+        "reading": "よる／ばん",
+        "meaning": "malam"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaning": "masakan"
+      },
+      {
+        "word": "風邪／風邪をひきました",
+        "reading": "かぜ／かぜをひきました",
+        "meaning": "masuk angin"
+      },
+      {
+        "word": "返します／戻します",
+        "reading": "かえします／もどします",
+        "meaning": "mengembalikan"
+      },
+      {
+        "word": "送ります",
+        "reading": "おくります",
+        "meaning": "mengirim"
+      },
+      {
+        "word": "今週",
+        "reading": "こんしゅう",
+        "meaning": "minggu ini"
+      },
+      {
+        "word": "始まります",
+        "reading": "はじまります",
+        "meaning": "mulai"
+      },
+      {
+        "word": "秋",
+        "reading": "あき",
+        "meaning": "musim gugur"
+      },
+      {
+        "word": "見学します",
+        "reading": "けんがくします",
+        "meaning": "observasi"
+      },
+      {
+        "word": "スポーツ／運動します",
+        "reading": "スポーツ／うんどうします",
+        "meaning": "olahraga"
+      },
+      {
+        "word": "工場",
+        "reading": "こうじょう",
+        "meaning": "pabrik"
+      },
+      {
+        "word": "朝",
+        "reading": "あさ",
+        "meaning": "pagi"
+      },
+      {
+        "word": "一番好き",
+        "reading": "いちばんすき",
+        "meaning": "paling suka"
+      },
+      {
+        "word": "授業",
+        "reading": "じゅぎょう",
+        "meaning": "pelajaran"
+      },
+      {
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "meaning": "perjalanan dinas"
+      },
+      {
+        "word": "かかります",
+        "reading": "かかります",
+        "meaning": "memerlukan waktu atau uang"
+      },
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaning": "perpustakaan"
+      },
+      {
+        "word": "試合",
+        "reading": "しあい",
+        "meaning": "pertandingan"
+      },
+      {
+        "word": "泳ぎます",
+        "reading": "およぎます",
+        "meaning": "berenang"
+      },
+      {
+        "word": "まで",
+        "reading": "まで",
+        "meaning": "sampai"
+      },
+      {
+        "word": "一回／一度",
+        "reading": "いっかい／いちど",
+        "meaning": "satu kali"
+      },
+      {
+        "word": "私",
+        "reading": "わたし",
+        "meaning": "saya"
+      },
+      {
+        "word": "十分ぐらい",
+        "reading": "じゅっぷんぐらい",
+        "meaning": "sekitar sepuluh menit"
+      },
+      {
+        "word": "終わります",
+        "reading": "おわります",
+        "meaning": "selesai"
+      },
+      {
+        "word": "スプーン",
+        "reading": "スプーン",
+        "meaning": "sendok"
+      },
+      {
+        "word": "サッカー",
+        "reading": "サッカー",
+        "meaning": "sepak bola"
+      },
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "meaning": "sepeda"
+      },
+      {
+        "word": "駅",
+        "reading": "えき",
+        "meaning": "stasiun"
+      },
+      {
+        "word": "好き",
+        "reading": "すき",
+        "meaning": "suka"
+      },
+      {
+        "word": "箸",
+        "reading": "はし",
+        "meaning": "sumpit"
+      },
+      {
+        "word": "寝ます",
+        "reading": "ねます",
+        "meaning": "tidur"
+      },
+      {
+        "word": "店",
+        "reading": "みせ",
+        "meaning": "toko"
+      },
+      {
+        "word": "顔",
+        "reading": "かお",
+        "meaning": "wajah"
+      },
+      {
+        "word": "アパート",
+        "reading": "アパート",
+        "meaning": "apartemen"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "words": [
+      {
+        "word": "外国語",
+        "reading": "がいこくご",
+        "meaning": "bahasa asing"
+      },
+      {
+        "word": "赤ちゃん",
+        "reading": "あかちゃん",
+        "meaning": "bayi"
+      },
+      {
+        "word": "嫌い",
+        "reading": "きらい",
+        "meaning": "benci"
+      },
+      {
+        "word": "やめます／会社を辞めます",
+        "reading": "やめます／かいしゃをやめます",
+        "meaning": "berhenti dari perusahaan"
+      },
+      {
+        "word": "だれと？",
+        "reading": "だれと？",
+        "meaning": "bersama siapa?"
+      },
+      {
+        "word": "会います",
+        "reading": "あいます",
+        "meaning": "bertemu"
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "meaning": "besok"
+      },
+      {
+        "word": "青い",
+        "reading": "あおい",
+        "meaning": "biru"
+      },
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "meaning": "buruk"
+      },
+      {
+        "word": "疲れます",
+        "reading": "つかれます",
+        "meaning": "capai, lelah"
+      },
+      {
+        "word": "ズボン",
+        "reading": "ズボン",
+        "meaning": "celana panjang"
+      },
+      {
+        "word": "コート",
+        "reading": "コート",
+        "meaning": "mantel"
+      },
+      {
+        "word": "美味しい",
+        "reading": "おいしい",
+        "meaning": "enak"
+      },
+      {
+        "word": "富士山",
+        "reading": "ふじさん",
+        "meaning": "Gunung Fuji"
+      },
+      {
+        "word": "黒い",
+        "reading": "くろい",
+        "meaning": "hitam"
+      },
+      {
+        "word": "魚",
+        "reading": "さかな",
+        "meaning": "ikan"
+      },
+      {
+        "word": "欲しい",
+        "reading": "ほしい",
+        "meaning": "ingin"
+      },
+      {
+        "word": "昼休み",
+        "reading": "ひるやすみ",
+        "meaning": "istirahat siang"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaning": "janji"
+      },
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "meaning": "jelek"
+      },
+      {
+        "word": "七月",
+        "reading": "しちがつ",
+        "meaning": "Juli"
+      },
+      {
+        "word": "六月",
+        "reading": "ろくがつ",
+        "meaning": "Juni"
+      },
+      {
+        "word": "お姉さん",
+        "reading": "おねえさん",
+        "meaning": "kakak perempuan (sapaan)"
+      },
+      {
+        "word": "調子",
+        "reading": "ちょうし",
+        "meaning": "kondisi"
+      },
+      {
+        "word": "海外／外国",
+        "reading": "かいがい／がいこく",
+        "meaning": "luar negeri"
+      },
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "meaning": "luas"
+      },
+      {
+        "word": "卒業します",
+        "reading": "そつぎょうします",
+        "meaning": "lulus sekolah"
+      },
+      {
+        "word": "晩ご飯",
+        "reading": "ばんごはん",
+        "meaning": "makan malam"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaning": "masakan"
+      },
+      {
+        "word": "作ります",
+        "reading": "つくります",
+        "meaning": "membuat"
+      },
+      {
+        "word": "登ります",
+        "reading": "のぼります",
+        "meaning": "mendaki"
+      },
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaning": "minggu depan"
+      },
+      {
+        "word": "今週",
+        "reading": "こんしゅう",
+        "meaning": "minggu ini"
+      },
+      {
+        "word": "先週",
+        "reading": "せんしゅう",
+        "meaning": "minggu lalu"
+      },
+      {
+        "word": "秋",
+        "reading": "あき",
+        "meaning": "musim gugur"
+      },
+      {
+        "word": "春",
+        "reading": "はる",
+        "meaning": "musim semi"
+      },
+      {
+        "word": "クリスマス",
+        "reading": "クリスマス",
+        "meaning": "Natal"
+      },
+      {
+        "word": "国",
+        "reading": "くに",
+        "meaning": "negara"
+      },
+      {
+        "word": "スポーツ／運動します",
+        "reading": "スポーツ／うんどうします",
+        "meaning": "olahraga"
+      },
+      {
+        "word": "頭がいい",
+        "reading": "あたまがいい",
+        "meaning": "pintar secara akademis"
+      },
+      {
+        "word": "帰ります",
+        "reading": "かえります",
+        "meaning": "pulang"
+      },
+      {
+        "word": "涼しい",
+        "reading": "すずしい",
+        "meaning": "sejuk"
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "meaning": "menyenangkan"
+      },
+      {
+        "word": "自分で",
+        "reading": "じぶんで",
+        "meaning": "sendiri, oleh diri sendiri"
+      },
+      {
+        "word": "暇",
+        "reading": "ひま",
+        "meaning": "senggang"
+      },
+      {
+        "word": "九月",
+        "reading": "くがつ",
+        "meaning": "September"
+      },
+      {
+        "word": "高校／高校生",
+        "reading": "こうこう／こうこうせい",
+        "meaning": "SMA; siswa SMA"
+      },
+      {
+        "word": "難しい",
+        "reading": "むずかしい",
+        "meaning": "sulit"
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "meaning": "tadi pagi"
+      },
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaning": "taman"
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "meaning": "bepergian"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "meaning": "tubuh"
+      },
+      {
+        "word": "お金",
+        "reading": "おかね",
+        "meaning": "uang"
+      },
+      {
+        "word": "どちらも",
+        "reading": "どちらも",
+        "meaning": "yang manapun"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "words": [
+      {
+        "word": "弟",
+        "reading": "おとうと",
+        "meaning": "adik laki-laki"
+      },
+      {
+        "word": "妹",
+        "reading": "いもうと",
+        "meaning": "adik perempuan"
+      },
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "meaning": "ahli, terampil"
+      },
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "akhir pekan"
+      },
+      {
+        "word": "韓国語",
+        "reading": "かんこくご",
+        "meaning": "bahasa Korea"
+      },
+      {
+        "word": "優しい",
+        "reading": "やさしい",
+        "meaning": "baik hati"
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "meaning": "bangunan"
+      },
+      {
+        "word": "持ちます",
+        "reading": "もちます",
+        "meaning": "membawa"
+      },
+      {
+        "word": "嫌い",
+        "reading": "きらい",
+        "meaning": "benci"
+      },
+      {
+        "word": "米",
+        "reading": "こめ",
+        "meaning": "beras"
+      },
+      {
+        "word": "使い方",
+        "reading": "つかいかた",
+        "meaning": "cara menggunakan"
+      },
+      {
+        "word": "ズボン",
+        "reading": "ズボン",
+        "meaning": "celana panjang"
+      },
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaning": "ceria"
+      },
+      {
+        "word": "彼",
+        "reading": "かれ",
+        "meaning": "dia (laki-laki)"
+      },
+      {
+        "word": "彼女",
+        "reading": "かのじょ",
+        "meaning": "dia (perempuan)"
+      },
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "meaning": "dokter"
+      },
+      {
+        "word": "ビル",
+        "reading": "ビル",
+        "meaning": "gedung"
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "gelap"
+      },
+      {
+        "word": "値段",
+        "reading": "ねだん",
+        "meaning": "harga"
+      },
+      {
+        "word": "足",
+        "reading": "あし",
+        "meaning": "kaki"
+      },
+      {
+        "word": "シャツ",
+        "reading": "シャツ",
+        "meaning": "kemeja"
+      },
+      {
+        "word": "頭",
+        "reading": "あたま",
+        "meaning": "kepala"
+      },
+      {
+        "word": "コーヒー",
+        "reading": "コーヒー",
+        "meaning": "kopi"
+      },
+      {
+        "word": "品質",
+        "reading": "ひんしつ",
+        "meaning": "kualitas barang"
+      },
+      {
+        "word": "強い／丈夫",
+        "reading": "つよい／じょうぶ",
+        "meaning": "kuat, kokoh"
+      },
+      {
+        "word": "空",
+        "reading": "そら",
+        "meaning": "langit"
+      },
+      {
+        "word": "パソコン／ラップトップ",
+        "reading": "パソコン／ラップトップ",
+        "meaning": "laptop"
+      },
+      {
+        "word": "走ります",
+        "reading": "はしります",
+        "meaning": "berlari"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "meaning": "libur"
+      },
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "meaning": "luas"
+      },
+      {
+        "word": "甘い",
+        "reading": "あまい",
+        "meaning": "manis"
+      },
+      {
+        "word": "入ります",
+        "reading": "はいります",
+        "meaning": "masuk"
+      },
+      {
+        "word": "かぶります／着ます／かけます／します／履きます",
+        "reading": "かぶります／きます／かけます／します／はきます",
+        "meaning": "memakai (sesuai bendanya)"
+      },
+      {
+        "word": "つまらない",
+        "reading": "つまらない",
+        "meaning": "membosankan"
+      },
+      {
+        "word": "眠い",
+        "reading": "ねむい",
+        "meaning": "mengantuk"
+      },
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "歌います",
+        "reading": "うたいます",
+        "meaning": "menyanyi"
+      },
+      {
+        "word": "バイク／オートバイ",
+        "reading": "バイク／オートバイ",
+        "meaning": "sepeda motor"
+      },
+      {
+        "word": "易しい／簡単",
+        "reading": "やさしい／かんたん",
+        "meaning": "mudah"
+      },
+      {
+        "word": "カレーライス",
+        "reading": "カレーライス",
+        "meaning": "nasi kari"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "novel"
+      },
+      {
+        "word": "小説家",
+        "reading": "しょうせつか",
+        "meaning": "novelis"
+      },
+      {
+        "word": "辛い",
+        "reading": "からい",
+        "meaning": "pedas"
+      },
+      {
+        "word": "短い",
+        "reading": "みじかい",
+        "meaning": "pendek"
+      },
+      {
+        "word": "おなか",
+        "reading": "おなか",
+        "meaning": "perut"
+      },
+      {
+        "word": "メッセージ",
+        "reading": "メッセージ",
+        "meaning": "pesan"
+      },
+      {
+        "word": "便利",
+        "reading": "べんり",
+        "meaning": "praktis"
+      },
+      {
+        "word": "プログラマー",
+        "reading": "プログラマー",
+        "meaning": "programmer"
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "meaning": "ramah"
+      },
+      {
+        "word": "賑やか",
+        "reading": "にぎやか",
+        "meaning": "ramai"
+      },
+      {
+        "word": "髪",
+        "reading": "かみ",
+        "meaning": "rambut"
+      },
+      {
+        "word": "軽い／楽",
+        "reading": "かるい／らく",
+        "meaning": "ringan (bobot atau aktivitas)"
+      },
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "meaning": "rumah sakit"
+      },
+      {
+        "word": "故障します／壊れます",
+        "reading": "こしょうします／こわれます",
+        "meaning": "rusak"
+      },
+      {
+        "word": "病気／痛い",
+        "reading": "びょうき／いたい",
+        "meaning": "sakit (penyakit atau nyeri)"
+      },
+      {
+        "word": "すぐ",
+        "reading": "すぐ",
+        "meaning": "segera"
+      },
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "meaning": "sehat"
+      },
+      {
+        "word": "狭い",
+        "reading": "せまい",
+        "meaning": "sempit"
+      },
+      {
+        "word": "静か／寂しい",
+        "reading": "しずか／さびしい",
+        "meaning": "sepi, kesepian"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "menyewa"
+      },
+      {
+        "word": "スマホ／スマートフォン",
+        "reading": "スマホ／スマートフォン",
+        "meaning": "ponsel pintar"
+      },
+      {
+        "word": "いちご",
+        "reading": "いちご",
+        "meaning": "stroberi"
+      },
+      {
+        "word": "静か",
+        "reading": "しずか",
+        "meaning": "tenang"
+      },
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaning": "terang"
+      },
+      {
+        "word": "有名",
+        "reading": "ゆうめい",
+        "meaning": "terkenal"
+      },
+      {
+        "word": "テスト",
+        "reading": "テスト",
+        "meaning": "tes"
+      },
+      {
+        "word": "下手",
+        "reading": "へた",
+        "meaning": "tidak ahli, kurang terampil"
+      },
+      {
+        "word": "帽子",
+        "reading": "ぼうし",
+        "meaning": "topi"
+      },
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaning": "ujian"
+      },
+      {
+        "word": "色",
+        "reading": "いろ",
+        "meaning": "warna"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "words": [
+      {
+        "word": "寮",
+        "reading": "りょう",
+        "meaning": "asrama"
+      },
+      {
+        "word": "危ない",
+        "reading": "あぶない",
+        "meaning": "berbahaya"
+      },
+      {
+        "word": "お風呂",
+        "reading": "おふろ",
+        "meaning": "bak mandi"
+      },
+      {
+        "word": "色々",
+        "reading": "いろいろ",
+        "meaning": "bermacam-macam"
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "meaning": "cuaca"
+      },
+      {
+        "word": "けっこう",
+        "reading": "けっこう",
+        "meaning": "cukup"
+      },
+      {
+        "word": "肉",
+        "reading": "にく",
+        "meaning": "daging"
+      },
+      {
+        "word": "財布",
+        "reading": "さいふ",
+        "meaning": "dompet"
+      },
+      {
+        "word": "給料",
+        "reading": "きゅうりょう",
+        "meaning": "gaji"
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "gelap"
+      },
+      {
+        "word": "砂糖",
+        "reading": "さとう",
+        "meaning": "gula"
+      },
+      {
+        "word": "バス停",
+        "reading": "バスてい",
+        "meaning": "halte bus"
+      },
+      {
+        "word": "あたたかい",
+        "reading": "あたたかい",
+        "meaning": "hangat"
+      },
+      {
+        "word": "のどがかわきます",
+        "reading": "のどがかわきます",
+        "meaning": "haus"
+      },
+      {
+        "word": "字",
+        "reading": "じ",
+        "meaning": "huruf, tulisan"
+      },
+      {
+        "word": "奥さん",
+        "reading": "おくさん",
+        "meaning": "istri orang lain"
+      },
+      {
+        "word": "妻",
+        "reading": "つま",
+        "meaning": "istri saya"
+      },
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "meaning": "jauh"
+      },
+      {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "jendela"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning": "kecelakaan"
+      },
+      {
+        "word": "うさぎ",
+        "reading": "うさぎ",
+        "meaning": "kelinci"
+      },
+      {
+        "word": "昨日の晩",
+        "reading": "きのうのばん",
+        "meaning": "kemarin malam"
+      },
+      {
+        "word": "硬い",
+        "reading": "かたい",
+        "meaning": "keras (benda)"
+      },
+      {
+        "word": "地下鉄",
+        "reading": "ちかてつ",
+        "meaning": "kereta bawah tanah"
+      },
+      {
+        "word": "日常",
+        "reading": "にちじょう",
+        "meaning": "keseharian"
+      },
+      {
+        "word": "扇風機",
+        "reading": "せんぷうき",
+        "meaning": "kipas angin"
+      },
+      {
+        "word": "椅子",
+        "reading": "いす",
+        "meaning": "kursi"
+      },
+      {
+        "word": "歌",
+        "reading": "うた",
+        "meaning": "lagu"
+      },
+      {
+        "word": "遅い",
+        "reading": "おそい",
+        "meaning": "lambat"
+      },
+      {
+        "word": "おなかがすきます",
+        "reading": "おなかがすきます",
+        "meaning": "lapar"
+      },
+      {
+        "word": "海",
+        "reading": "うみ",
+        "meaning": "laut"
+      },
+      {
+        "word": "忘れます",
+        "reading": "わすれます",
+        "meaning": "lupa"
+      },
+      {
+        "word": "遅くなってすみません",
+        "reading": "おそくなってすみません",
+        "meaning": "maaf terlambat"
+      },
+      {
+        "word": "中華料理",
+        "reading": "ちゅうかりょうり",
+        "meaning": "masakan Cina"
+      },
+      {
+        "word": "置きます",
+        "reading": "おきます",
+        "meaning": "meletakkan"
+      },
+      {
+        "word": "閉めます",
+        "reading": "しめます",
+        "meaning": "menutup"
+      },
+      {
+        "word": "掃除します",
+        "reading": "そうじします",
+        "meaning": "membersihkan"
+      },
+      {
+        "word": "開けます",
+        "reading": "あけます",
+        "meaning": "membuka"
+      },
+      {
+        "word": "切ります",
+        "reading": "きります",
+        "meaning": "memotong"
+      },
+      {
+        "word": "習います",
+        "reading": "ならいます",
+        "meaning": "mempelajari"
+      },
+      {
+        "word": "売ります",
+        "reading": "うります",
+        "meaning": "menjual"
+      },
+      {
+        "word": "つけます",
+        "reading": "つけます",
+        "meaning": "menyalakan benda elektronik"
+      },
+      {
+        "word": "歌います",
+        "reading": "うたいます",
+        "meaning": "menyanyi"
+      },
+      {
+        "word": "洗濯機",
+        "reading": "せんたくき",
+        "meaning": "mesin cuci"
+      },
+      {
+        "word": "電話番号",
+        "reading": "でんわばんごう",
+        "meaning": "nomor telepon"
+      },
+      {
+        "word": "静かな人",
+        "reading": "しずかなひと",
+        "meaning": "orang pendiam"
+      },
+      {
+        "word": "どんな人ですか？",
+        "reading": "どんなひとですか？",
+        "meaning": "orang yang bagaimana?"
+      },
+      {
+        "word": "苦い",
+        "reading": "にがい",
+        "meaning": "pahit"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "説明",
+        "reading": "せつめい",
+        "meaning": "penjelasan"
+      },
+      {
+        "word": "レシピ",
+        "reading": "レシピ",
+        "meaning": "resep"
+      },
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning": "ringan (bobot benda)"
+      },
+      {
+        "word": "複雑",
+        "reading": "ふくざつ",
+        "meaning": "rumit"
+      },
+      {
+        "word": "残念",
+        "reading": "ざんねん",
+        "meaning": "sayang sekali"
+      },
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "meaning": "sayuran"
+      },
+      {
+        "word": "涼しい",
+        "reading": "すずしい",
+        "meaning": "sejuk"
+      },
+      {
+        "word": "四時間",
+        "reading": "よじかん",
+        "meaning": "selama empat jam"
+      },
+      {
+        "word": "毛布",
+        "reading": "もうふ",
+        "meaning": "selimut"
+      },
+      {
+        "word": "サービス",
+        "reading": "サービス",
+        "meaning": "servis"
+      },
+      {
+        "word": "シンガポール",
+        "reading": "シンガポール",
+        "meaning": "Singapura"
+      },
+      {
+        "word": "ご主人",
+        "reading": "ごしゅじん",
+        "meaning": "suami orang lain"
+      },
+      {
+        "word": "主人／夫",
+        "reading": "しゅじん／おっと",
+        "meaning": "suami saya"
+      },
+      {
+        "word": "スープ",
+        "reading": "スープ",
+        "meaning": "sup"
+      },
+      {
+        "word": "かばん",
+        "reading": "かばん",
+        "meaning": "tas"
+      },
+      {
+        "word": "タクシー",
+        "reading": "タクシー",
+        "meaning": "taksi"
+      },
+      {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "meaning": "teh hijau"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "meaning": "telepon"
+      },
+      {
+        "word": "耳",
+        "reading": "みみ",
+        "meaning": "telinga"
+      },
+      {
+        "word": "所",
+        "reading": "ところ",
+        "meaning": "tempat"
+      },
+      {
+        "word": "のど",
+        "reading": "のど",
+        "meaning": "tenggorokan"
+      },
+      {
+        "word": "笑います",
+        "reading": "わらいます",
+        "meaning": "tertawa"
+      },
+      {
+        "word": "花屋",
+        "reading": "はなや",
+        "meaning": "toko bunga"
+      },
+      {
+        "word": "お願いします",
+        "reading": "おねがいします",
+        "meaning": "tolong"
+      },
+      {
+        "word": "背が高い",
+        "reading": "せがたかい",
+        "meaning": "tubuhnya tinggi"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "meaning": "uang sewa tempat tinggal"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "words": [
+      {
+        "word": "います",
+        "reading": "います",
+        "meaning": "ada (benda hidup)"
+      },
+      {
+        "word": "あります",
+        "reading": "あります",
+        "meaning": "ada (benda mati)"
+      },
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "meaning": "alamat rumah"
+      },
+      {
+        "word": "一人っ子",
+        "reading": "ひとりっこ",
+        "meaning": "anak tunggal"
+      },
+      {
+        "word": "起きます",
+        "reading": "おきます",
+        "meaning": "bangun"
+      },
+      {
+        "word": "話します",
+        "reading": "はなします",
+        "meaning": "berbicara"
+      },
+      {
+        "word": "泳ぎます",
+        "reading": "およぎます",
+        "meaning": "berenang"
+      },
+      {
+        "word": "遊びます",
+        "reading": "あそびます",
+        "meaning": "bermain"
+      },
+      {
+        "word": "誰と？",
+        "reading": "だれと？",
+        "meaning": "bersama siapa?"
+      },
+      {
+        "word": "掃除します",
+        "reading": "そうじします",
+        "meaning": "bersih-bersih"
+      },
+      {
+        "word": "会います",
+        "reading": "あいます",
+        "meaning": "bertemu"
+      },
+      {
+        "word": "急ぎます",
+        "reading": "いそぎます",
+        "meaning": "buru-buru"
+      },
+      {
+        "word": "洗濯します",
+        "reading": "せんたくします",
+        "meaning": "mencuci baju"
+      },
+      {
+        "word": "台所",
+        "reading": "だいどころ",
+        "meaning": "dapur"
+      },
+      {
+        "word": "来ます",
+        "reading": "きます",
+        "meaning": "datang"
+      },
+      {
+        "word": "持って来ます",
+        "reading": "もってきます",
+        "meaning": "datang sambil membawa sesuatu"
+      },
+      {
+        "word": "ダイエット",
+        "reading": "ダイエット",
+        "meaning": "diet"
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "gelap"
+      },
+      {
+        "word": "カーテン",
+        "reading": "カーテン",
+        "meaning": "gorden"
+      },
+      {
+        "word": "中身",
+        "reading": "なかみ",
+        "meaning": "isi benda"
+      },
+      {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "jendela"
+      },
+      {
+        "word": "眼鏡",
+        "reading": "めがね",
+        "meaning": "kacamata"
+      },
+      {
+        "word": "カレンダー",
+        "reading": "カレンダー",
+        "meaning": "kalender"
+      },
+      {
+        "word": "シャツ",
+        "reading": "シャツ",
+        "meaning": "kemeja"
+      },
+      {
+        "word": "紙",
+        "reading": "かみ",
+        "meaning": "kertas"
+      },
+      {
+        "word": "電気／ランプ",
+        "reading": "でんき／ランプ",
+        "meaning": "lampu"
+      },
+      {
+        "word": "冷蔵庫",
+        "reading": "れいぞうこ",
+        "meaning": "lemari es"
+      },
+      {
+        "word": "浴びます",
+        "reading": "あびます",
+        "meaning": "mandi"
+      },
+      {
+        "word": "入ります",
+        "reading": "はいります",
+        "meaning": "masuk"
+      },
+      {
+        "word": "死にます",
+        "reading": "しにます",
+        "meaning": "mati"
+      },
+      {
+        "word": "します",
+        "reading": "します",
+        "meaning": "melakukan"
+      },
+      {
+        "word": "置きます",
+        "reading": "おきます",
+        "meaning": "meletakkan"
+      },
+      {
+        "word": "かけます",
+        "reading": "かけます",
+        "meaning": "memakai kacamata"
+      },
+      {
+        "word": "着ます",
+        "reading": "きます",
+        "meaning": "memakai kemeja"
+      },
+      {
+        "word": "履きます",
+        "reading": "はきます",
+        "meaning": "memakai sepatu"
+      },
+      {
+        "word": "かぶります",
+        "reading": "かぶります",
+        "meaning": "memakai topi"
+      },
+      {
+        "word": "消します",
+        "reading": "けします",
+        "meaning": "mematikan, menghapus"
+      },
+      {
+        "word": "読みます",
+        "reading": "よみます",
+        "meaning": "membaca"
+      },
+      {
+        "word": "作ります",
+        "reading": "つくります",
+        "meaning": "membuat"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "meminjam"
+      },
+      {
+        "word": "貸します",
+        "reading": "かします",
+        "meaning": "meminjami"
+      },
+      {
+        "word": "見せます",
+        "reading": "みせます",
+        "meaning": "memperlihatkan"
+      },
+      {
+        "word": "押します",
+        "reading": "おします",
+        "meaning": "menekan"
+      },
+      {
+        "word": "教えます",
+        "reading": "おしえます",
+        "meaning": "mengajar"
+      },
+      {
+        "word": "取ります",
+        "reading": "とります",
+        "meaning": "mengambil"
+      },
+      {
+        "word": "知ります",
+        "reading": "しります",
+        "meaning": "mengetahui, mengenal"
+      },
+      {
+        "word": "書きます",
+        "reading": "かきます",
+        "meaning": "menulis"
+      },
+      {
+        "word": "待ちます",
+        "reading": "まちます",
+        "meaning": "menunggu"
+      },
+      {
+        "word": "閉めます",
+        "reading": "しめます",
+        "meaning": "menutup"
+      },
+      {
+        "word": "つけます",
+        "reading": "つけます",
+        "meaning": "menyalakan televisi"
+      },
+      {
+        "word": "自分で",
+        "reading": "じぶんで",
+        "meaning": "oleh diri sendiri"
+      },
+      {
+        "word": "ドア",
+        "reading": "ドア",
+        "meaning": "pintu"
+      },
+      {
+        "word": "ナイフ",
+        "reading": "ナイフ",
+        "meaning": "pisau"
+      },
+      {
+        "word": "スイッチ",
+        "reading": "スイッチ",
+        "meaning": "sakelar"
+      },
+      {
+        "word": "すぐ",
+        "reading": "すぐ",
+        "meaning": "segera"
+      },
+      {
+        "word": "一人で",
+        "reading": "ひとりで",
+        "meaning": "sendirian"
+      },
+      {
+        "word": "スプーン",
+        "reading": "スプーン",
+        "meaning": "sendok"
+      },
+      {
+        "word": "寝ます",
+        "reading": "ねます",
+        "meaning": "tidur"
+      },
+      {
+        "word": "住みます",
+        "reading": "すみます",
+        "meaning": "tinggal"
+      },
+      {
+        "word": "帽子",
+        "reading": "ぼうし",
+        "meaning": "topi"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "words": [
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "meaning": "arti"
+      },
+      {
+        "word": "外国語",
+        "reading": "がいこくご",
+        "meaning": "bahasa asing"
+      },
+      {
+        "word": "留学します",
+        "reading": "りゅうがくします",
+        "meaning": "belajar ke luar negeri"
+      },
+      {
+        "word": "正しい",
+        "reading": "ただしい",
+        "meaning": "benar"
+      },
+      {
+        "word": "話します",
+        "reading": "はなします",
+        "meaning": "berbicara"
+      },
+      {
+        "word": "立ちます",
+        "reading": "たちます",
+        "meaning": "berdiri"
+      },
+      {
+        "word": "休みます",
+        "reading": "やすみます",
+        "meaning": "beristirahat"
+      },
+      {
+        "word": "色々",
+        "reading": "いろいろ",
+        "meaning": "bermacam-macam"
+      },
+      {
+        "word": "明後日",
+        "reading": "あさって",
+        "meaning": "besok lusa"
+      },
+      {
+        "word": "ボールペン",
+        "reading": "ボールペン",
+        "meaning": "bolpoin"
+      },
+      {
+        "word": "文化",
+        "reading": "ぶんか",
+        "meaning": "budaya"
+      },
+      {
+        "word": "失敗します",
+        "reading": "しっぱいします",
+        "meaning": "gagal"
+      },
+      {
+        "word": "答え",
+        "reading": "こたえ",
+        "meaning": "jawaban"
+      },
+      {
+        "word": "電子辞書",
+        "reading": "でんしじしょ",
+        "meaning": "kamus elektronik"
+      },
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "meaning": "karangan"
+      },
+      {
+        "word": "教室／クラス",
+        "reading": "きょうしつ／クラス",
+        "meaning": "kelas"
+      },
+      {
+        "word": "言葉",
+        "reading": "ことば",
+        "meaning": "kosakata"
+      },
+      {
+        "word": "パソコン",
+        "reading": "パソコン",
+        "meaning": "laptop"
+      },
+      {
+        "word": "練習",
+        "reading": "れんしゅう",
+        "meaning": "latihan"
+      },
+      {
+        "word": "卒業します",
+        "reading": "そつぎょうします",
+        "meaning": "lulus dari sekolah"
+      },
+      {
+        "word": "合格します",
+        "reading": "ごうかくします",
+        "meaning": "lulus ujian"
+      },
+      {
+        "word": "数学",
+        "reading": "すうがく",
+        "meaning": "matematika"
+      },
+      {
+        "word": "つまらない",
+        "reading": "つまらない",
+        "meaning": "membosankan"
+      },
+      {
+        "word": "習います",
+        "reading": "ならいます",
+        "meaning": "mempelajari"
+      },
+      {
+        "word": "調べます",
+        "reading": "しらべます",
+        "meaning": "mencari informasi"
+      },
+      {
+        "word": "教えます",
+        "reading": "おしえます",
+        "meaning": "mengajar"
+      },
+      {
+        "word": "返します",
+        "reading": "かえします",
+        "meaning": "mengembalikan"
+      },
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "出します",
+        "reading": "だします",
+        "meaning": "mengumpulkan PR atau laporan"
+      },
+      {
+        "word": "答えます",
+        "reading": "こたえます",
+        "meaning": "menjawab"
+      },
+      {
+        "word": "洗濯機",
+        "reading": "せんたくき",
+        "meaning": "mesin cuci"
+      },
+      {
+        "word": "弁当",
+        "reading": "べんとう",
+        "meaning": "nasi bekal"
+      },
+      {
+        "word": "留学生",
+        "reading": "りゅうがくせい",
+        "meaning": "pelajar asing"
+      },
+      {
+        "word": "会話",
+        "reading": "かいわ",
+        "meaning": "percakapan"
+      },
+      {
+        "word": "質問",
+        "reading": "しつもん",
+        "meaning": "pertanyaan"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "meminjam"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "meaning": "PR"
+      },
+      {
+        "word": "文学",
+        "reading": "ぶんがく",
+        "meaning": "sastra"
+      },
+      {
+        "word": "隣",
+        "reading": "となり",
+        "meaning": "sebelah"
+      },
+      {
+        "word": "嬉しい／楽しい",
+        "reading": "うれしい／たのしい",
+        "meaning": "senang, menyenangkan"
+      },
+      {
+        "word": "制服",
+        "reading": "せいふく",
+        "meaning": "seragam"
+      },
+      {
+        "word": "小学生",
+        "reading": "しょうがくせい",
+        "meaning": "siswa SD"
+      },
+      {
+        "word": "中学生",
+        "reading": "ちゅうがくせい",
+        "meaning": "siswa SMP"
+      },
+      {
+        "word": "高校生",
+        "reading": "こうこうせい",
+        "meaning": "siswa SMA"
+      },
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "meaning": "soal"
+      },
+      {
+        "word": "階段",
+        "reading": "かいだん",
+        "meaning": "tangga"
+      },
+      {
+        "word": "ごみ箱",
+        "reading": "ごみばこ",
+        "meaning": "tempat sampah"
+      },
+      {
+        "word": "苦手",
+        "reading": "にがて",
+        "meaning": "tidak bisa, kurang pandai"
+      },
+      {
+        "word": "トイレ／お手洗い",
+        "reading": "トイレ／おてあらい",
+        "meaning": "toilet"
+      },
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaning": "ujian"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "words": [
+      {
+        "word": "火",
+        "reading": "ひ",
+        "meaning": "api"
+      },
+      {
+        "word": "バドミントン",
+        "reading": "バドミントン",
+        "meaning": "bulu tangkis"
+      },
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "bank"
+      },
+      {
+        "word": "西",
+        "reading": "にし",
+        "meaning": "barat"
+      },
+      {
+        "word": "泳ぎます",
+        "reading": "およぎます",
+        "meaning": "berenang"
+      },
+      {
+        "word": "月",
+        "reading": "つき",
+        "meaning": "bulan (benda langit)"
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "meaning": "cuaca"
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaning": "film"
+      },
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaning": "foto"
+      },
+      {
+        "word": "絵",
+        "reading": "え",
+        "meaning": "gambar, lukisan"
+      },
+      {
+        "word": "ギター",
+        "reading": "ギター",
+        "meaning": "gitar"
+      },
+      {
+        "word": "富士山",
+        "reading": "ふじさん",
+        "meaning": "Gunung Fuji"
+      },
+      {
+        "word": "動物",
+        "reading": "どうぶつ",
+        "meaning": "hewan"
+      },
+      {
+        "word": "趣味",
+        "reading": "しゅみ",
+        "meaning": "hobi"
+      },
+      {
+        "word": "森",
+        "reading": "もり",
+        "meaning": "hutan"
+      },
+      {
+        "word": "散歩します",
+        "reading": "さんぽします",
+        "meaning": "jalan-jalan"
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaning": "kafe"
+      },
+      {
+        "word": "動物園",
+        "reading": "どうぶつえん",
+        "meaning": "kebun binatang"
+      },
+      {
+        "word": "凄い",
+        "reading": "すごい",
+        "meaning": "keren, hebat"
+      },
+      {
+        "word": "コンサート",
+        "reading": "コンサート",
+        "meaning": "konser"
+      },
+      {
+        "word": "歌",
+        "reading": "うた",
+        "meaning": "lagu"
+      },
+      {
+        "word": "海",
+        "reading": "うみ",
+        "meaning": "laut"
+      },
+      {
+        "word": "弾きます",
+        "reading": "ひきます",
+        "meaning": "memainkan alat musik"
+      },
+      {
+        "word": "釣り",
+        "reading": "つり",
+        "meaning": "memancing"
+      },
+      {
+        "word": "登ります",
+        "reading": "のぼります",
+        "meaning": "mendaki"
+      },
+      {
+        "word": "下ろします",
+        "reading": "おろします",
+        "meaning": "mengambil uang"
+      },
+      {
+        "word": "描きます",
+        "reading": "かきます",
+        "meaning": "menggambar"
+      },
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "集めます",
+        "reading": "あつめます",
+        "meaning": "mengoleksi, mengumpulkan"
+      },
+      {
+        "word": "歌います",
+        "reading": "うたいます",
+        "meaning": "menyanyi"
+      },
+      {
+        "word": "コンビニ",
+        "reading": "コンビニ",
+        "meaning": "minimarket"
+      },
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaning": "musik"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "novel"
+      },
+      {
+        "word": "運動／スポーツ",
+        "reading": "うんどう／スポーツ",
+        "meaning": "olahraga"
+      },
+      {
+        "word": "フランス",
+        "reading": "フランス",
+        "meaning": "Prancis"
+      },
+      {
+        "word": "試合",
+        "reading": "しあい",
+        "meaning": "pertandingan"
+      },
+      {
+        "word": "ピアノ",
+        "reading": "ピアノ",
+        "meaning": "piano"
+      },
+      {
+        "word": "木",
+        "reading": "き",
+        "meaning": "pohon"
+      },
+      {
+        "word": "南",
+        "reading": "みなみ",
+        "meaning": "selatan"
+      },
+      {
+        "word": "箸",
+        "reading": "はし",
+        "meaning": "sumpit"
+      },
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaning": "taman"
+      },
+      {
+        "word": "友達",
+        "reading": "ともだち",
+        "meaning": "teman"
+      },
+      {
+        "word": "聞こえます",
+        "reading": "きこえます",
+        "meaning": "terdengar"
+      },
+      {
+        "word": "見えます",
+        "reading": "みえます",
+        "meaning": "terlihat"
+      },
+      {
+        "word": "チケット",
+        "reading": "チケット",
+        "meaning": "tiket"
+      },
+      {
+        "word": "東",
+        "reading": "ひがし",
+        "meaning": "timur"
+      },
+      {
+        "word": "本屋",
+        "reading": "ほんや",
+        "meaning": "toko buku"
+      },
+      {
+        "word": "降ります",
+        "reading": "ふります",
+        "meaning": "turun (hujan)"
+      },
+      {
+        "word": "空気",
+        "reading": "くうき",
+        "meaning": "udara"
+      },
+      {
+        "word": "北",
+        "reading": "きた",
+        "meaning": "utara"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "words": [
+      {
+        "word": "空港",
+        "reading": "くうこう",
+        "meaning": "bandara"
+      },
+      {
+        "word": "ニュース",
+        "reading": "ニュース",
+        "meaning": "berita"
+      },
+      {
+        "word": "聞きます／質問します",
+        "reading": "ききます／しつもんします",
+        "meaning": "bertanya"
+      },
+      {
+        "word": "田舎／村",
+        "reading": "いなか／むら",
+        "meaning": "desa, kampung"
+      },
+      {
+        "word": "ヨーロッパ",
+        "reading": "ヨーロッパ",
+        "meaning": "Eropa"
+      },
+      {
+        "word": "砂糖",
+        "reading": "さとう",
+        "meaning": "gula"
+      },
+      {
+        "word": "インターネット",
+        "reading": "インターネット",
+        "meaning": "internet"
+      },
+      {
+        "word": "道",
+        "reading": "みち",
+        "meaning": "jalan"
+      },
+      {
+        "word": "レインコート",
+        "reading": "レインコート",
+        "meaning": "jas hujan"
+      },
+      {
+        "word": "船",
+        "reading": "ふね",
+        "meaning": "kapal"
+      },
+      {
+        "word": "切符",
+        "reading": "きっぷ",
+        "meaning": "karcis"
+      },
+      {
+        "word": "地下鉄",
+        "reading": "ちかてつ",
+        "meaning": "kereta bawah tanah"
+      },
+      {
+        "word": "町",
+        "reading": "まち",
+        "meaning": "kota"
+      },
+      {
+        "word": "お寺",
+        "reading": "おてら",
+        "meaning": "kuil Buddha"
+      },
+      {
+        "word": "神社",
+        "reading": "じんじゃ",
+        "meaning": "kuil Shinto"
+      },
+      {
+        "word": "鍵",
+        "reading": "かぎ",
+        "meaning": "kunci"
+      },
+      {
+        "word": "連休",
+        "reading": "れんきゅう",
+        "meaning": "libur panjang"
+      },
+      {
+        "word": "冬休み",
+        "reading": "ふゆやすみ",
+        "meaning": "liburan musim dingin"
+      },
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "meaning": "liburan musim panas"
+      },
+      {
+        "word": "海外／外国",
+        "reading": "かいがい／がいこく",
+        "meaning": "luar negeri"
+      },
+      {
+        "word": "予約します",
+        "reading": "よやくします",
+        "meaning": "melakukan reservasi"
+      },
+      {
+        "word": "案内します",
+        "reading": "あんないします",
+        "meaning": "memandu"
+      },
+      {
+        "word": "片づけます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "そのままにします",
+        "reading": "そのままにします",
+        "meaning": "membiarkan begitu saja"
+      },
+      {
+        "word": "貯金します",
+        "reading": "ちょきんします",
+        "meaning": "menabung"
+      },
+      {
+        "word": "調べます",
+        "reading": "しらべます",
+        "meaning": "mencari informasi"
+      },
+      {
+        "word": "戻します／返します",
+        "reading": "もどします／かえします",
+        "meaning": "mengembalikan"
+      },
+      {
+        "word": "わかります",
+        "reading": "わかります",
+        "meaning": "mengerti"
+      },
+      {
+        "word": "売ります",
+        "reading": "うります",
+        "meaning": "menjual"
+      },
+      {
+        "word": "変えます",
+        "reading": "かえます",
+        "meaning": "menukar"
+      },
+      {
+        "word": "つけます",
+        "reading": "つけます",
+        "meaning": "menyalakan"
+      },
+      {
+        "word": "冬",
+        "reading": "ふゆ",
+        "meaning": "musim dingin"
+      },
+      {
+        "word": "秋",
+        "reading": "あき",
+        "meaning": "musim gugur"
+      },
+      {
+        "word": "夏",
+        "reading": "なつ",
+        "meaning": "musim panas"
+      },
+      {
+        "word": "春",
+        "reading": "はる",
+        "meaning": "musim semi"
+      },
+      {
+        "word": "乗ります",
+        "reading": "のります",
+        "meaning": "naik kendaraan"
+      },
+      {
+        "word": "お土産",
+        "reading": "おみやげ",
+        "meaning": "oleh-oleh"
+      },
+      {
+        "word": "外国人",
+        "reading": "がいこくじん",
+        "meaning": "orang asing"
+      },
+      {
+        "word": "パスポート",
+        "reading": "パスポート",
+        "meaning": "paspor"
+      },
+      {
+        "word": "傘",
+        "reading": "かさ",
+        "meaning": "payung"
+      },
+      {
+        "word": "駅員",
+        "reading": "えきいん",
+        "meaning": "pegawai stasiun"
+      },
+      {
+        "word": "暖房",
+        "reading": "だんぼう",
+        "meaning": "pemanas ruangan"
+      },
+      {
+        "word": "旅館",
+        "reading": "りょかん",
+        "meaning": "penginapan tradisional khas Jepang"
+      },
+      {
+        "word": "出かけます",
+        "reading": "でかけます",
+        "meaning": "pergi keluar"
+      },
+      {
+        "word": "初めて",
+        "reading": "はじめて",
+        "meaning": "pertama kalinya"
+      },
+      {
+        "word": "飛行機",
+        "reading": "ひこうき",
+        "meaning": "pesawat"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaning": "pintu keluar"
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaning": "pintu masuk"
+      },
+      {
+        "word": "島",
+        "reading": "しま",
+        "meaning": "pulau"
+      },
+      {
+        "word": "世界中",
+        "reading": "せかいじゅう",
+        "meaning": "seluruh dunia"
+      },
+      {
+        "word": "新幹線",
+        "reading": "しんかんせん",
+        "meaning": "kereta cepat Shinkansen"
+      },
+      {
+        "word": "いつか",
+        "reading": "いつか",
+        "meaning": "suatu saat"
+      },
+      {
+        "word": "温度",
+        "reading": "おんど",
+        "meaning": "suhu udara"
+      },
+      {
+        "word": "セーター",
+        "reading": "セーター",
+        "meaning": "sweter"
+      },
+      {
+        "word": "お客さん",
+        "reading": "おきゃくさん",
+        "meaning": "tamu"
+      },
+      {
+        "word": "厚い",
+        "reading": "あつい",
+        "meaning": "tebal"
+      },
+      {
+        "word": "観光地",
+        "reading": "かんこうち",
+        "meaning": "tempat wisata"
+      },
+      {
+        "word": "着きます／到着します",
+        "reading": "つきます／とうちゃくします",
+        "meaning": "tiba"
+      },
+      {
+        "word": "チケット",
+        "reading": "チケット",
+        "meaning": "tiket"
+      },
+      {
+        "word": "店",
+        "reading": "みせ",
+        "meaning": "toko"
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "meaning": "bepergian"
+      },
+      {
+        "word": "待ちます",
+        "reading": "まちます",
+        "meaning": "menunggu"
+      },
+      {
+        "word": "降ります",
+        "reading": "おります",
+        "meaning": "turun dari kendaraan"
+      },
+      {
+        "word": "お金",
+        "reading": "おかね",
+        "meaning": "uang"
+      },
+      {
+        "word": "ビザ",
+        "reading": "ビザ",
+        "meaning": "visa"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "words": [
+      {
+        "word": "腕時計",
+        "reading": "うでどけい",
+        "meaning": "arloji"
+      },
+      {
+        "word": "服",
+        "reading": "ふく",
+        "meaning": "baju"
+      },
+      {
+        "word": "違います",
+        "reading": "ちがいます",
+        "meaning": "berbeda"
+      },
+      {
+        "word": "お祈りします",
+        "reading": "おいのりします",
+        "meaning": "berdoa"
+      },
+      {
+        "word": "贈り物",
+        "reading": "おくりもの",
+        "meaning": "bingkisan"
+      },
+      {
+        "word": "カップ",
+        "reading": "カップ",
+        "meaning": "cangkir"
+      },
+      {
+        "word": "指輪",
+        "reading": "ゆびわ",
+        "meaning": "cincin"
+      },
+      {
+        "word": "ネクタイ",
+        "reading": "ネクタイ",
+        "meaning": "dasi"
+      },
+      {
+        "word": "お祭り",
+        "reading": "おまつり",
+        "meaning": "festival budaya"
+      },
+      {
+        "word": "教会",
+        "reading": "きょうかい",
+        "meaning": "gereja"
+      },
+      {
+        "word": "ギター",
+        "reading": "ギター",
+        "meaning": "gitar"
+      },
+      {
+        "word": "プレゼント",
+        "reading": "プレゼント",
+        "meaning": "hadiah"
+      },
+      {
+        "word": "子供の日",
+        "reading": "こどものひ",
+        "meaning": "hari anak"
+      },
+      {
+        "word": "母の日",
+        "reading": "ははのひ",
+        "meaning": "hari ibu"
+      },
+      {
+        "word": "誕生日",
+        "reading": "たんじょうび",
+        "meaning": "hari ulang tahun"
+      },
+      {
+        "word": "ハワイ",
+        "reading": "ハワイ",
+        "meaning": "Hawai"
+      },
+      {
+        "word": "ネックレス",
+        "reading": "ネックレス",
+        "meaning": "kalung"
+      },
+      {
+        "word": "年賀状",
+        "reading": "ねんがじょう",
+        "meaning": "kartu ucapan tahun baru"
+      },
+      {
+        "word": "漫画",
+        "reading": "まんが",
+        "meaning": "komik"
+      },
+      {
+        "word": "お寺",
+        "reading": "おてら",
+        "meaning": "kuil Buddha"
+      },
+      {
+        "word": "神社",
+        "reading": "じんじゃ",
+        "meaning": "kuil Shinto"
+      },
+      {
+        "word": "絵",
+        "reading": "え",
+        "meaning": "lukisan, gambar"
+      },
+      {
+        "word": "おもちゃ",
+        "reading": "おもちゃ",
+        "meaning": "mainan"
+      },
+      {
+        "word": "弾きます",
+        "reading": "ひきます",
+        "meaning": "memainkan gitar"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "あげます／くれます",
+        "reading": "あげます／くれます",
+        "meaning": "memberi (kepada orang lain atau kepada saya)"
+      },
+      {
+        "word": "包みます",
+        "reading": "つつみます",
+        "meaning": "membungkus"
+      },
+      {
+        "word": "選びます",
+        "reading": "えらびます",
+        "meaning": "memilih"
+      },
+      {
+        "word": "貸します",
+        "reading": "かします",
+        "meaning": "meminjami"
+      },
+      {
+        "word": "習います",
+        "reading": "ならいます",
+        "meaning": "mempelajari dari seseorang"
+      },
+      {
+        "word": "もらいます",
+        "reading": "もらいます",
+        "meaning": "menerima"
+      },
+      {
+        "word": "教えます",
+        "reading": "おしえます",
+        "meaning": "mengajar"
+      },
+      {
+        "word": "送ります",
+        "reading": "おくります",
+        "meaning": "mengirim"
+      },
+      {
+        "word": "始まります",
+        "reading": "はじまります",
+        "meaning": "mulai"
+      },
+      {
+        "word": "外国人",
+        "reading": "がいこくじん",
+        "meaning": "orang asing"
+      },
+      {
+        "word": "お祝い",
+        "reading": "おいわい",
+        "meaning": "perayaan"
+      },
+      {
+        "word": "忘年会",
+        "reading": "ぼうねんかい",
+        "meaning": "pesta akhir tahun"
+      },
+      {
+        "word": "新年会",
+        "reading": "しんねんかい",
+        "meaning": "pesta awal tahun"
+      },
+      {
+        "word": "送別会",
+        "reading": "そうべつかい",
+        "meaning": "pesta perpisahan"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "meminjam"
+      },
+      {
+        "word": "ピザ",
+        "reading": "ピザ",
+        "meaning": "pizza"
+      },
+      {
+        "word": "特別",
+        "reading": "とくべつ",
+        "meaning": "spesial"
+      },
+      {
+        "word": "主人／夫",
+        "reading": "しゅじん／おっと",
+        "meaning": "suami saya"
+      },
+      {
+        "word": "マフラー",
+        "reading": "マフラー",
+        "meaning": "syal"
+      },
+      {
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "meaning": "tahun baru"
+      },
+      {
+        "word": "お年玉",
+        "reading": "おとしだま",
+        "meaning": "uang angpau tahun baru"
+      },
+      {
+        "word": "卒業式",
+        "reading": "そつぎょうしき",
+        "meaning": "upacara kelulusan"
+      },
+      {
+        "word": "入学式",
+        "reading": "にゅうがくしき",
+        "meaning": "upacara penerimaan masuk sekolah"
+      },
+      {
+        "word": "結婚式",
+        "reading": "けっこんしき",
+        "meaning": "upacara pernikahan"
+      },
+      {
+        "word": "ワイン",
+        "reading": "ワイン",
+        "meaning": "anggur (minuman)"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "words": [
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "akhir pekan"
+      },
+      {
+        "word": "起きます",
+        "reading": "おきます",
+        "meaning": "bangun"
+      },
+      {
+        "word": "勉強します",
+        "reading": "べんきょうします",
+        "meaning": "belajar"
+      },
+      {
+        "word": "買い物します",
+        "reading": "かいものします",
+        "meaning": "berbelanja"
+      },
+      {
+        "word": "休みます",
+        "reading": "やすみます",
+        "meaning": "beristirahat"
+      },
+      {
+        "word": "掃除します",
+        "reading": "そうじします",
+        "meaning": "bersih-bersih"
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "meaning": "besok"
+      },
+      {
+        "word": "日記",
+        "reading": "にっき",
+        "meaning": "buku harian"
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaning": "film"
+      },
+      {
+        "word": "ゲーム",
+        "reading": "ゲーム",
+        "meaning": "gim"
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "meaning": "gedung bioskop"
+      },
+      {
+        "word": "歯",
+        "reading": "は",
+        "meaning": "gigi"
+      },
+      {
+        "word": "散歩します",
+        "reading": "さんぽします",
+        "meaning": "jalan-jalan"
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaning": "kafe"
+      },
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "meaning": "kamar"
+      },
+      {
+        "word": "布団",
+        "reading": "ふとん",
+        "meaning": "kasur gulung Jepang"
+      },
+      {
+        "word": "コーヒー",
+        "reading": "コーヒー",
+        "meaning": "kopi"
+      },
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "koran"
+      },
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "meaning": "lain kali"
+      },
+      {
+        "word": "床",
+        "reading": "ゆか",
+        "meaning": "lantai"
+      },
+      {
+        "word": "食事します",
+        "reading": "しょくじします",
+        "meaning": "makan"
+      },
+      {
+        "word": "浴びます",
+        "reading": "あびます",
+        "meaning": "mandi"
+      },
+      {
+        "word": "入ります",
+        "reading": "はいります",
+        "meaning": "masuk"
+      },
+      {
+        "word": "テーブル／机",
+        "reading": "テーブル／つくえ",
+        "meaning": "meja"
+      },
+      {
+        "word": "読みます",
+        "reading": "よみます",
+        "meaning": "membaca"
+      },
+      {
+        "word": "片づけます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "注文します",
+        "reading": "ちゅうもんします",
+        "meaning": "memesan makanan"
+      },
+      {
+        "word": "洗います",
+        "reading": "あらいます",
+        "meaning": "mencuci"
+      },
+      {
+        "word": "洗濯します",
+        "reading": "せんたくします",
+        "meaning": "mencuci baju"
+      },
+      {
+        "word": "拭きます",
+        "reading": "ふきます",
+        "meaning": "mengelap"
+      },
+      {
+        "word": "返します／戻します",
+        "reading": "かえします／もどします",
+        "meaning": "mengembalikan"
+      },
+      {
+        "word": "磨きます",
+        "reading": "みがきます",
+        "meaning": "menggosok"
+      },
+      {
+        "word": "泊まります",
+        "reading": "とまります",
+        "meaning": "menginap"
+      },
+      {
+        "word": "メニュー",
+        "reading": "メニュー",
+        "meaning": "menu"
+      },
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaning": "musik"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "novel"
+      },
+      {
+        "word": "予習します",
+        "reading": "よしゅうします",
+        "meaning": "mempersiapkan pelajaran"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "meminjam"
+      },
+      {
+        "word": "お皿",
+        "reading": "おさら",
+        "meaning": "piring"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "meaning": "PR"
+      },
+      {
+        "word": "すぐ",
+        "reading": "すぐ",
+        "meaning": "segera"
+      },
+      {
+        "word": "毛布",
+        "reading": "もうふ",
+        "meaning": "selimut"
+      },
+      {
+        "word": "暇",
+        "reading": "ひま",
+        "meaning": "senggang"
+      },
+      {
+        "word": "寝ます",
+        "reading": "ねます",
+        "meaning": "tidur"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "waktu"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "words": [
+      {
+        "word": "救急車",
+        "reading": "きゅうきゅうしゃ",
+        "meaning": "ambulans"
+      },
+      {
+        "word": "肩",
+        "reading": "かた",
+        "meaning": "bahu"
+      },
+      {
+        "word": "咳／咳が出ます",
+        "reading": "せき／せきがでます",
+        "meaning": "batuk"
+      },
+      {
+        "word": "体重",
+        "reading": "たいじゅう",
+        "meaning": "berat badan"
+      },
+      {
+        "word": "大変",
+        "reading": "たいへん",
+        "meaning": "berat untuk dilakukan"
+      },
+      {
+        "word": "動きます",
+        "reading": "うごきます",
+        "meaning": "bergerak"
+      },
+      {
+        "word": "気を付けます",
+        "reading": "きをつけます",
+        "meaning": "berhati-hati"
+      },
+      {
+        "word": "休みます",
+        "reading": "やすみます",
+        "meaning": "beristirahat"
+      },
+      {
+        "word": "運動します",
+        "reading": "うんどうします",
+        "meaning": "berolahraga"
+      },
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "meaning": "buruk, jelek"
+      },
+      {
+        "word": "疲れます",
+        "reading": "つかれます",
+        "meaning": "capai, lelah"
+      },
+      {
+        "word": "血",
+        "reading": "ち",
+        "meaning": "darah"
+      },
+      {
+        "word": "熱／熱があります",
+        "reading": "ねつ／ねつがあります",
+        "meaning": "demam"
+      },
+      {
+        "word": "寒い",
+        "reading": "さむい",
+        "meaning": "dingin (udara)"
+      },
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "meaning": "dokter"
+      },
+      {
+        "word": "歯医者",
+        "reading": "はいしゃ",
+        "meaning": "dokter gigi"
+      },
+      {
+        "word": "ゲーム",
+        "reading": "ゲーム",
+        "meaning": "gim"
+      },
+      {
+        "word": "太い",
+        "reading": "ふとい",
+        "meaning": "gemuk"
+      },
+      {
+        "word": "歯",
+        "reading": "は",
+        "meaning": "gigi"
+      },
+      {
+        "word": "鼻",
+        "reading": "はな",
+        "meaning": "hidung"
+      },
+      {
+        "word": "指",
+        "reading": "ゆび",
+        "meaning": "jari"
+      },
+      {
+        "word": "足",
+        "reading": "あし",
+        "meaning": "kaki"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning": "kecelakaan"
+      },
+      {
+        "word": "退院します",
+        "reading": "たいいんします",
+        "meaning": "keluar dari rumah sakit"
+      },
+      {
+        "word": "戻ります",
+        "reading": "もどります",
+        "meaning": "kembali"
+      },
+      {
+        "word": "頭",
+        "reading": "あたま",
+        "meaning": "kepala"
+      },
+      {
+        "word": "調子",
+        "reading": "ちょうし",
+        "meaning": "kondisi"
+      },
+      {
+        "word": "強い",
+        "reading": "つよい",
+        "meaning": "kuat"
+      },
+      {
+        "word": "お久しぶりですね",
+        "reading": "おひさしぶりですね",
+        "meaning": "sudah lama tidak bertemu"
+      },
+      {
+        "word": "電気／ランプ",
+        "reading": "でんき／ランプ",
+        "meaning": "lampu"
+      },
+      {
+        "word": "腕",
+        "reading": "うで",
+        "meaning": "lengan"
+      },
+      {
+        "word": "舌",
+        "reading": "した",
+        "meaning": "lidah"
+      },
+      {
+        "word": "怪我",
+        "reading": "けが",
+        "meaning": "luka"
+      },
+      {
+        "word": "火傷",
+        "reading": "やけど",
+        "meaning": "luka bakar"
+      },
+      {
+        "word": "入ります",
+        "reading": "はいります",
+        "meaning": "masuk"
+      },
+      {
+        "word": "風邪／風邪をひきます",
+        "reading": "かぜ／かぜをひきます",
+        "meaning": "masuk angin, flu"
+      },
+      {
+        "word": "入院します",
+        "reading": "にゅういんします",
+        "meaning": "masuk rumah sakit, opname"
+      },
+      {
+        "word": "目",
+        "reading": "め",
+        "meaning": "mata"
+      },
+      {
+        "word": "着ます",
+        "reading": "きます",
+        "meaning": "memakai baju"
+      },
+      {
+        "word": "履きます",
+        "reading": "はきます",
+        "meaning": "memakai sepatu"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "開けます",
+        "reading": "あけます",
+        "meaning": "membuka"
+      },
+      {
+        "word": "診ます",
+        "reading": "みます",
+        "meaning": "memeriksa (kesehatan)"
+      },
+      {
+        "word": "冷やします",
+        "reading": "ひやします",
+        "meaning": "mendinginkan"
+      },
+      {
+        "word": "眠い",
+        "reading": "ねむい",
+        "meaning": "mengantuk"
+      },
+      {
+        "word": "磨きます",
+        "reading": "みがきます",
+        "meaning": "menggosok"
+      },
+      {
+        "word": "切ります",
+        "reading": "きります",
+        "meaning": "mengiris"
+      },
+      {
+        "word": "測ります",
+        "reading": "はかります",
+        "meaning": "mengukur"
+      },
+      {
+        "word": "なります",
+        "reading": "なります",
+        "meaning": "menjadi"
+      },
+      {
+        "word": "下げます",
+        "reading": "さげます",
+        "meaning": "menundukkan"
+      },
+      {
+        "word": "赤い",
+        "reading": "あかい",
+        "meaning": "merah"
+      },
+      {
+        "word": "飲みます",
+        "reading": "のみます",
+        "meaning": "minum"
+      },
+      {
+        "word": "口",
+        "reading": "くち",
+        "meaning": "mulut"
+      },
+      {
+        "word": "薬",
+        "reading": "くすり",
+        "meaning": "obat"
+      },
+      {
+        "word": "目薬",
+        "reading": "めぐすり",
+        "meaning": "obat mata"
+      },
+      {
+        "word": "解熱剤",
+        "reading": "げねつざい",
+        "meaning": "obat penurun demam"
+      },
+      {
+        "word": "患者",
+        "reading": "かんじゃ",
+        "meaning": "pasien"
+      },
+      {
+        "word": "出張します",
+        "reading": "しゅっちょうします",
+        "meaning": "perjalanan dinas"
+      },
+      {
+        "word": "帰ります",
+        "reading": "かえります",
+        "meaning": "pulang"
+      },
+      {
+        "word": "髪",
+        "reading": "かみ",
+        "meaning": "rambut"
+      },
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "meaning": "rumah sakit"
+      },
+      {
+        "word": "痛い",
+        "reading": "いたい",
+        "meaning": "sakit (kata sifat)"
+      },
+      {
+        "word": "病気",
+        "reading": "びょうき",
+        "meaning": "sakit (kata benda)"
+      },
+      {
+        "word": "ぜんぜん",
+        "reading": "ぜんぜん",
+        "meaning": "sama sekali"
+      },
+      {
+        "word": "早速",
+        "reading": "さっそく",
+        "meaning": "secepatnya"
+      },
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "meaning": "sehat"
+      },
+      {
+        "word": "治ります",
+        "reading": "なおります",
+        "meaning": "sembuh"
+      },
+      {
+        "word": "靴",
+        "reading": "くつ",
+        "meaning": "sepatu"
+      },
+      {
+        "word": "スーツ",
+        "reading": "スーツ",
+        "meaning": "setelan jas"
+      },
+      {
+        "word": "体温",
+        "reading": "たいおん",
+        "meaning": "suhu tubuh"
+      },
+      {
+        "word": "注射",
+        "reading": "ちゅうしゃ",
+        "meaning": "suntik"
+      },
+      {
+        "word": "耳",
+        "reading": "みみ",
+        "meaning": "telinga"
+      },
+      {
+        "word": "喉",
+        "reading": "のど",
+        "meaning": "tenggorokan"
+      },
+      {
+        "word": "怪我をします",
+        "reading": "けがをします",
+        "meaning": "terluka"
+      },
+      {
+        "word": "体温計",
+        "reading": "たいおんけい",
+        "meaning": "termometer"
+      },
+      {
+        "word": "ずっと",
+        "reading": "ずっと",
+        "meaning": "terus-menerus"
+      },
+      {
+        "word": "大丈夫",
+        "reading": "だいじょうぶ",
+        "meaning": "tidak apa-apa"
+      },
+      {
+        "word": "身長",
+        "reading": "しんちょう",
+        "meaning": "tinggi badan"
+      },
+      {
+        "word": "薬屋",
+        "reading": "くすりや",
+        "meaning": "toko obat"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "meaning": "tubuh"
+      },
+      {
+        "word": "背が高い",
+        "reading": "せがたかい",
+        "meaning": "tubuhnya tinggi"
+      },
+      {
+        "word": "ワクチン",
+        "reading": "ワクチン",
+        "meaning": "vaksin"
+      },
+      {
+        "word": "ビタミン",
+        "reading": "ビタミン",
+        "meaning": "vitamin"
+      },
+      {
+        "word": "顔",
+        "reading": "かお",
+        "meaning": "wajah"
+      },
+      {
+        "word": "色",
+        "reading": "いろ",
+        "meaning": "warna"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "words": [
+      {
+        "word": "お湯",
+        "reading": "おゆ",
+        "meaning": "air panas"
+      },
+      {
+        "word": "変",
+        "reading": "へん",
+        "meaning": "aneh"
+      },
+      {
+        "word": "塩辛い／しょっぱい",
+        "reading": "しおからい／しょっぱい",
+        "meaning": "asin"
+      },
+      {
+        "word": "材料",
+        "reading": "ざいりょう",
+        "meaning": "bahan"
+      },
+      {
+        "word": "玉ねぎ",
+        "reading": "たまねぎ",
+        "meaning": "bawang bombai"
+      },
+      {
+        "word": "ほうれん草",
+        "reading": "ほうれんそう",
+        "meaning": "bayam"
+      },
+      {
+        "word": "お粥",
+        "reading": "おかゆ",
+        "meaning": "bubur"
+      },
+      {
+        "word": "調味料",
+        "reading": "ちょうみりょう",
+        "meaning": "bumbu"
+      },
+      {
+        "word": "豚肉",
+        "reading": "ぶたにく",
+        "meaning": "daging babi"
+      },
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく",
+        "meaning": "daging sapi"
+      },
+      {
+        "word": "ダイエット",
+        "reading": "ダイエット",
+        "meaning": "diet"
+      },
+      {
+        "word": "冷たい",
+        "reading": "つめたい",
+        "meaning": "dingin (benda)"
+      },
+      {
+        "word": "塩",
+        "reading": "しお",
+        "meaning": "garam"
+      },
+      {
+        "word": "砂糖",
+        "reading": "さとう",
+        "meaning": "gula"
+      },
+      {
+        "word": "魚",
+        "reading": "さかな",
+        "meaning": "ikan"
+      },
+      {
+        "word": "ジュース",
+        "reading": "ジュース",
+        "meaning": "jus"
+      },
+      {
+        "word": "醤油",
+        "reading": "しょうゆ",
+        "meaning": "kecap asin"
+      },
+      {
+        "word": "じゃが芋",
+        "reading": "じゃがいも",
+        "meaning": "kentang"
+      },
+      {
+        "word": "コーヒー",
+        "reading": "コーヒー",
+        "meaning": "kopi"
+      },
+      {
+        "word": "キャベツ",
+        "reading": "キャベツ",
+        "meaning": "kubis"
+      },
+      {
+        "word": "りんごの皮",
+        "reading": "りんごのかわ",
+        "meaning": "kulit apel"
+      },
+      {
+        "word": "冷蔵庫",
+        "reading": "れいぞうこ",
+        "meaning": "lemari es"
+      },
+      {
+        "word": "リットル",
+        "reading": "リットル",
+        "meaning": "liter"
+      },
+      {
+        "word": "外",
+        "reading": "そと",
+        "meaning": "luar"
+      },
+      {
+        "word": "朝ご飯",
+        "reading": "あさごはん",
+        "meaning": "makan pagi"
+      },
+      {
+        "word": "甘い",
+        "reading": "あまい",
+        "meaning": "manis"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaning": "masakan"
+      },
+      {
+        "word": "洋食",
+        "reading": "ようしょく",
+        "meaning": "masakan Barat"
+      },
+      {
+        "word": "和食",
+        "reading": "わしょく",
+        "meaning": "masakan Jepang"
+      },
+      {
+        "word": "置きます",
+        "reading": "おきます",
+        "meaning": "meletakkan"
+      },
+      {
+        "word": "ご飯を炊きます",
+        "reading": "ごはんをたきます",
+        "meaning": "menanak nasi"
+      },
+      {
+        "word": "入れます",
+        "reading": "いれます",
+        "meaning": "memasukkan"
+      },
+      {
+        "word": "要ります",
+        "reading": "いります",
+        "meaning": "memerlukan"
+      },
+      {
+        "word": "切ります",
+        "reading": "きります",
+        "meaning": "memotong"
+      },
+      {
+        "word": "加えます",
+        "reading": "くわえます",
+        "meaning": "menambahkan"
+      },
+      {
+        "word": "洗います",
+        "reading": "あらいます",
+        "meaning": "mencuci"
+      },
+      {
+        "word": "沸かします",
+        "reading": "わかします",
+        "meaning": "mendidihkan"
+      },
+      {
+        "word": "揚げます",
+        "reading": "あげます",
+        "meaning": "menggoreng"
+      },
+      {
+        "word": "温めます",
+        "reading": "あたためます",
+        "meaning": "menghangatkan"
+      },
+      {
+        "word": "蒸します",
+        "reading": "むします",
+        "meaning": "mengukus"
+      },
+      {
+        "word": "剥きます",
+        "reading": "むきます",
+        "meaning": "mengupas"
+      },
+      {
+        "word": "生",
+        "reading": "なま",
+        "meaning": "mentah"
+      },
+      {
+        "word": "きゅうり",
+        "reading": "きゅうり",
+        "meaning": "mentimun"
+      },
+      {
+        "word": "炒めます",
+        "reading": "いためます",
+        "meaning": "menumis"
+      },
+      {
+        "word": "準備します",
+        "reading": "じゅんびします",
+        "meaning": "menyiapkan"
+      },
+      {
+        "word": "茹でます",
+        "reading": "ゆでます",
+        "meaning": "merebus"
+      },
+      {
+        "word": "電子レンジ",
+        "reading": "でんしレンジ",
+        "meaning": "microwave"
+      },
+      {
+        "word": "飲みます",
+        "reading": "のみます",
+        "meaning": "minum"
+      },
+      {
+        "word": "油",
+        "reading": "あぶら",
+        "meaning": "minyak"
+      },
+      {
+        "word": "焼きめし／チャーハン",
+        "reading": "やきめし／チャーハン",
+        "meaning": "nasi goreng"
+      },
+      {
+        "word": "自分で",
+        "reading": "じぶんで",
+        "meaning": "oleh diri sendiri"
+      },
+      {
+        "word": "苦い",
+        "reading": "にがい",
+        "meaning": "pahit"
+      },
+      {
+        "word": "鍋",
+        "reading": "なべ",
+        "meaning": "panci"
+      },
+      {
+        "word": "辛い",
+        "reading": "からい",
+        "meaning": "pedas"
+      },
+      {
+        "word": "お皿",
+        "reading": "おさら",
+        "meaning": "piring"
+      },
+      {
+        "word": "棚",
+        "reading": "たな",
+        "meaning": "rak"
+      },
+      {
+        "word": "ラーメン",
+        "reading": "ラーメン",
+        "meaning": "ramen"
+      },
+      {
+        "word": "レシピ",
+        "reading": "レシピ",
+        "meaning": "resep"
+      },
+      {
+        "word": "海苔",
+        "reading": "のり",
+        "meaning": "rumput laut kering"
+      },
+      {
+        "word": "ソース",
+        "reading": "ソース",
+        "meaning": "saus"
+      },
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "meaning": "sayur"
+      },
+      {
+        "word": "早目に",
+        "reading": "はやめに",
+        "meaning": "secepatnya"
+      },
+      {
+        "word": "新鮮",
+        "reading": "しんせん",
+        "meaning": "segar (sayur)"
+      },
+      {
+        "word": "箸",
+        "reading": "はし",
+        "meaning": "sumpit"
+      },
+      {
+        "word": "スープ",
+        "reading": "スープ",
+        "meaning": "sup"
+      },
+      {
+        "word": "牛乳",
+        "reading": "ぎゅうにゅう",
+        "meaning": "susu sapi"
+      },
+      {
+        "word": "豆腐",
+        "reading": "とうふ",
+        "meaning": "tahu"
+      },
+      {
+        "word": "もやし",
+        "reading": "もやし",
+        "meaning": "tauge"
+      },
+      {
+        "word": "茹で卵",
+        "reading": "ゆでたまご",
+        "meaning": "telur rebus"
+      },
+      {
+        "word": "のど",
+        "reading": "のど",
+        "meaning": "tenggorokan"
+      },
+      {
+        "word": "肉屋",
+        "reading": "にくや",
+        "meaning": "toko daging"
+      },
+      {
+        "word": "八百屋",
+        "reading": "やおや",
+        "meaning": "toko sayur"
+      },
+      {
+        "word": "トマト",
+        "reading": "トマト",
+        "meaning": "tomat"
+      },
+      {
+        "word": "さつま芋",
+        "reading": "さつまいも",
+        "meaning": "ubi"
+      },
+      {
+        "word": "にんじん",
+        "reading": "にんじん",
+        "meaning": "wortel"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "words": [
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "meaning": "alamat rumah"
+      },
+      {
+        "word": "払います",
+        "reading": "はらいます",
+        "meaning": "membayar"
+      },
+      {
+        "word": "立ちます",
+        "reading": "たちます",
+        "meaning": "berdiri"
+      },
+      {
+        "word": "泳ぎます",
+        "reading": "およぎます",
+        "meaning": "berenang"
+      },
+      {
+        "word": "動きます",
+        "reading": "うごきます",
+        "meaning": "bergerak"
+      },
+      {
+        "word": "言います",
+        "reading": "いいます",
+        "meaning": "berkata"
+      },
+      {
+        "word": "一緒に",
+        "reading": "いっしょに",
+        "meaning": "bersama-sama"
+      },
+      {
+        "word": "会います",
+        "reading": "あいます",
+        "meaning": "bertemu"
+      },
+      {
+        "word": "合います",
+        "reading": "あいます",
+        "meaning": "cocok"
+      },
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "meaning": "dekat"
+      },
+      {
+        "word": "彼",
+        "reading": "かれ",
+        "meaning": "dia (laki-laki)"
+      },
+      {
+        "word": "彼女",
+        "reading": "かのじょ",
+        "meaning": "dia (perempuan)"
+      },
+      {
+        "word": "座ります",
+        "reading": "すわります",
+        "meaning": "duduk"
+      },
+      {
+        "word": "祭り",
+        "reading": "まつり",
+        "meaning": "festival budaya"
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaning": "film"
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "meaning": "gedung bioskop"
+      },
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaning": "gedung perpustakaan"
+      },
+      {
+        "word": "暖かい／温かい",
+        "reading": "あたたかい",
+        "meaning": "hangat (udara atau benda)"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaning": "janji"
+      },
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "meaning": "jauh"
+      },
+      {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "jendela"
+      },
+      {
+        "word": "売ります",
+        "reading": "うります",
+        "meaning": "menjual"
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaning": "kafe"
+      },
+      {
+        "word": "知ります",
+        "reading": "しります",
+        "meaning": "kenal"
+      },
+      {
+        "word": "知り合い",
+        "reading": "しりあい",
+        "meaning": "kenalan"
+      },
+      {
+        "word": "コンサート",
+        "reading": "コンサート",
+        "meaning": "konser"
+      },
+      {
+        "word": "昼ご飯",
+        "reading": "ひるごはん",
+        "meaning": "makan siang"
+      },
+      {
+        "word": "寄ります",
+        "reading": "よります",
+        "meaning": "mampir"
+      },
+      {
+        "word": "約束を守ります",
+        "reading": "やくそくをまもります",
+        "meaning": "menepati janji"
+      },
+      {
+        "word": "持ちます",
+        "reading": "もちます",
+        "meaning": "membawa"
+      },
+      {
+        "word": "紹介します",
+        "reading": "しょうかいします",
+        "meaning": "memperkenalkan"
+      },
+      {
+        "word": "泣きます",
+        "reading": "なきます",
+        "meaning": "menangis"
+      },
+      {
+        "word": "誘います",
+        "reading": "さそいます",
+        "meaning": "mengajak"
+      },
+      {
+        "word": "待ちます",
+        "reading": "まちます",
+        "meaning": "menunggu"
+      },
+      {
+        "word": "電話番号",
+        "reading": "でんわばんごう",
+        "meaning": "nomor telepon"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "novel"
+      },
+      {
+        "word": "傘",
+        "reading": "かさ",
+        "meaning": "payung"
+      },
+      {
+        "word": "意見",
+        "reading": "いけん",
+        "meaning": "pendapat"
+      },
+      {
+        "word": "出かけます",
+        "reading": "でかけます",
+        "meaning": "pergi keluar"
+      },
+      {
+        "word": "パーティー",
+        "reading": "パーティー",
+        "meaning": "pesta"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "meminjam"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaning": "pintu keluar"
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaning": "pintu masuk"
+      },
+      {
+        "word": "帰ります",
+        "reading": "かえります",
+        "meaning": "pulang"
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "meaning": "ramah"
+      },
+      {
+        "word": "賑やか",
+        "reading": "にぎやか",
+        "meaning": "ramai"
+      },
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "meaning": "sehat"
+      },
+      {
+        "word": "靴",
+        "reading": "くつ",
+        "meaning": "sepatu"
+      },
+      {
+        "word": "スマホ／スマートフォン",
+        "reading": "スマホ／スマートフォン",
+        "meaning": "ponsel pintar"
+      },
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaning": "taman"
+      },
+      {
+        "word": "友達",
+        "reading": "ともだち",
+        "meaning": "teman"
+      },
+      {
+        "word": "静か",
+        "reading": "しずか",
+        "meaning": "tenang"
+      },
+      {
+        "word": "チケット",
+        "reading": "チケット",
+        "meaning": "tiket"
+      },
+      {
+        "word": "店",
+        "reading": "みせ",
+        "meaning": "toko"
+      },
+      {
+        "word": "本屋",
+        "reading": "ほんや",
+        "meaning": "toko buku"
+      },
+      {
+        "word": "降ります",
+        "reading": "おります",
+        "meaning": "turun dari kendaraan"
+      },
+      {
+        "word": "お金",
+        "reading": "おかね",
+        "meaning": "uang"
+      },
+      {
+        "word": "細かいお金",
+        "reading": "こまかいおかね",
+        "meaning": "uang kecil"
+      },
+      {
+        "word": "お釣り",
+        "reading": "おつり",
+        "meaning": "uang kembalian"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "waktu"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "words": [
+      {
+        "word": "エアコンがつきます",
+        "reading": "エアコンがつきます",
+        "meaning": "AC menyala"
+      },
+      {
+        "word": "お湯",
+        "reading": "おゆ",
+        "meaning": "air panas"
+      },
+      {
+        "word": "道具",
+        "reading": "どうぐ",
+        "meaning": "alat"
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning": "bagasi"
+      },
+      {
+        "word": "電池",
+        "reading": "でんち",
+        "meaning": "baterai"
+      },
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaning": "berat"
+      },
+      {
+        "word": "動きます",
+        "reading": "うごきます",
+        "meaning": "bergerak"
+      },
+      {
+        "word": "止まります",
+        "reading": "とまります",
+        "meaning": "berhenti"
+      },
+      {
+        "word": "座ります",
+        "reading": "すわります",
+        "meaning": "duduk"
+      },
+      {
+        "word": "家具",
+        "reading": "かぐ",
+        "meaning": "furnitur"
+      },
+      {
+        "word": "はさみ",
+        "reading": "はさみ",
+        "meaning": "gunting"
+      },
+      {
+        "word": "無くなります",
+        "reading": "なくなります",
+        "meaning": "habis, hilang"
+      },
+      {
+        "word": "ハンドル",
+        "reading": "ハンドル",
+        "meaning": "gagang"
+      },
+      {
+        "word": "レインコート",
+        "reading": "レインコート",
+        "meaning": "jas hujan"
+      },
+      {
+        "word": "風呂場",
+        "reading": "ふろば",
+        "meaning": "kamar mandi"
+      },
+      {
+        "word": "扇風機",
+        "reading": "せんぷうき",
+        "meaning": "kipas angin"
+      },
+      {
+        "word": "コンロ",
+        "reading": "コンロ",
+        "meaning": "kompor"
+      },
+      {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning": "laci"
+      },
+      {
+        "word": "遅い",
+        "reading": "おそい",
+        "meaning": "lambat"
+      },
+      {
+        "word": "電気／ランプ",
+        "reading": "でんき／ランプ",
+        "meaning": "lampu"
+      },
+      {
+        "word": "床",
+        "reading": "ゆか",
+        "meaning": "lantai"
+      },
+      {
+        "word": "パソコン",
+        "reading": "パソコン",
+        "meaning": "laptop"
+      },
+      {
+        "word": "ろうそく",
+        "reading": "ろうそく",
+        "meaning": "lilin"
+      },
+      {
+        "word": "停電",
+        "reading": "ていでん",
+        "meaning": "mati lampu"
+      },
+      {
+        "word": "机／テーブル",
+        "reading": "つくえ／テーブル",
+        "meaning": "meja"
+      },
+      {
+        "word": "置きます",
+        "reading": "おきます",
+        "meaning": "meletakkan"
+      },
+      {
+        "word": "消します",
+        "reading": "けします",
+        "meaning": "mematikan"
+      },
+      {
+        "word": "片付けます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "蛇口をひねります",
+        "reading": "じゃぐちをひねります",
+        "meaning": "membuka keran"
+      },
+      {
+        "word": "車を止めます",
+        "reading": "くるまをとめます",
+        "meaning": "memarkir mobil"
+      },
+      {
+        "word": "修理します／直します",
+        "reading": "しゅうりします／なおします",
+        "meaning": "memperbaiki"
+      },
+      {
+        "word": "回します",
+        "reading": "まわします",
+        "meaning": "memutar"
+      },
+      {
+        "word": "紐を引きます",
+        "reading": "ひもをひきます",
+        "meaning": "menarik tali"
+      },
+      {
+        "word": "押します",
+        "reading": "おします",
+        "meaning": "menekan"
+      },
+      {
+        "word": "元に戻します",
+        "reading": "もとに もどします",
+        "meaning": "mengembalikan ke tempat asal"
+      },
+      {
+        "word": "邪魔",
+        "reading": "じゃま",
+        "meaning": "mengganggu"
+      },
+      {
+        "word": "電池を取り換えます",
+        "reading": "でんちをとりかえます",
+        "meaning": "mengganti baterai"
+      },
+      {
+        "word": "スープを温めます",
+        "reading": "スープをあたためます",
+        "meaning": "menghangatkan sup"
+      },
+      {
+        "word": "連絡します",
+        "reading": "れんらくします",
+        "meaning": "menghubungi"
+      },
+      {
+        "word": "充電します",
+        "reading": "じゅうでんします",
+        "meaning": "mengisi daya"
+      },
+      {
+        "word": "テレビをつけます",
+        "reading": "テレビをつけます",
+        "meaning": "menyalakan televisi"
+      },
+      {
+        "word": "触ります",
+        "reading": "さわります",
+        "meaning": "menyentuh"
+      },
+      {
+        "word": "洗濯機",
+        "reading": "せんたくき",
+        "meaning": "mesin cuci"
+      },
+      {
+        "word": "コピー機",
+        "reading": "コピーき",
+        "meaning": "mesin fotokopi"
+      },
+      {
+        "word": "電子レンジ",
+        "reading": "でんしレンジ",
+        "meaning": "microwave"
+      },
+      {
+        "word": "楽",
+        "reading": "らく",
+        "meaning": "mudah dilakukan"
+      },
+      {
+        "word": "暖房",
+        "reading": "だんぼう",
+        "meaning": "pemanas ruangan"
+      },
+      {
+        "word": "操作",
+        "reading": "そうさ",
+        "meaning": "pengoperasian"
+      },
+      {
+        "word": "電源",
+        "reading": "でんげん",
+        "meaning": "sumber daya listrik"
+      },
+      {
+        "word": "便利",
+        "reading": "べんり",
+        "meaning": "praktis"
+      },
+      {
+        "word": "受付",
+        "reading": "うけつけ",
+        "meaning": "resepsionis"
+      },
+      {
+        "word": "再起動します",
+        "reading": "さいきどうします",
+        "meaning": "memulai ulang"
+      },
+      {
+        "word": "炊飯器",
+        "reading": "すいはんき",
+        "meaning": "penanak nasi"
+      },
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning": "ringan"
+      },
+      {
+        "word": "複雑",
+        "reading": "ふくざつ",
+        "meaning": "rumit"
+      },
+      {
+        "word": "故障します",
+        "reading": "こしょうします",
+        "meaning": "rusak"
+      },
+      {
+        "word": "セロテープ",
+        "reading": "セロテープ",
+        "meaning": "selotip"
+      },
+      {
+        "word": "雨靴",
+        "reading": "あまぐつ",
+        "meaning": "sepatu hujan"
+      },
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "meaning": "sepeda"
+      },
+      {
+        "word": "ソファ",
+        "reading": "ソファ",
+        "meaning": "sofa"
+      },
+      {
+        "word": "コンセント",
+        "reading": "コンセント",
+        "meaning": "stopkontak"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "meaning": "telepon"
+      },
+      {
+        "word": "元の所",
+        "reading": "もとのところ",
+        "meaning": "tempat asal"
+      },
+      {
+        "word": "急に",
+        "reading": "きゅうに",
+        "meaning": "tiba-tiba"
+      },
+      {
+        "word": "不便",
+        "reading": "ふべん",
+        "meaning": "tidak praktis"
+      },
+      {
+        "word": "ボタン",
+        "reading": "ボタン",
+        "meaning": "tombol"
+      },
+      {
+        "word": "つまみ",
+        "reading": "つまみ",
+        "meaning": "tombol putar"
+      },
+      {
+        "word": "蓋",
+        "reading": "ふた",
+        "meaning": "tutup"
+      },
+      {
+        "word": "テレビ",
+        "reading": "テレビ",
+        "meaning": "televisi"
+      },
+      {
+        "word": "掃除機",
+        "reading": "そうじき",
+        "meaning": "pengisap debu"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "words": [
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "meaning": "arti"
+      },
+      {
+        "word": "成功します",
+        "reading": "せいこうします",
+        "meaning": "berhasil"
+      },
+      {
+        "word": "明後日",
+        "reading": "あさって",
+        "meaning": "besok lusa"
+      },
+      {
+        "word": "受験料",
+        "reading": "じゅけんりょう",
+        "meaning": "biaya ujian"
+      },
+      {
+        "word": "中国",
+        "reading": "ちゅうごく",
+        "meaning": "Cina"
+      },
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "meaning": "tenggat waktu"
+      },
+      {
+        "word": "厳しい",
+        "reading": "きびしい",
+        "meaning": "ketat, disiplin"
+      },
+      {
+        "word": "フォーム",
+        "reading": "フォーム",
+        "meaning": "formulir"
+      },
+      {
+        "word": "失敗します",
+        "reading": "しっぱいします",
+        "meaning": "gagal"
+      },
+      {
+        "word": "結果",
+        "reading": "けっか",
+        "meaning": "hasil"
+      },
+      {
+        "word": "日本語能力試験",
+        "reading": "にほんごのうりょくしけん",
+        "meaning": "JLPT"
+      },
+      {
+        "word": "身分証明書",
+        "reading": "みぶんしょうめいしょ",
+        "meaning": "kartu identitas"
+      },
+      {
+        "word": "受験票",
+        "reading": "じゅけんひょう",
+        "meaning": "kartu ujian"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning": "kecelakaan"
+      },
+      {
+        "word": "単語／言葉",
+        "reading": "たんご／ことば",
+        "meaning": "kosakata"
+      },
+      {
+        "word": "三階",
+        "reading": "さんがい",
+        "meaning": "lantai tiga"
+      },
+      {
+        "word": "練習",
+        "reading": "れんしゅう",
+        "meaning": "latihan"
+      },
+      {
+        "word": "もっと",
+        "reading": "もっと",
+        "meaning": "lebih"
+      },
+      {
+        "word": "解答用紙",
+        "reading": "かいとうようし",
+        "meaning": "lembar jawaban"
+      },
+      {
+        "word": "質問用紙",
+        "reading": "しつもんようし",
+        "meaning": "lembar soal"
+      },
+      {
+        "word": "合格します",
+        "reading": "ごうかくします",
+        "meaning": "lulus ujian"
+      },
+      {
+        "word": "数学",
+        "reading": "すうがく",
+        "meaning": "matematika"
+      },
+      {
+        "word": "払います",
+        "reading": "はらいます",
+        "meaning": "membayar"
+      },
+      {
+        "word": "予習します",
+        "reading": "よしゅうします",
+        "meaning": "menyiapkan pelajaran"
+      },
+      {
+        "word": "調べます",
+        "reading": "しらべます",
+        "meaning": "mencari informasi"
+      },
+      {
+        "word": "申し込みます",
+        "reading": "もうしこみます",
+        "meaning": "mendaftar"
+      },
+      {
+        "word": "見つけます",
+        "reading": "みつけます",
+        "meaning": "menemukan"
+      },
+      {
+        "word": "覚えます",
+        "reading": "おぼえます",
+        "meaning": "menghafalkan"
+      },
+      {
+        "word": "受けます",
+        "reading": "うけます",
+        "meaning": "mengikuti ujian"
+      },
+      {
+        "word": "復習します",
+        "reading": "ふくしゅうします",
+        "meaning": "mengulang pelajaran sebelumnya"
+      },
+      {
+        "word": "答えます",
+        "reading": "こたえます",
+        "meaning": "menjawab"
+      },
+      {
+        "word": "説明します",
+        "reading": "せつめいします",
+        "meaning": "menjelaskan"
+      },
+      {
+        "word": "勉強のやる気",
+        "reading": "べんきょうのやるき",
+        "meaning": "motivasi untuk belajar"
+      },
+      {
+        "word": "簡単／易しい",
+        "reading": "かんたん／やさしい",
+        "meaning": "mudah"
+      },
+      {
+        "word": "始まります",
+        "reading": "はじまります",
+        "meaning": "mulai"
+      },
+      {
+        "word": "授業／レッスン",
+        "reading": "じゅぎょう／レッスン",
+        "meaning": "pelajaran"
+      },
+      {
+        "word": "オンライン申し込み",
+        "reading": "オンラインもうしこみ",
+        "meaning": "pendaftaran daring"
+      },
+      {
+        "word": "お知らせ",
+        "reading": "おしらせ",
+        "meaning": "pengumuman"
+      },
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "meaning": "persiapan"
+      },
+      {
+        "word": "初めて",
+        "reading": "はじめて",
+        "meaning": "pertama kali"
+      },
+      {
+        "word": "教室／クラス",
+        "reading": "きょうしつ／クラス",
+        "meaning": "ruang kelas"
+      },
+      {
+        "word": "研究室",
+        "reading": "けんきゅうしつ",
+        "meaning": "ruang penelitian"
+      },
+      {
+        "word": "複雑",
+        "reading": "ふくざつ",
+        "meaning": "rumit"
+      },
+      {
+        "word": "できるだけ",
+        "reading": "できるだけ",
+        "meaning": "sebisa mungkin"
+      },
+      {
+        "word": "次",
+        "reading": "つぎ",
+        "meaning": "selanjutnya"
+      },
+      {
+        "word": "システム",
+        "reading": "システム",
+        "meaning": "sistem"
+      },
+      {
+        "word": "難しい",
+        "reading": "むずかしい",
+        "meaning": "sulit"
+      },
+      {
+        "word": "不合格します",
+        "reading": "ふごうかくします",
+        "meaning": "tidak lulus ujian"
+      },
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaning": "ujian"
+      },
+      {
+        "word": "入学試験",
+        "reading": "にゅうがくしけん",
+        "meaning": "ujian masuk universitas"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "words": []
+  },
+  {
+    "day": 18,
+    "words": [
+      {
+        "word": "飲み会",
+        "reading": "のみかい",
+        "meaning": "acara minum bersama"
+      },
+      {
+        "word": "封筒",
+        "reading": "ふうとう",
+        "meaning": "amplop"
+      },
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "meaning": "arti"
+      },
+      {
+        "word": "赤ちゃん",
+        "reading": "あかちゃん",
+        "meaning": "bayi"
+      },
+      {
+        "word": "言います",
+        "reading": "いいます",
+        "meaning": "berkata"
+      },
+      {
+        "word": "役に立ちます",
+        "reading": "やくにたちます",
+        "meaning": "bermanfaat"
+      },
+      {
+        "word": "持って来ます",
+        "reading": "もってきます",
+        "meaning": "datang sambil membawa sesuatu"
+      },
+      {
+        "word": "お祭り",
+        "reading": "おまつり",
+        "meaning": "festival kebudayaan"
+      },
+      {
+        "word": "出席します",
+        "reading": "しゅっせきします",
+        "meaning": "hadir"
+      },
+      {
+        "word": "両親",
+        "reading": "りょうしん",
+        "meaning": "kedua orang tua"
+      },
+      {
+        "word": "生活",
+        "reading": "せいかつ",
+        "meaning": "kehidupan"
+      },
+      {
+        "word": "コンサート",
+        "reading": "コンサート",
+        "meaning": "konser"
+      },
+      {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning": "laci"
+      },
+      {
+        "word": "生まれます",
+        "reading": "うまれます",
+        "meaning": "lahir"
+      },
+      {
+        "word": "立ち入り禁止",
+        "reading": "たちいりきんし",
+        "meaning": "larangan masuk"
+      },
+      {
+        "word": "連休",
+        "reading": "れんきゅう",
+        "meaning": "libur panjang"
+      },
+      {
+        "word": "忘れます",
+        "reading": "わすれます",
+        "meaning": "lupa"
+      },
+      {
+        "word": "過ごします",
+        "reading": "すごします",
+        "meaning": "melewati atau menghabiskan waktu"
+      },
+      {
+        "word": "手伝います",
+        "reading": "てつだいます",
+        "meaning": "membantu"
+      },
+      {
+        "word": "キャンセルします",
+        "reading": "キャンセルします",
+        "meaning": "membatalkan"
+      },
+      {
+        "word": "あげます",
+        "reading": "あげます",
+        "meaning": "memberikan kepada orang lain"
+      },
+      {
+        "word": "くれます",
+        "reading": "くれます",
+        "meaning": "memberikan kepada saya"
+      },
+      {
+        "word": "泣きます",
+        "reading": "なきます",
+        "meaning": "menangis"
+      },
+      {
+        "word": "もらいます",
+        "reading": "もらいます",
+        "meaning": "menerima"
+      },
+      {
+        "word": "知ります",
+        "reading": "しります",
+        "meaning": "mengenal"
+      },
+      {
+        "word": "招待します",
+        "reading": "しょうたいします",
+        "meaning": "mengundang"
+      },
+      {
+        "word": "結婚します",
+        "reading": "けっこんします",
+        "meaning": "menikah"
+      },
+      {
+        "word": "伝えます",
+        "reading": "つたえます",
+        "meaning": "menyampaikan pesan"
+      },
+      {
+        "word": "行います",
+        "reading": "おこないます",
+        "meaning": "menyelenggarakan"
+      },
+      {
+        "word": "祝います／お祝いします",
+        "reading": "いわいます／おいわいします",
+        "meaning": "merayakan"
+      },
+      {
+        "word": "あの二人",
+        "reading": "あのふたり",
+        "meaning": "mereka berdua"
+      },
+      {
+        "word": "始まります",
+        "reading": "はじまります",
+        "meaning": "mulai"
+      },
+      {
+        "word": "クリスマス",
+        "reading": "クリスマス",
+        "meaning": "Natal"
+      },
+      {
+        "word": "お祝い",
+        "reading": "おいわい",
+        "meaning": "perayaan"
+      },
+      {
+        "word": "要ります／必要",
+        "reading": "いります／ひつよう",
+        "meaning": "perlu"
+      },
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "meaning": "persiapan"
+      },
+      {
+        "word": "パーティー",
+        "reading": "パーティー",
+        "meaning": "pesta"
+      },
+      {
+        "word": "忘年会",
+        "reading": "ぼうねんかい",
+        "meaning": "pesta akhir tahun"
+      },
+      {
+        "word": "新年会",
+        "reading": "しんねんかい",
+        "meaning": "pesta awal tahun"
+      },
+      {
+        "word": "送別会",
+        "reading": "そうべつかい",
+        "meaning": "pesta perpisahan"
+      },
+      {
+        "word": "スピーチ",
+        "reading": "スピーチ",
+        "meaning": "pidato"
+      },
+      {
+        "word": "人気があります",
+        "reading": "にんきがあります",
+        "meaning": "populer"
+      },
+      {
+        "word": "すぐ",
+        "reading": "すぐ",
+        "meaning": "segera"
+      },
+      {
+        "word": "特別",
+        "reading": "とくべつ",
+        "meaning": "spesial"
+      },
+      {
+        "word": "招待状",
+        "reading": "しょうたいじょう",
+        "meaning": "surat undangan"
+      },
+      {
+        "word": "さっき",
+        "reading": "さっき",
+        "meaning": "tadi"
+      },
+      {
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "meaning": "tahun baru"
+      },
+      {
+        "word": "お客さん",
+        "reading": "おきゃくさん",
+        "meaning": "tamu"
+      },
+      {
+        "word": "について",
+        "reading": "について",
+        "meaning": "tentang"
+      },
+      {
+        "word": "遅れます",
+        "reading": "おくれます",
+        "meaning": "terlambat"
+      },
+      {
+        "word": "まずい",
+        "reading": "まずい",
+        "meaning": "tidak enak"
+      },
+      {
+        "word": "欠席します",
+        "reading": "けっせきします",
+        "meaning": "tidak hadir"
+      },
+      {
+        "word": "住みます",
+        "reading": "すみます",
+        "meaning": "tinggal"
+      },
+      {
+        "word": "卒業式",
+        "reading": "そつぎょうしき",
+        "meaning": "upacara kelulusan"
+      },
+      {
+        "word": "結婚式",
+        "reading": "けっこんしき",
+        "meaning": "upacara pernikahan"
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "words": [
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "meaning": "alamat rumah"
+      },
+      {
+        "word": "しかたがありません／しかたがない",
+        "reading": "しかたがありません／しかたがない",
+        "meaning": "apa boleh buat"
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning": "bagasi, barang"
+      },
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "bank"
+      },
+      {
+        "word": "走ります",
+        "reading": "はしります",
+        "meaning": "berlari"
+      },
+      {
+        "word": "穴が開きます",
+        "reading": "あながあきます",
+        "meaning": "berlubang"
+      },
+      {
+        "word": "遊びます",
+        "reading": "あそびます",
+        "meaning": "bermain"
+      },
+      {
+        "word": "手数料",
+        "reading": "てすうりょう",
+        "meaning": "biaya administrasi"
+      },
+      {
+        "word": "送料",
+        "reading": "そうりょう",
+        "meaning": "biaya kirim barang"
+      },
+      {
+        "word": "通帳",
+        "reading": "つうちょう",
+        "meaning": "buku tabungan"
+      },
+      {
+        "word": "急ぎます",
+        "reading": "いそぎます",
+        "meaning": "buru-buru"
+      },
+      {
+        "word": "使い方",
+        "reading": "つかいかた",
+        "meaning": "cara menggunakan"
+      },
+      {
+        "word": "カバー",
+        "reading": "カバー",
+        "meaning": "sampul"
+      },
+      {
+        "word": "近く",
+        "reading": "ちかく",
+        "meaning": "di dekat"
+      },
+      {
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "meaning": "dinas luar kota"
+      },
+      {
+        "word": "壁",
+        "reading": "かべ",
+        "meaning": "dinding"
+      },
+      {
+        "word": "財布",
+        "reading": "さいふ",
+        "meaning": "dompet"
+      },
+      {
+        "word": "フォーム",
+        "reading": "フォーム",
+        "meaning": "formulir"
+      },
+      {
+        "word": "無料",
+        "reading": "むりょう",
+        "meaning": "gratis"
+      },
+      {
+        "word": "情報",
+        "reading": "じょうほう",
+        "meaning": "informasi"
+      },
+      {
+        "word": "インターネット",
+        "reading": "インターネット",
+        "meaning": "internet"
+      },
+      {
+        "word": "落ちます",
+        "reading": "おちます",
+        "meaning": "jatuh"
+      },
+      {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "jendela"
+      },
+      {
+        "word": "金額",
+        "reading": "きんがく",
+        "meaning": "jumlah uang"
+      },
+      {
+        "word": "ガラス",
+        "reading": "ガラス",
+        "meaning": "kaca"
+      },
+      {
+        "word": "カレンダー",
+        "reading": "カレンダー",
+        "meaning": "kalender"
+      },
+      {
+        "word": "袋",
+        "reading": "ふくろ",
+        "meaning": "kantung"
+      },
+      {
+        "word": "郵便局",
+        "reading": "ゆうびんきょく",
+        "meaning": "kantor pos"
+      },
+      {
+        "word": "デビットカード",
+        "reading": "デビットカード",
+        "meaning": "kartu debit"
+      },
+      {
+        "word": "クレジットカード",
+        "reading": "クレジットカード",
+        "meaning": "kartu kredit"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning": "kecelakaan"
+      },
+      {
+        "word": "残業",
+        "reading": "ざんぎょう",
+        "meaning": "kerja lembur"
+      },
+      {
+        "word": "忘れます",
+        "reading": "わすれます",
+        "meaning": "lupa"
+      },
+      {
+        "word": "入ります",
+        "reading": "はいります",
+        "meaning": "masuk"
+      },
+      {
+        "word": "利用します",
+        "reading": "りようします",
+        "meaning": "memanfaatkan"
+      },
+      {
+        "word": "確認します",
+        "reading": "かくにんします",
+        "meaning": "memastikan"
+      },
+      {
+        "word": "消します",
+        "reading": "けします",
+        "meaning": "mematikan lampu"
+      },
+      {
+        "word": "払います",
+        "reading": "はらいます",
+        "meaning": "membayar"
+      },
+      {
+        "word": "片づけます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "作ります",
+        "reading": "つくります",
+        "meaning": "membuat"
+      },
+      {
+        "word": "開けます／開きます",
+        "reading": "あけます／ひらきます",
+        "meaning": "membuka, terbuka"
+      },
+      {
+        "word": "包みます",
+        "reading": "つつみます",
+        "meaning": "membungkus"
+      },
+      {
+        "word": "注文します",
+        "reading": "ちゅうもんします",
+        "meaning": "memesan"
+      },
+      {
+        "word": "直します／修理します",
+        "reading": "なおします／しゅうりします",
+        "meaning": "memperbaiki"
+      },
+      {
+        "word": "貯金します",
+        "reading": "ちょきんします",
+        "meaning": "menabung"
+      },
+      {
+        "word": "押します",
+        "reading": "おします",
+        "meaning": "menekan"
+      },
+      {
+        "word": "張ります",
+        "reading": "はります",
+        "meaning": "menempelkan"
+      },
+      {
+        "word": "下ろします",
+        "reading": "おろします",
+        "meaning": "menarik uang di ATM"
+      },
+      {
+        "word": "返します",
+        "reading": "かえします",
+        "meaning": "mengembalikan"
+      },
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "なくします",
+        "reading": "なくします",
+        "meaning": "menghilangkan"
+      },
+      {
+        "word": "連絡します",
+        "reading": "れんらくします",
+        "meaning": "menghubungi"
+      },
+      {
+        "word": "送ります",
+        "reading": "おくります",
+        "meaning": "mengirim"
+      },
+      {
+        "word": "記入します",
+        "reading": "きにゅうします",
+        "meaning": "mengisi formulir"
+      },
+      {
+        "word": "増えます",
+        "reading": "ふえます",
+        "meaning": "meningkat"
+      },
+      {
+        "word": "替えます",
+        "reading": "かえます",
+        "meaning": "menukar"
+      },
+      {
+        "word": "閉めます",
+        "reading": "しめます",
+        "meaning": "menutup"
+      },
+      {
+        "word": "コピー機",
+        "reading": "コピーき",
+        "meaning": "mesin fotokopi"
+      },
+      {
+        "word": "自動販売機",
+        "reading": "じどうはんばいき",
+        "meaning": "mesin penjual otomatis"
+      },
+      {
+        "word": "両替機",
+        "reading": "りょうがえき",
+        "meaning": "mesin penukar uang"
+      },
+      {
+        "word": "楽",
+        "reading": "らく",
+        "meaning": "mudah untuk dilakukan"
+      },
+      {
+        "word": "暗証番号",
+        "reading": "あんしょうばんごう",
+        "meaning": "nomor PIN"
+      },
+      {
+        "word": "銀行口座",
+        "reading": "ぎんこうこうざ",
+        "meaning": "nomor rekening bank"
+      },
+      {
+        "word": "つきます",
+        "reading": "つきます",
+        "meaning": "menyala"
+      },
+      {
+        "word": "お土産",
+        "reading": "おみやげ",
+        "meaning": "oleh-oleh"
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "words": [
+      {
+        "word": "アクセス",
+        "reading": "アクセス",
+        "meaning": "akses"
+      },
+      {
+        "word": "どうしましたか",
+        "reading": "どうしましたか",
+        "meaning": "apa yang terjadi?"
+      },
+      {
+        "word": "アプリ",
+        "reading": "アプリ",
+        "meaning": "aplikasi"
+      },
+      {
+        "word": "電源",
+        "reading": "でんげん",
+        "meaning": "arus listrik, catu daya"
+      },
+      {
+        "word": "どうやって",
+        "reading": "どうやって",
+        "meaning": "bagaimana cara melakukannya?"
+      },
+      {
+        "word": "返事",
+        "reading": "へんじ",
+        "meaning": "balasan"
+      },
+      {
+        "word": "商品",
+        "reading": "しょうひん",
+        "meaning": "barang dagangan"
+      },
+      {
+        "word": "有料",
+        "reading": "ゆうりょう",
+        "meaning": "berbayar"
+      },
+      {
+        "word": "止まります",
+        "reading": "とまります",
+        "meaning": "berhenti"
+      },
+      {
+        "word": "役に立ちます",
+        "reading": "やくにたちます",
+        "meaning": "bermanfaat"
+      },
+      {
+        "word": "料金",
+        "reading": "りょうきん",
+        "meaning": "biaya"
+      },
+      {
+        "word": "授業料",
+        "reading": "じゅぎょうりょう",
+        "meaning": "biaya belajar"
+      },
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "meaning": "buruk"
+      },
+      {
+        "word": "速い",
+        "reading": "はやい",
+        "meaning": "cepat"
+      },
+      {
+        "word": "ギガ／データ通信量",
+        "reading": "ギガ／データつうしんりょう",
+        "meaning": "data internet"
+      },
+      {
+        "word": "ダウンロード",
+        "reading": "ダウンロード",
+        "meaning": "unduh"
+      },
+      {
+        "word": "編集",
+        "reading": "へんしゅう",
+        "meaning": "penyuntingan"
+      },
+      {
+        "word": "フェイスブック",
+        "reading": "フェイスブック",
+        "meaning": "Facebook"
+      },
+      {
+        "word": "ファイル",
+        "reading": "ファイル",
+        "meaning": "berkas"
+      },
+      {
+        "word": "フォロワー",
+        "reading": "フォロワー",
+        "meaning": "pengikut"
+      },
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaning": "foto"
+      },
+      {
+        "word": "やばい",
+        "reading": "やばい",
+        "meaning": "gawat!"
+      },
+      {
+        "word": "無料",
+        "reading": "むりょう",
+        "meaning": "gratis"
+      },
+      {
+        "word": "値段",
+        "reading": "ねだん",
+        "meaning": "harga"
+      },
+      {
+        "word": "趣味",
+        "reading": "しゅみ",
+        "meaning": "hobi"
+      },
+      {
+        "word": "インスタグラム",
+        "reading": "インスタグラム",
+        "meaning": "Instagram"
+      },
+      {
+        "word": "インターネット",
+        "reading": "インターネット",
+        "meaning": "internet"
+      },
+      {
+        "word": "宅配便",
+        "reading": "たくはいびん",
+        "meaning": "jasa pengiriman ke rumah"
+      },
+      {
+        "word": "デビットカード",
+        "reading": "デビットカード",
+        "meaning": "kartu debit"
+      },
+      {
+        "word": "速度／スピード",
+        "reading": "そくど／スピード",
+        "meaning": "kecepatan"
+      },
+      {
+        "word": "接続",
+        "reading": "せつぞく",
+        "meaning": "koneksi"
+      },
+      {
+        "word": "古い",
+        "reading": "ふるい",
+        "meaning": "lama, lawas"
+      },
+      {
+        "word": "遅い",
+        "reading": "おそい",
+        "meaning": "lambat"
+      },
+      {
+        "word": "パソコン",
+        "reading": "パソコン",
+        "meaning": "laptop"
+      },
+      {
+        "word": "SNS",
+        "reading": "エスエヌエス",
+        "meaning": "media sosial"
+      },
+      {
+        "word": "予約します",
+        "reading": "よやくします",
+        "meaning": "melakukan reservasi"
+      },
+      {
+        "word": "払います",
+        "reading": "はらいます",
+        "meaning": "membayar"
+      },
+      {
+        "word": "メモリー",
+        "reading": "メモリー",
+        "meaning": "memori"
+      },
+      {
+        "word": "面白い",
+        "reading": "おもしろい",
+        "meaning": "menarik"
+      },
+      {
+        "word": "受けます",
+        "reading": "うけます",
+        "meaning": "menempuh, menerima"
+      },
+      {
+        "word": "使います／使用します",
+        "reading": "つかいます／しようします",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "インストールします",
+        "reading": "インストールします",
+        "meaning": "memasang aplikasi"
+      },
+      {
+        "word": "送ります",
+        "reading": "おくります",
+        "meaning": "mengirim"
+      },
+      {
+        "word": "アップします",
+        "reading": "アップします",
+        "meaning": "mengunggah"
+      },
+      {
+        "word": "つなぎます",
+        "reading": "つなぎます",
+        "meaning": "menyambungkan"
+      },
+      {
+        "word": "方法",
+        "reading": "ほうほう",
+        "meaning": "metode"
+      },
+      {
+        "word": "興味",
+        "reading": "きょうみ",
+        "meaning": "minat"
+      },
+      {
+        "word": "オンライン",
+        "reading": "オンライン",
+        "meaning": "daring"
+      },
+      {
+        "word": "オンラインコース",
+        "reading": "オンラインコース",
+        "meaning": "kursus daring"
+      },
+      {
+        "word": "消えます",
+        "reading": "きえます",
+        "meaning": "padam, mati"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "meaning": "pekerjaan"
+      },
+      {
+        "word": "停電",
+        "reading": "ていでん",
+        "meaning": "pemadaman listrik"
+      },
+      {
+        "word": "大事／大切",
+        "reading": "だいじ／たいせつ",
+        "meaning": "penting"
+      },
+      {
+        "word": "メッセージ",
+        "reading": "メッセージ",
+        "meaning": "pesan"
+      },
+      {
+        "word": "プロバイダー",
+        "reading": "プロバイダー",
+        "meaning": "penyedia layanan"
+      },
+      {
+        "word": "再起動",
+        "reading": "さいきどう",
+        "meaning": "mulai ulang"
+      },
+      {
+        "word": "サービス",
+        "reading": "サービス",
+        "meaning": "layanan"
+      },
+      {
+        "word": "電波",
+        "reading": "でんぱ",
+        "meaning": "sinyal"
+      },
+      {
+        "word": "スマホ／スマートフォン",
+        "reading": "スマホ／スマートフォン",
+        "meaning": "ponsel pintar"
+      },
+      {
+        "word": "切れます",
+        "reading": "きれます",
+        "meaning": "terputus"
+      },
+      {
+        "word": "つながります",
+        "reading": "つながります",
+        "meaning": "tersambung"
+      },
+      {
+        "word": "急に",
+        "reading": "きゅうに",
+        "meaning": "tiba-tiba"
+      },
+      {
+        "word": "足りません",
+        "reading": "たりません",
+        "meaning": "tidak cukup"
+      },
+      {
+        "word": "ツイッター",
+        "reading": "ツイッター",
+        "meaning": "Twitter"
+      },
+      {
+        "word": "サイズ",
+        "reading": "サイズ",
+        "meaning": "ukuran"
+      },
+      {
+        "word": "ビデオ／動画",
+        "reading": "ビデオ／どうが",
+        "meaning": "video"
+      },
+      {
+        "word": "ビデオコール／ビデオ通話",
+        "reading": "ビデオコール／ビデオつうわ",
+        "meaning": "panggilan video"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "waktu"
+      },
+      {
+        "word": "ウェブ／サイト",
+        "reading": "ウェブ／サイト",
+        "meaning": "situs web"
+      },
+      {
+        "word": "ワイヤレスイヤホン",
+        "reading": "ワイヤレスイヤホン",
+        "meaning": "earphone nirkabel"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "words": [
+      {
+        "word": "二万円",
+        "reading": "にまんえん",
+        "meaning": "20.000 yen"
+      },
+      {
+        "word": "今月の終わり",
+        "reading": "こんげつのおわり",
+        "meaning": "akhir bulan ini"
+      },
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "akhir pekan"
+      },
+      {
+        "word": "空港",
+        "reading": "くうこう",
+        "meaning": "bandara"
+      },
+      {
+        "word": "辞めます／会社を辞めます",
+        "reading": "やめます／かいしゃをやめます",
+        "meaning": "berhenti dari perusahaan"
+      },
+      {
+        "word": "遊びます",
+        "reading": "あそびます",
+        "meaning": "bermain"
+      },
+      {
+        "word": "参加します",
+        "reading": "さんかします",
+        "meaning": "berpartisipasi"
+      },
+      {
+        "word": "一生懸命",
+        "reading": "いっしょうけんめい",
+        "meaning": "bersungguh-sungguh"
+      },
+      {
+        "word": "明後日",
+        "reading": "あさって",
+        "meaning": "besok lusa"
+      },
+      {
+        "word": "ビジネス",
+        "reading": "ビジネス",
+        "meaning": "bisnis"
+      },
+      {
+        "word": "疲れます",
+        "reading": "つかれます",
+        "meaning": "capai, lelah"
+      },
+      {
+        "word": "再来月",
+        "reading": "さらいげつ",
+        "meaning": "dua bulan berikutnya"
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaning": "film"
+      },
+      {
+        "word": "予定／スケジュール",
+        "reading": "よてい／スケジュール",
+        "meaning": "jadwal"
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaning": "kafe"
+      },
+      {
+        "word": "大使館",
+        "reading": "たいしかん",
+        "meaning": "kantor duta besar"
+      },
+      {
+        "word": "戻ります",
+        "reading": "もどります",
+        "meaning": "kembali"
+      },
+      {
+        "word": "韓国",
+        "reading": "かんこく",
+        "meaning": "Korea"
+      },
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "meaning": "libur musim panas"
+      },
+      {
+        "word": "ロンドン",
+        "reading": "ロンドン",
+        "meaning": "London"
+      },
+      {
+        "word": "卒業します",
+        "reading": "そつぎょうします",
+        "meaning": "lulus dari sekolah"
+      },
+      {
+        "word": "登ります",
+        "reading": "のぼります",
+        "meaning": "mendaki"
+      },
+      {
+        "word": "手伝います",
+        "reading": "てつだいます",
+        "meaning": "membantu"
+      },
+      {
+        "word": "習います",
+        "reading": "ならいます",
+        "meaning": "mempelajari"
+      },
+      {
+        "word": "始めます",
+        "reading": "はじめます",
+        "meaning": "memulai"
+      },
+      {
+        "word": "決めます",
+        "reading": "きめます",
+        "meaning": "memutuskan"
+      },
+      {
+        "word": "貯金します",
+        "reading": "ちょきんします",
+        "meaning": "menabung"
+      },
+      {
+        "word": "見つけます",
+        "reading": "みつけます",
+        "meaning": "menemukan"
+      },
+      {
+        "word": "泊まります",
+        "reading": "とまります",
+        "meaning": "menginap"
+      },
+      {
+        "word": "諦めます",
+        "reading": "あきらめます",
+        "meaning": "menyerah"
+      },
+      {
+        "word": "計画を立てます",
+        "reading": "けいかくをたてます",
+        "meaning": "menyusun rencana"
+      },
+      {
+        "word": "今週",
+        "reading": "こんしゅう",
+        "meaning": "minggu ini"
+      },
+      {
+        "word": "オンラインコース",
+        "reading": "オンラインコース",
+        "meaning": "kursus daring"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "meaning": "pekerjaan"
+      },
+      {
+        "word": "大学院",
+        "reading": "だいがくいん",
+        "meaning": "pendidikan pascasarjana"
+      },
+      {
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "meaning": "perjalanan dinas"
+      },
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "meaning": "persiapan"
+      },
+      {
+        "word": "飛行機",
+        "reading": "ひこうき",
+        "meaning": "pesawat"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "meaning": "PR"
+      },
+      {
+        "word": "発表",
+        "reading": "はっぴょう",
+        "meaning": "presentasi"
+      },
+      {
+        "word": "製品",
+        "reading": "せいひん",
+        "meaning": "produk"
+      },
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "meaning": "rapat"
+      },
+      {
+        "word": "計画／プラン",
+        "reading": "けいかく／プラン",
+        "meaning": "rencana"
+      },
+      {
+        "word": "旅館",
+        "reading": "りょかん",
+        "meaning": "penginapan khas Jepang"
+      },
+      {
+        "word": "同じ",
+        "reading": "おなじ",
+        "meaning": "sama"
+      },
+      {
+        "word": "少しずつ",
+        "reading": "すこしずつ",
+        "meaning": "sedikit demi sedikit"
+      },
+      {
+        "word": "暇",
+        "reading": "ひま",
+        "meaning": "senggang"
+      },
+      {
+        "word": "毎月",
+        "reading": "まいつき",
+        "meaning": "setiap bulan"
+      },
+      {
+        "word": "高校",
+        "reading": "こうこう",
+        "meaning": "SMA"
+      },
+      {
+        "word": "留学します",
+        "reading": "りゅうがくします",
+        "meaning": "sekolah ke luar negeri"
+      },
+      {
+        "word": "最後",
+        "reading": "さいご",
+        "meaning": "terakhir"
+      },
+      {
+        "word": "ずっと",
+        "reading": "ずっと",
+        "meaning": "terus-menerus"
+      },
+      {
+        "word": "着きます",
+        "reading": "つきます",
+        "meaning": "tiba"
+      },
+      {
+        "word": "ベトナム",
+        "reading": "ベトナム",
+        "meaning": "Vietnam"
+      },
+      {
+        "word": "ボランティア",
+        "reading": "ボランティア",
+        "meaning": "sukarelawan"
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "words": [
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "meaning": "alamat rumah"
+      },
+      {
+        "word": "取ります",
+        "reading": "とります",
+        "meaning": "mengambil"
+      },
+      {
+        "word": "危ない",
+        "reading": "あぶない",
+        "meaning": "bahaya"
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "meaning": "bangunan"
+      },
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaning": "berat"
+      },
+      {
+        "word": "立ちます",
+        "reading": "たちます",
+        "meaning": "berdiri"
+      },
+      {
+        "word": "急ぎます",
+        "reading": "いそぎます",
+        "meaning": "bergegas"
+      },
+      {
+        "word": "気をつけます",
+        "reading": "きをつけます",
+        "meaning": "berhati-hati"
+      },
+      {
+        "word": "止まります",
+        "reading": "とまります",
+        "meaning": "berhenti"
+      },
+      {
+        "word": "歩きます",
+        "reading": "あるきます",
+        "meaning": "berjalan"
+      },
+      {
+        "word": "運動します／スポーツをします",
+        "reading": "うんどうします／スポーツをします",
+        "meaning": "berolahraga"
+      },
+      {
+        "word": "頑張ります",
+        "reading": "がんばります",
+        "meaning": "bersemangat, berusaha keras"
+      },
+      {
+        "word": "本当",
+        "reading": "ほんとう",
+        "meaning": "benar-benar"
+      },
+      {
+        "word": "青い",
+        "reading": "あおい",
+        "meaning": "biru"
+      },
+      {
+        "word": "案内書",
+        "reading": "あんないしょ",
+        "meaning": "buku panduan"
+      },
+      {
+        "word": "速い",
+        "reading": "はやい",
+        "meaning": "cepat"
+      },
+      {
+        "word": "線",
+        "reading": "せん",
+        "meaning": "garis"
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "gelap"
+      },
+      {
+        "word": "ヘルメット",
+        "reading": "ヘルメット",
+        "meaning": "helm"
+      },
+      {
+        "word": "段ボール",
+        "reading": "だんボール",
+        "meaning": "kardus"
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "meaning": "kebakaran"
+      },
+      {
+        "word": "工事",
+        "reading": "こうじ",
+        "meaning": "kerja konstruksi"
+      },
+      {
+        "word": "走ります",
+        "reading": "はしります",
+        "meaning": "berlari"
+      },
+      {
+        "word": "説明書",
+        "reading": "せつめいしょ",
+        "meaning": "lembar penjelasan"
+      },
+      {
+        "word": "停電",
+        "reading": "ていでん",
+        "meaning": "mati lampu"
+      },
+      {
+        "word": "逃げます",
+        "reading": "にげます",
+        "meaning": "melarikan diri"
+      },
+      {
+        "word": "投げます",
+        "reading": "なげます",
+        "meaning": "melempar"
+      },
+      {
+        "word": "外します",
+        "reading": "はずします",
+        "meaning": "melepas sesuatu yang terpasang"
+      },
+      {
+        "word": "消します",
+        "reading": "けします",
+        "meaning": "memadamkan"
+      },
+      {
+        "word": "ヘルメットをかぶります",
+        "reading": "ヘルメットをかぶります",
+        "meaning": "memakai helm"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "取り付けます",
+        "reading": "とりつけます",
+        "meaning": "memasang"
+      },
+      {
+        "word": "持ちます",
+        "reading": "もちます",
+        "meaning": "membawa"
+      },
+      {
+        "word": "掃除します",
+        "reading": "そうじします",
+        "meaning": "membersihkan"
+      },
+      {
+        "word": "直します",
+        "reading": "なおします",
+        "meaning": "membetulkan"
+      },
+      {
+        "word": "切ります",
+        "reading": "きります",
+        "meaning": "memotong"
+      },
+      {
+        "word": "修理します",
+        "reading": "しゅうりします",
+        "meaning": "memperbaiki"
+      },
+      {
+        "word": "押します",
+        "reading": "おします",
+        "meaning": "mendorong"
+      },
+      {
+        "word": "押します",
+        "reading": "おします",
+        "meaning": "menekan"
+      },
+      {
+        "word": "張ります",
+        "reading": "はります",
+        "meaning": "menempelkan"
+      },
+      {
+        "word": "言います",
+        "reading": "いいます",
+        "meaning": "mengatakan"
+      },
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "踏みます",
+        "reading": "ふみます",
+        "meaning": "menginjak"
+      },
+      {
+        "word": "説明します",
+        "reading": "せつめいします",
+        "meaning": "menjelaskan"
+      },
+      {
+        "word": "組み立てます",
+        "reading": "くみたてます",
+        "meaning": "merakit"
+      },
+      {
+        "word": "機械",
+        "reading": "きかい",
+        "meaning": "mesin"
+      },
+      {
+        "word": "ドライバー",
+        "reading": "ドライバー",
+        "meaning": "obeng"
+      },
+      {
+        "word": "見学します",
+        "reading": "けんがくします",
+        "meaning": "observasi"
+      },
+      {
+        "word": "工場",
+        "reading": "こうじょう",
+        "meaning": "pabrik"
+      },
+      {
+        "word": "部品",
+        "reading": "ぶひん",
+        "meaning": "komponen"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "meaning": "pekerjaan"
+      },
+      {
+        "word": "道具",
+        "reading": "どうぐ",
+        "meaning": "peralatan"
+      },
+      {
+        "word": "地図",
+        "reading": "ちず",
+        "meaning": "peta"
+      },
+      {
+        "word": "非常口",
+        "reading": "ひじょうぐち",
+        "meaning": "pintu darurat"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaning": "pintu keluar"
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaning": "pintu masuk"
+      },
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning": "ringan"
+      },
+      {
+        "word": "倒れます",
+        "reading": "たおれます",
+        "meaning": "roboh"
+      },
+      {
+        "word": "ロボット",
+        "reading": "ロボット",
+        "meaning": "robot"
+      },
+      {
+        "word": "壊れます／故障します",
+        "reading": "こわれます／こしょうします",
+        "meaning": "rusak"
+      },
+      {
+        "word": "間違います",
+        "reading": "まちがいます",
+        "meaning": "salah"
+      },
+      {
+        "word": "懐中電灯",
+        "reading": "かいちゅうでんとう",
+        "meaning": "senter"
+      },
+      {
+        "word": "ねじ／スクリュー",
+        "reading": "ねじ／スクリュー",
+        "meaning": "sekrup"
+      },
+      {
+        "word": "紐",
+        "reading": "ひも",
+        "meaning": "tali"
+      },
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaning": "terang"
+      },
+      {
+        "word": "ボタン",
+        "reading": "ボタン",
+        "meaning": "tombol"
+      },
+      {
+        "word": "サイズ",
+        "reading": "サイズ",
+        "meaning": "ukuran"
+      },
+      {
+        "word": "順番",
+        "reading": "じゅんばん",
+        "meaning": "urutan"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "waktu"
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "words": [
+      {
+        "word": "涙",
+        "reading": "なみだ",
+        "meaning": "air mata"
+      },
+      {
+        "word": "嬉しい／幸せ",
+        "reading": "うれしい／しあわせ",
+        "meaning": "bahagia"
+      },
+      {
+        "word": "返事",
+        "reading": "へんじ",
+        "meaning": "balasan"
+      },
+      {
+        "word": "嫌い",
+        "reading": "きらい",
+        "meaning": "benci"
+      },
+      {
+        "word": "嘘をつきます",
+        "reading": "うそをつきます",
+        "meaning": "berbohong"
+      },
+      {
+        "word": "間違えます",
+        "reading": "まちがえます",
+        "meaning": "berbuat kesalahan"
+      },
+      {
+        "word": "別れます",
+        "reading": "わかれます",
+        "meaning": "berpisah"
+      },
+      {
+        "word": "星",
+        "reading": "ほし",
+        "meaning": "bintang"
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "meaning": "bunyi"
+      },
+      {
+        "word": "持って来ます",
+        "reading": "もってきます",
+        "meaning": "datang sambil membawa sesuatu"
+      },
+      {
+        "word": "ちゃんと",
+        "reading": "ちゃんと",
+        "meaning": "dengan teratur"
+      },
+      {
+        "word": "不安します",
+        "reading": "ふあんします",
+        "meaning": "gelisah"
+      },
+      {
+        "word": "プレゼント",
+        "reading": "プレゼント",
+        "meaning": "hadiah"
+      },
+      {
+        "word": "日々",
+        "reading": "ひび",
+        "meaning": "hari-hari"
+      },
+      {
+        "word": "心",
+        "reading": "こころ",
+        "meaning": "hati"
+      },
+      {
+        "word": "暮らします",
+        "reading": "くらします",
+        "meaning": "hidup"
+      },
+      {
+        "word": "正直",
+        "reading": "しょうじき",
+        "meaning": "jujur"
+      },
+      {
+        "word": "奇跡",
+        "reading": "きせき",
+        "meaning": "keajaiban"
+      },
+      {
+        "word": "がっかりします",
+        "reading": "がっかりします",
+        "meaning": "kecewa"
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "keluarga"
+      },
+      {
+        "word": "ミス",
+        "reading": "ミス",
+        "meaning": "kesalahan"
+      },
+      {
+        "word": "健康",
+        "reading": "けんこう",
+        "meaning": "kesehatan"
+      },
+      {
+        "word": "寂しい",
+        "reading": "さびしい",
+        "meaning": "kesepian"
+      },
+      {
+        "word": "心配します",
+        "reading": "しんぱいします",
+        "meaning": "khawatir"
+      },
+      {
+        "word": "歌",
+        "reading": "うた",
+        "meaning": "lagu"
+      },
+      {
+        "word": "空",
+        "reading": "そら",
+        "meaning": "langit"
+      },
+      {
+        "word": "安心します",
+        "reading": "あんしんします",
+        "meaning": "lega"
+      },
+      {
+        "word": "疲れます",
+        "reading": "つかれます",
+        "meaning": "lelah"
+      },
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "meaning": "libur musim panas"
+      },
+      {
+        "word": "合格します",
+        "reading": "ごうかくします",
+        "meaning": "lulus ujian"
+      },
+      {
+        "word": "忘れます",
+        "reading": "わすれます",
+        "meaning": "lupa"
+      },
+      {
+        "word": "晩ご飯",
+        "reading": "ばんごはん",
+        "meaning": "makan malam"
+      },
+      {
+        "word": "甘い",
+        "reading": "あまい",
+        "meaning": "manis"
+      },
+      {
+        "word": "悩み",
+        "reading": "なやみ",
+        "meaning": "masalah, kekhawatiran"
+      },
+      {
+        "word": "過ごします",
+        "reading": "すごします",
+        "meaning": "menghabiskan waktu"
+      },
+      {
+        "word": "許します",
+        "reading": "ゆるします",
+        "meaning": "memafkan"
+      },
+      {
+        "word": "理解します",
+        "reading": "りかいします",
+        "meaning": "memahami"
+      },
+      {
+        "word": "捨てます",
+        "reading": "すてます",
+        "meaning": "membuang"
+      },
+      {
+        "word": "目を閉じます",
+        "reading": "めをとじます",
+        "meaning": "memejamkan mata"
+      },
+      {
+        "word": "泣きます",
+        "reading": "なきます",
+        "meaning": "menangis"
+      },
+      {
+        "word": "面白い",
+        "reading": "おもしろい",
+        "meaning": "menarik"
+      },
+      {
+        "word": "登ります",
+        "reading": "のぼります",
+        "meaning": "mendaki"
+      },
+      {
+        "word": "もらいます",
+        "reading": "もらいます",
+        "meaning": "menerima"
+      },
+      {
+        "word": "誘います",
+        "reading": "さそいます",
+        "meaning": "mengajak"
+      },
+      {
+        "word": "思い出します",
+        "reading": "おもいだします",
+        "meaning": "mengingat kenangan"
+      },
+      {
+        "word": "結婚します",
+        "reading": "けっこんします",
+        "meaning": "menikah"
+      },
+      {
+        "word": "伝えます",
+        "reading": "つたえます",
+        "meaning": "menyampaikan"
+      },
+      {
+        "word": "諦めます",
+        "reading": "あきらめます",
+        "meaning": "menyerah"
+      },
+      {
+        "word": "謝ります",
+        "reading": "あやまります",
+        "meaning": "minta maaf"
+      },
+      {
+        "word": "気分",
+        "reading": "きぶん",
+        "meaning": "suasana hati"
+      },
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaning": "musik"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "novel"
+      },
+      {
+        "word": "波",
+        "reading": "なみ",
+        "meaning": "ombak"
+      },
+      {
+        "word": "両親",
+        "reading": "りょうしん",
+        "meaning": "orang tua"
+      },
+      {
+        "word": "考えすぎ",
+        "reading": "かんがえすぎ",
+        "meaning": "terlalu banyak berpikir"
+      },
+      {
+        "word": "気持ち",
+        "reading": "きもち",
+        "meaning": "perasaan"
+      },
+      {
+        "word": "信じます",
+        "reading": "しんじます",
+        "meaning": "percaya"
+      },
+      {
+        "word": "自信",
+        "reading": "じしん",
+        "meaning": "percaya diri"
+      },
+      {
+        "word": "悲しい",
+        "reading": "かなしい",
+        "meaning": "sedih"
+      },
+      {
+        "word": "しばらく",
+        "reading": "しばらく",
+        "meaning": "sejenak"
+      },
+      {
+        "word": "全て",
+        "reading": "すべて",
+        "meaning": "semuanya"
+      },
+      {
+        "word": "嬉しい",
+        "reading": "うれしい",
+        "meaning": "senang"
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "meaning": "menyenangkan"
+      },
+      {
+        "word": "特別",
+        "reading": "とくべつ",
+        "meaning": "spesial"
+      },
+      {
+        "word": "ストレス",
+        "reading": "ストレス",
+        "meaning": "stres"
+      },
+      {
+        "word": "声",
+        "reading": "こえ",
+        "meaning": "suara"
+      },
+      {
+        "word": "好き",
+        "reading": "すき",
+        "meaning": "suka"
+      },
+      {
+        "word": "ハンサム",
+        "reading": "ハンサム",
+        "meaning": "tampan"
+      },
+      {
+        "word": "笑います",
+        "reading": "わらいます",
+        "meaning": "tertawa"
+      },
+      {
+        "word": "ずっと",
+        "reading": "ずっと",
+        "meaning": "terus-menerus"
+      },
+      {
+        "word": "本当",
+        "reading": "ほんとう",
+        "meaning": "yang sebenarnya"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "words": [
+      {
+        "word": "安全",
+        "reading": "あんぜん",
+        "meaning": "aman"
+      },
+      {
+        "word": "救急車",
+        "reading": "きゅうきゅうしゃ",
+        "meaning": "ambulans"
+      },
+      {
+        "word": "台風",
+        "reading": "たいふう",
+        "meaning": "angin topan"
+      },
+      {
+        "word": "火",
+        "reading": "ひ",
+        "meaning": "api"
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "meaning": "bangunan"
+      },
+      {
+        "word": "洪水",
+        "reading": "こうずい",
+        "meaning": "banjir"
+      },
+      {
+        "word": "動きます",
+        "reading": "うごきます",
+        "meaning": "bergerak"
+      },
+      {
+        "word": "ニュース",
+        "reading": "ニュース",
+        "meaning": "berita"
+      },
+      {
+        "word": "歩きます",
+        "reading": "あるきます",
+        "meaning": "berjalan"
+      },
+      {
+        "word": "参加します",
+        "reading": "さんかします",
+        "meaning": "berpartisipasi"
+      },
+      {
+        "word": "非常",
+        "reading": "ひじょう",
+        "meaning": "darurat"
+      },
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "meaning": "dekat"
+      },
+      {
+        "word": "田舎／村",
+        "reading": "いなか／むら",
+        "meaning": "desa"
+      },
+      {
+        "word": "寒い",
+        "reading": "さむい",
+        "meaning": "dingin (udara)"
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "gelap"
+      },
+      {
+        "word": "地震",
+        "reading": "じしん",
+        "meaning": "gempa bumi"
+      },
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "meaning": "hujan lebat"
+      },
+      {
+        "word": "森",
+        "reading": "もり",
+        "meaning": "hutan"
+      },
+      {
+        "word": "落ちます",
+        "reading": "おちます",
+        "meaning": "jatuh"
+      },
+      {
+        "word": "橋",
+        "reading": "はし",
+        "meaning": "jembatan"
+      },
+      {
+        "word": "船",
+        "reading": "ふね",
+        "meaning": "kapal"
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "meaning": "kebakaran"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning": "kecelakaan"
+      },
+      {
+        "word": "退院します",
+        "reading": "たいいんします",
+        "meaning": "keluar dari rumah sakit"
+      },
+      {
+        "word": "急用",
+        "reading": "きゅうよう",
+        "meaning": "keperluan mendadak"
+      },
+      {
+        "word": "交通",
+        "reading": "こうつう",
+        "meaning": "lalu lintas"
+      },
+      {
+        "word": "空",
+        "reading": "そら",
+        "meaning": "langit"
+      },
+      {
+        "word": "ろうそく",
+        "reading": "ろうそく",
+        "meaning": "lilin"
+      },
+      {
+        "word": "渋滞",
+        "reading": "じゅうたい",
+        "meaning": "macet"
+      },
+      {
+        "word": "逃げます",
+        "reading": "にげます",
+        "meaning": "melarikan diri"
+      },
+      {
+        "word": "噴火します",
+        "reading": "ふんかします",
+        "meaning": "meletus (gunung)"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "ぶつけます",
+        "reading": "ぶつけます",
+        "meaning": "menabrak"
+      },
+      {
+        "word": "運びます",
+        "reading": "はこびます",
+        "meaning": "mengangkut"
+      },
+      {
+        "word": "結びます",
+        "reading": "むすびます",
+        "meaning": "mengikat"
+      },
+      {
+        "word": "亡くなります",
+        "reading": "なくなります",
+        "meaning": "meninggal"
+      },
+      {
+        "word": "助けます",
+        "reading": "たすけます",
+        "meaning": "menolong"
+      },
+      {
+        "word": "機械／マシン",
+        "reading": "きかい／マシン",
+        "meaning": "mesin"
+      },
+      {
+        "word": "消防車",
+        "reading": "しょうぼうしゃ",
+        "meaning": "mobil pemadam"
+      },
+      {
+        "word": "波",
+        "reading": "なみ",
+        "meaning": "ombak"
+      },
+      {
+        "word": "入院します",
+        "reading": "にゅういんします",
+        "meaning": "opname"
+      },
+      {
+        "word": "消えます",
+        "reading": "きえます",
+        "meaning": "padam"
+      },
+      {
+        "word": "登山",
+        "reading": "とざん",
+        "meaning": "pendakian gunung"
+      },
+      {
+        "word": "原因",
+        "reading": "げんいん",
+        "meaning": "penyebab"
+      },
+      {
+        "word": "戦争",
+        "reading": "せんそう",
+        "meaning": "perang"
+      },
+      {
+        "word": "天気予報",
+        "reading": "てんきよほう",
+        "meaning": "perkiraan cuaca"
+      },
+      {
+        "word": "看護師",
+        "reading": "かんごし",
+        "meaning": "perawat"
+      },
+      {
+        "word": "非常口",
+        "reading": "ひじょうぐち",
+        "meaning": "pintu darurat"
+      },
+      {
+        "word": "木",
+        "reading": "き",
+        "meaning": "pohon"
+      },
+      {
+        "word": "警察／警察官",
+        "reading": "けいさつ／けいさつかん",
+        "meaning": "polisi"
+      },
+      {
+        "word": "切れます",
+        "reading": "きれます",
+        "meaning": "putus"
+      },
+      {
+        "word": "枝",
+        "reading": "えだ",
+        "meaning": "ranting"
+      },
+      {
+        "word": "倒れます",
+        "reading": "たおれます",
+        "meaning": "roboh"
+      },
+      {
+        "word": "壊れます／故障します",
+        "reading": "こわれます／こしょうします",
+        "meaning": "rusak"
+      },
+      {
+        "word": "雪",
+        "reading": "ゆき",
+        "meaning": "salju"
+      },
+      {
+        "word": "悲しい",
+        "reading": "かなしい",
+        "meaning": "sedih"
+      },
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "meaning": "surat"
+      },
+      {
+        "word": "紐",
+        "reading": "ひも",
+        "meaning": "tali"
+      },
+      {
+        "word": "非常袋",
+        "reading": "ひじょうぶくろ",
+        "meaning": "tas darurat"
+      },
+      {
+        "word": "厚い",
+        "reading": "あつい",
+        "meaning": "tebal"
+      },
+      {
+        "word": "沈みます",
+        "reading": "しずみます",
+        "meaning": "tenggelam"
+      },
+      {
+        "word": "焼けます",
+        "reading": "やけます",
+        "meaning": "terbakar"
+      },
+      {
+        "word": "飛びます",
+        "reading": "とびます",
+        "meaning": "terbang"
+      },
+      {
+        "word": "起きます",
+        "reading": "おきます",
+        "meaning": "terjadi"
+      },
+      {
+        "word": "怪我をします",
+        "reading": "けがをします",
+        "meaning": "terluka"
+      },
+      {
+        "word": "津波",
+        "reading": "つなみ",
+        "meaning": "tsunami"
+      },
+      {
+        "word": "倒れます",
+        "reading": "たおれます",
+        "meaning": "tumbang"
+      },
+      {
+        "word": "お葬式",
+        "reading": "おそうしき",
+        "meaning": "upacara pemakaman"
+      },
+      {
+        "word": "コロナウイルス",
+        "reading": "コロナウイルス",
+        "meaning": "virus corona"
+      },
+      {
+        "word": "ボランティア",
+        "reading": "ボランティア",
+        "meaning": "sukarelawan"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "words": [
+      {
+        "word": "十万円",
+        "reading": "じゅうまんえん",
+        "meaning": "100.000 yen"
+      },
+      {
+        "word": "不動産屋",
+        "reading": "ふどうさんや",
+        "meaning": "agen properti"
+      },
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "meaning": "alamat rumah"
+      },
+      {
+        "word": "アパート",
+        "reading": "アパート",
+        "meaning": "apartemen"
+      },
+      {
+        "word": "どうやって",
+        "reading": "どうやって",
+        "meaning": "bagaimana caranya"
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning": "barang bagasi"
+      },
+      {
+        "word": "一生懸命",
+        "reading": "いっしょうけんめい",
+        "meaning": "bersungguh-sungguh"
+      },
+      {
+        "word": "聞きます／質問します",
+        "reading": "ききます／しつもんします",
+        "meaning": "bertanya"
+      },
+      {
+        "word": "電気代",
+        "reading": "でんきだい",
+        "meaning": "biaya listrik"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "meaning": "biaya sewa tempat tinggal"
+      },
+      {
+        "word": "電話代",
+        "reading": "でんわだい",
+        "meaning": "biaya telepon"
+      },
+      {
+        "word": "箱／ボックス",
+        "reading": "はこ／ボックス",
+        "meaning": "kotak"
+      },
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "meaning": "dekat"
+      },
+      {
+        "word": "庭",
+        "reading": "にわ",
+        "meaning": "halaman rumah"
+      },
+      {
+        "word": "道",
+        "reading": "みち",
+        "meaning": "jalan"
+      },
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "meaning": "jauh"
+      },
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "meaning": "kamar"
+      },
+      {
+        "word": "支店",
+        "reading": "してん",
+        "meaning": "kantor cabang"
+      },
+      {
+        "word": "本社",
+        "reading": "ほんしゃ",
+        "meaning": "kantor pusat"
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "keluarga"
+      },
+      {
+        "word": "アルバイト",
+        "reading": "アルバイト",
+        "meaning": "kerja paruh waktu"
+      },
+      {
+        "word": "間違い／ミス",
+        "reading": "まちがい／ミス",
+        "meaning": "kesalahan"
+      },
+      {
+        "word": "直接",
+        "reading": "ちょくせつ",
+        "meaning": "langsung"
+      },
+      {
+        "word": "何階",
+        "reading": "なんがい",
+        "meaning": "lantai berapa?"
+      },
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "meaning": "luas"
+      },
+      {
+        "word": "マンション",
+        "reading": "マンション",
+        "meaning": "apartemen (manshon)"
+      },
+      {
+        "word": "間違えます",
+        "reading": "まちがえます",
+        "meaning": "melakukan kesalahan"
+      },
+      {
+        "word": "確認します／確かめます",
+        "reading": "かくにんします／たしかめます",
+        "meaning": "memastikan"
+      },
+      {
+        "word": "建てます／家を建てます",
+        "reading": "たてます／うちをたてます",
+        "meaning": "membangun rumah"
+      },
+      {
+        "word": "払います",
+        "reading": "はらいます",
+        "meaning": "membayar"
+      },
+      {
+        "word": "片づけます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "選びます",
+        "reading": "えらびます",
+        "meaning": "memilih"
+      },
+      {
+        "word": "見せます",
+        "reading": "みせます",
+        "meaning": "memperlihatkan"
+      },
+      {
+        "word": "決めます",
+        "reading": "きめます",
+        "meaning": "memutuskan"
+      },
+      {
+        "word": "貯金します",
+        "reading": "ちょきんします",
+        "meaning": "menabung"
+      },
+      {
+        "word": "探します",
+        "reading": "さがします",
+        "meaning": "mencari"
+      },
+      {
+        "word": "調べます",
+        "reading": "しらべます",
+        "meaning": "mencari informasi"
+      },
+      {
+        "word": "見つけます",
+        "reading": "みつけます",
+        "meaning": "menemukan"
+      },
+      {
+        "word": "運びます",
+        "reading": "はこびます",
+        "meaning": "mengangkut"
+      },
+      {
+        "word": "知ります",
+        "reading": "しります",
+        "meaning": "mengetahui"
+      },
+      {
+        "word": "連絡します",
+        "reading": "れんらくします",
+        "meaning": "menghubungi"
+      },
+      {
+        "word": "下ろします",
+        "reading": "おろします",
+        "meaning": "menurunkan barang"
+      },
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaning": "menyewa"
+      },
+      {
+        "word": "コンビニ",
+        "reading": "コンビニ",
+        "meaning": "minimarket"
+      },
+      {
+        "word": "ワゴン車",
+        "reading": "ワゴンしゃ",
+        "meaning": "mobil wagon"
+      },
+      {
+        "word": "転勤します",
+        "reading": "てんきんします",
+        "meaning": "mutasi kerja"
+      },
+      {
+        "word": "快適",
+        "reading": "かいてき",
+        "meaning": "nyaman"
+      },
+      {
+        "word": "地図",
+        "reading": "ちず",
+        "meaning": "peta"
+      },
+      {
+        "word": "引っ越しします",
+        "reading": "ひっこしします",
+        "meaning": "pindah rumah"
+      },
+      {
+        "word": "受付",
+        "reading": "うけつけ",
+        "meaning": "resepsionis"
+      },
+      {
+        "word": "三カ月",
+        "reading": "さんかげつ",
+        "meaning": "selama tiga bulan"
+      },
+      {
+        "word": "狭い",
+        "reading": "せまい",
+        "meaning": "sempit"
+      },
+      {
+        "word": "運転手",
+        "reading": "うんてんしゅ",
+        "meaning": "sopir"
+      },
+      {
+        "word": "一日",
+        "reading": "ついたち",
+        "meaning": "tanggal satu"
+      },
+      {
+        "word": "畳",
+        "reading": "たたみ",
+        "meaning": "tatami (tikar khas Jepang)"
+      },
+      {
+        "word": "急に",
+        "reading": "きゅうに",
+        "meaning": "tiba-tiba"
+      },
+      {
+        "word": "住みます",
+        "reading": "すみます",
+        "meaning": "tinggal"
+      },
+      {
+        "word": "トラック",
+        "reading": "トラック",
+        "meaning": "truk"
+      },
+      {
+        "word": "長い時間",
+        "reading": "ながいじかん",
+        "meaning": "waktu yang panjang"
+      },
+      {
+        "word": "本当",
+        "reading": "ほんとう",
+        "meaning": "yang sebenarnya"
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "words": [
+      {
+        "word": "二万円",
+        "reading": "にまんえん",
+        "meaning": "20.000 yen"
+      },
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "akhir pekan"
+      },
+      {
+        "word": "やっと",
+        "reading": "やっと",
+        "meaning": "akhirnya"
+      },
+      {
+        "word": "アラーム",
+        "reading": "アラーム",
+        "meaning": "alarm"
+      },
+      {
+        "word": "朝寝坊します",
+        "reading": "あさねぼうします",
+        "meaning": "bangun kesiangan"
+      },
+      {
+        "word": "急ぎます",
+        "reading": "いそぎます",
+        "meaning": "bergegas"
+      },
+      {
+        "word": "節約します",
+        "reading": "せつやくします",
+        "meaning": "berhemat"
+      },
+      {
+        "word": "運動します",
+        "reading": "うんどうします",
+        "meaning": "berolahraga"
+      },
+      {
+        "word": "メモ",
+        "reading": "メモ",
+        "meaning": "catatan, memo"
+      },
+      {
+        "word": "洗濯物",
+        "reading": "せんたくもの",
+        "meaning": "cucian"
+      },
+      {
+        "word": "ちゃんと",
+        "reading": "ちゃんと",
+        "meaning": "dengan teratur"
+      },
+      {
+        "word": "必要",
+        "reading": "ひつよう",
+        "meaning": "diperlukan"
+      },
+      {
+        "word": "途中で",
+        "reading": "とちゅうで",
+        "meaning": "di tengah jalan"
+      },
+      {
+        "word": "集中",
+        "reading": "しゅうちゅう",
+        "meaning": "fokus"
+      },
+      {
+        "word": "ごみの日",
+        "reading": "ごみのひ",
+        "meaning": "hari pengumpulan sampah"
+      },
+      {
+        "word": "スケジュール／予定",
+        "reading": "スケジュール／よてい",
+        "meaning": "jadwal"
+      },
+      {
+        "word": "目覚まし時計",
+        "reading": "めざましどけい",
+        "meaning": "jam weker"
+      },
+      {
+        "word": "風呂場",
+        "reading": "ふろば",
+        "meaning": "kamar mandi"
+      },
+      {
+        "word": "習慣",
+        "reading": "しゅうかん",
+        "meaning": "kebiasaan"
+      },
+      {
+        "word": "生活",
+        "reading": "せいかつ",
+        "meaning": "kehidupan sehari-hari"
+      },
+      {
+        "word": "夜勤",
+        "reading": "やきん",
+        "meaning": "giliran kerja malam"
+      },
+      {
+        "word": "健康",
+        "reading": "けんこう",
+        "meaning": "kesehatan"
+      },
+      {
+        "word": "試験に合格します",
+        "reading": "しけんにごうかくします",
+        "meaning": "lulus ujian"
+      },
+      {
+        "word": "ゲームをします",
+        "reading": "ゲームをします",
+        "meaning": "bermain gim"
+      },
+      {
+        "word": "寄ります",
+        "reading": "よります",
+        "meaning": "mampir"
+      },
+      {
+        "word": "エアコンを消します",
+        "reading": "エアコンをけします",
+        "meaning": "mematikan AC"
+      },
+      {
+        "word": "起こします",
+        "reading": "おこします",
+        "meaning": "membangunkan"
+      },
+      {
+        "word": "払います",
+        "reading": "はらいます",
+        "meaning": "membayar"
+      },
+      {
+        "word": "片づけます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "掃除します",
+        "reading": "そうじします",
+        "meaning": "membersihkan"
+      },
+      {
+        "word": "捨てます",
+        "reading": "すてます",
+        "meaning": "membuang"
+      },
+      {
+        "word": "貯金します",
+        "reading": "ちょきんします",
+        "meaning": "menabung"
+      },
+      {
+        "word": "メモします",
+        "reading": "メモします",
+        "meaning": "mencatat"
+      },
+      {
+        "word": "張ります",
+        "reading": "はります",
+        "meaning": "menempelkan"
+      },
+      {
+        "word": "教えます",
+        "reading": "おしえます",
+        "meaning": "mengajari"
+      },
+      {
+        "word": "怪我をします",
+        "reading": "けがをします",
+        "meaning": "terluka"
+      },
+      {
+        "word": "眠い",
+        "reading": "ねむい",
+        "meaning": "mengantuk"
+      },
+      {
+        "word": "磨きます",
+        "reading": "みがきます",
+        "meaning": "menggosok"
+      },
+      {
+        "word": "連絡します",
+        "reading": "れんらくします",
+        "meaning": "menghubungi"
+      },
+      {
+        "word": "終わらせます",
+        "reading": "おわらせます",
+        "meaning": "menyelesaikan"
+      },
+      {
+        "word": "設定します",
+        "reading": "せっていします",
+        "meaning": "menyetel"
+      },
+      {
+        "word": "運転します",
+        "reading": "うんてんします",
+        "meaning": "menyetir"
+      },
+      {
+        "word": "迷惑をかけます",
+        "reading": "めいわくをかけます",
+        "meaning": "merepotkan"
+      },
+      {
+        "word": "懐かしい",
+        "reading": "なつかしい",
+        "meaning": "merindukan, merasa nostalgia"
+      },
+      {
+        "word": "電車に乗ります",
+        "reading": "でんしゃにのります",
+        "meaning": "naik kereta"
+      },
+      {
+        "word": "弁当",
+        "reading": "べんとう",
+        "meaning": "nasi bekal"
+      },
+      {
+        "word": "間に合います",
+        "reading": "まにあいます",
+        "meaning": "tepat waktu"
+      },
+      {
+        "word": "押し入れ",
+        "reading": "おしいれ",
+        "meaning": "lemari dinding"
+      },
+      {
+        "word": "少なくとも",
+        "reading": "すくなくとも",
+        "meaning": "paling sedikit"
+      },
+      {
+        "word": "大事",
+        "reading": "だいじ",
+        "meaning": "penting"
+      },
+      {
+        "word": "講義",
+        "reading": "こうぎ",
+        "meaning": "perkuliahan"
+      },
+      {
+        "word": "要ります",
+        "reading": "いります",
+        "meaning": "perlu"
+      },
+      {
+        "word": "地図",
+        "reading": "ちず",
+        "meaning": "peta"
+      },
+      {
+        "word": "引っ越しします",
+        "reading": "ひっこしします",
+        "meaning": "pindah tempat tinggal"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "meaning": "PR"
+      },
+      {
+        "word": "ごみ",
+        "reading": "ごみ",
+        "meaning": "sampah"
+      },
+      {
+        "word": "一度／一回",
+        "reading": "いちど／いっかい",
+        "meaning": "satu kali"
+      },
+      {
+        "word": "二時間",
+        "reading": "にじかん",
+        "meaning": "selama dua jam"
+      },
+      {
+        "word": "三カ月",
+        "reading": "さんかげつ",
+        "meaning": "selama tiga bulan"
+      },
+      {
+        "word": "今週中",
+        "reading": "こんしゅうちゅう",
+        "meaning": "selama minggu ini"
+      },
+      {
+        "word": "一週間",
+        "reading": "いっしゅうかん",
+        "meaning": "selama satu minggu"
+      },
+      {
+        "word": "暇",
+        "reading": "ひま",
+        "meaning": "senggang"
+      },
+      {
+        "word": "毎月",
+        "reading": "まいつき",
+        "meaning": "setiap bulan"
+      },
+      {
+        "word": "免許証",
+        "reading": "めんきょしょう",
+        "meaning": "SIM"
+      },
+      {
+        "word": "簡単",
+        "reading": "かんたん",
+        "meaning": "mudah, simpel"
+      },
+      {
+        "word": "ベッド",
+        "reading": "ベッド",
+        "meaning": "tempat tidur"
+      },
+      {
+        "word": "夜中",
+        "reading": "よなか",
+        "meaning": "tengah malam"
+      },
+      {
+        "word": "慣れます",
+        "reading": "なれます",
+        "meaning": "terbiasa"
+      },
+      {
+        "word": "遅れます",
+        "reading": "おくれます",
+        "meaning": "terlambat"
+      },
+      {
+        "word": "寝ます",
+        "reading": "ねます",
+        "meaning": "tidur"
+      },
+      {
+        "word": "八百屋",
+        "reading": "やおや",
+        "meaning": "toko sayur"
+      },
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaning": "ujian"
+      },
+      {
+        "word": "ボランティア",
+        "reading": "ボランティア",
+        "meaning": "sukarelawan"
+      },
+      {
+        "word": "顔",
+        "reading": "かお",
+        "meaning": "wajah"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "waktu"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "words": [
+      {
+        "word": "楽器",
+        "reading": "がっき",
+        "meaning": "alat musik"
+      },
+      {
+        "word": "おかしい／変",
+        "reading": "おかしい／へん",
+        "meaning": "aneh"
+      },
+      {
+        "word": "お祈りします",
+        "reading": "おいのりします",
+        "meaning": "berdoa, beribadah"
+      },
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "meaning": "berharga"
+      },
+      {
+        "word": "握手します",
+        "reading": "あくしゅします",
+        "meaning": "berjabat tangan"
+      },
+      {
+        "word": "参加します",
+        "reading": "さんかします",
+        "meaning": "berpartisipasi"
+      },
+      {
+        "word": "頑張ります",
+        "reading": "がんばります",
+        "meaning": "berusaha sebaik mungkin"
+      },
+      {
+        "word": "上司",
+        "reading": "じょうし",
+        "meaning": "bos, atasan"
+      },
+      {
+        "word": "文化",
+        "reading": "ぶんか",
+        "meaning": "budaya"
+      },
+      {
+        "word": "深い",
+        "reading": "ふかい",
+        "meaning": "dalam"
+      },
+      {
+        "word": "持って来ます",
+        "reading": "もってきます",
+        "meaning": "datang sambil membawa sesuatu"
+      },
+      {
+        "word": "神様",
+        "reading": "かみさま",
+        "meaning": "dewa, Tuhan"
+      },
+      {
+        "word": "お祭り",
+        "reading": "おまつり",
+        "meaning": "festival budaya"
+      },
+      {
+        "word": "花火大会",
+        "reading": "はなびたいかい",
+        "meaning": "festival kembang api"
+      },
+      {
+        "word": "風呂敷",
+        "reading": "ふろしき",
+        "meaning": "furoshiki, kain pembungkus"
+      },
+      {
+        "word": "失敗します",
+        "reading": "しっぱいします",
+        "meaning": "gagal"
+      },
+      {
+        "word": "希望",
+        "reading": "きぼう",
+        "meaning": "harapan"
+      },
+      {
+        "word": "生け花",
+        "reading": "いけばな",
+        "meaning": "seni merangkai bunga"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaning": "janji"
+      },
+      {
+        "word": "布",
+        "reading": "ぬの",
+        "meaning": "kain"
+      },
+      {
+        "word": "都合が悪い",
+        "reading": "つごうがわるい",
+        "meaning": "keadaan tidak memungkinkan"
+      },
+      {
+        "word": "習慣",
+        "reading": "しゅうかん",
+        "meaning": "kebiasaan"
+      },
+      {
+        "word": "がっかりします",
+        "reading": "がっかりします",
+        "meaning": "kecewa"
+      },
+      {
+        "word": "急用",
+        "reading": "きゅうよう",
+        "meaning": "keperluan mendadak"
+      },
+      {
+        "word": "残業",
+        "reading": "ざんぎょう",
+        "meaning": "kerja lembur"
+      },
+      {
+        "word": "チャンス／機会",
+        "reading": "チャンス／きかい",
+        "meaning": "kesempatan"
+      },
+      {
+        "word": "コンテスト／コンクール",
+        "reading": "コンテスト／コンクール",
+        "meaning": "kontes"
+      },
+      {
+        "word": "汚い／汚れます",
+        "reading": "きたない／よごれます",
+        "meaning": "kotor"
+      },
+      {
+        "word": "お寺",
+        "reading": "おてら",
+        "meaning": "kuil Buddha"
+      },
+      {
+        "word": "神社",
+        "reading": "じんじゃ",
+        "meaning": "kuil Shinto"
+      },
+      {
+        "word": "茶碗",
+        "reading": "ちゃわん",
+        "meaning": "mangkuk"
+      },
+      {
+        "word": "甘い",
+        "reading": "あまい",
+        "meaning": "manis"
+      },
+      {
+        "word": "社会",
+        "reading": "しゃかい",
+        "meaning": "masyarakat"
+      },
+      {
+        "word": "咲きます",
+        "reading": "さきます",
+        "meaning": "mekar"
+      },
+      {
+        "word": "置きます",
+        "reading": "おきます",
+        "meaning": "meletakkan"
+      },
+      {
+        "word": "忘れます",
+        "reading": "わすれます",
+        "meaning": "melupakan"
+      },
+      {
+        "word": "理解します",
+        "reading": "りかいします",
+        "meaning": "memahami"
+      },
+      {
+        "word": "弾きます",
+        "reading": "ひきます",
+        "meaning": "memainkan alat musik"
+      },
+      {
+        "word": "下げます",
+        "reading": "さげます",
+        "meaning": "membungkukkan, menundukkan"
+      },
+      {
+        "word": "包みます",
+        "reading": "つつみます",
+        "meaning": "membungkus"
+      },
+      {
+        "word": "願います",
+        "reading": "ねがいます",
+        "meaning": "memohon"
+      },
+      {
+        "word": "習います／学びます",
+        "reading": "ならいます／まなびます",
+        "meaning": "mempelajari"
+      },
+      {
+        "word": "苦しい",
+        "reading": "くるしい",
+        "meaning": "menderita"
+      },
+      {
+        "word": "列に並びます",
+        "reading": "れつにならびます",
+        "meaning": "mengantre"
+      },
+      {
+        "word": "邪魔",
+        "reading": "じゃま",
+        "meaning": "mengganggu"
+      },
+      {
+        "word": "覚えます",
+        "reading": "おぼえます",
+        "meaning": "mengingat"
+      },
+      {
+        "word": "訪問します",
+        "reading": "ほうもんします",
+        "meaning": "mengunjungi"
+      },
+      {
+        "word": "時間を守ります",
+        "reading": "じかんをまもります",
+        "meaning": "menjaga waktu"
+      },
+      {
+        "word": "残念",
+        "reading": "ざんねん",
+        "meaning": "menyayangkan keadaan"
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "meaning": "menyenangkan"
+      },
+      {
+        "word": "諦めます",
+        "reading": "あきらめます",
+        "meaning": "menyerah"
+      },
+      {
+        "word": "興味",
+        "reading": "きょうみ",
+        "meaning": "minat"
+      },
+      {
+        "word": "のし袋",
+        "reading": "のしぶくろ",
+        "meaning": "amplop pemberian uang"
+      },
+      {
+        "word": "お辞儀",
+        "reading": "おじぎ",
+        "meaning": "membungkuk sebagai salam hormat"
+      },
+      {
+        "word": "手土産",
+        "reading": "てみやげ",
+        "meaning": "oleh-oleh yang dibawa tamu"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "meaning": "pekerjaan"
+      },
+      {
+        "word": "祝い",
+        "reading": "いわい",
+        "meaning": "perayaan"
+      },
+      {
+        "word": "信じます",
+        "reading": "しんじます",
+        "meaning": "percaya"
+      },
+      {
+        "word": "お見合い",
+        "reading": "おみあい",
+        "meaning": "perjodohan"
+      },
+      {
+        "word": "初めて",
+        "reading": "はじめて",
+        "meaning": "pertama kali"
+      },
+      {
+        "word": "歴史",
+        "reading": "れきし",
+        "meaning": "sejarah"
+      },
+      {
+        "word": "挨拶",
+        "reading": "あいさつ",
+        "meaning": "salam"
+      },
+      {
+        "word": "いつも",
+        "reading": "いつも",
+        "meaning": "selalu"
+      },
+      {
+        "word": "書道",
+        "reading": "しょどう",
+        "meaning": "seni kaligrafi Jepang"
+      },
+      {
+        "word": "丁寧",
+        "reading": "ていねい",
+        "meaning": "sopan"
+      },
+      {
+        "word": "部下",
+        "reading": "ぶか",
+        "meaning": "staf bawahan"
+      },
+      {
+        "word": "相撲",
+        "reading": "すもう",
+        "meaning": "sumo"
+      },
+      {
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "meaning": "tahun baru"
+      },
+      {
+        "word": "所／場所",
+        "reading": "ところ／ばしょ",
+        "meaning": "tempat"
+      },
+      {
+        "word": "静か",
+        "reading": "しずか",
+        "meaning": "tenang, sepi"
+      },
+      {
+        "word": "遅れます",
+        "reading": "おくれます",
+        "meaning": "terlambat"
+      },
+      {
+        "word": "ずっと",
+        "reading": "ずっと",
+        "meaning": "terus-menerus"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "meaning": "tubuh"
+      },
+      {
+        "word": "目的",
+        "reading": "もくてき",
+        "meaning": "tujuan"
+      },
+      {
+        "word": "お札",
+        "reading": "おさつ",
+        "meaning": "uang kertas"
+      },
+      {
+        "word": "成人式",
+        "reading": "せいじんしき",
+        "meaning": "upacara kedewasaan"
+      },
+      {
+        "word": "茶道／茶の湯",
+        "reading": "さどう／ちゃのゆ",
+        "meaning": "upacara minum teh"
+      },
+      {
+        "word": "結婚式",
+        "reading": "けっこんしき",
+        "meaning": "upacara pernikahan"
+      },
+      {
+        "word": "和紙",
+        "reading": "わし",
+        "meaning": "kertas tradisional Jepang"
+      },
+      {
+        "word": "浴衣",
+        "reading": "ゆかた",
+        "meaning": "yukata"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "words": [
+      {
+        "word": "不在",
+        "reading": "ふざい",
+        "meaning": "absen"
+      },
+      {
+        "word": "メールアドレス",
+        "reading": "メールアドレス",
+        "meaning": "alamat surel"
+      },
+      {
+        "word": "アラーム",
+        "reading": "アラーム",
+        "meaning": "alarm"
+      },
+      {
+        "word": "理由",
+        "reading": "りゆう",
+        "meaning": "alasan"
+      },
+      {
+        "word": "救急車",
+        "reading": "きゅうきゅうしゃ",
+        "meaning": "ambulans"
+      },
+      {
+        "word": "手を上げます",
+        "reading": "てをあげます",
+        "meaning": "angkat tangan"
+      },
+      {
+        "word": "場合",
+        "reading": "ばあい",
+        "meaning": "apabila"
+      },
+      {
+        "word": "鳴ります",
+        "reading": "なります",
+        "meaning": "berbunyi"
+      },
+      {
+        "word": "動きます",
+        "reading": "うごきます",
+        "meaning": "bergerak"
+      },
+      {
+        "word": "我慢します",
+        "reading": "がまんします",
+        "meaning": "bersabar"
+      },
+      {
+        "word": "修理代",
+        "reading": "しゅうりだい",
+        "meaning": "biaya perbaikan"
+      },
+      {
+        "word": "説明書",
+        "reading": "せつめいしょ",
+        "meaning": "buku penjelasan"
+      },
+      {
+        "word": "変な音",
+        "reading": "へんなおと",
+        "meaning": "bunyi aneh"
+      },
+      {
+        "word": "印刷",
+        "reading": "いんさつ",
+        "meaning": "cetak"
+      },
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "meaning": "tenggat waktu"
+      },
+      {
+        "word": "仕事内容",
+        "reading": "しごとないよう",
+        "meaning": "deskripsi pekerjaan"
+      },
+      {
+        "word": "詳しい",
+        "reading": "くわしい",
+        "meaning": "detail, terperinci"
+      },
+      {
+        "word": "首になる／首を切る",
+        "reading": "くびになる／くびをきる",
+        "meaning": "dipecat; memecat"
+      },
+      {
+        "word": "必要",
+        "reading": "ひつよう",
+        "meaning": "diperlukan"
+      },
+      {
+        "word": "輸出",
+        "reading": "ゆしゅつ",
+        "meaning": "ekspor"
+      },
+      {
+        "word": "エレベーター",
+        "reading": "エレベーター",
+        "meaning": "lift"
+      },
+      {
+        "word": "フォルダー",
+        "reading": "フォルダー",
+        "meaning": "folder"
+      },
+      {
+        "word": "地震",
+        "reading": "じしん",
+        "meaning": "gempa"
+      },
+      {
+        "word": "値段が下がります",
+        "reading": "ねだんがさがります",
+        "meaning": "harganya turun"
+      },
+      {
+        "word": "人間関係",
+        "reading": "にんげんかんけい",
+        "meaning": "hubungan antarmanusia"
+      },
+      {
+        "word": "ローマ字",
+        "reading": "ローマじ",
+        "meaning": "huruf Romawi"
+      },
+      {
+        "word": "輸入",
+        "reading": "ゆにゅう",
+        "meaning": "impor"
+      },
+      {
+        "word": "入力",
+        "reading": "にゅうりょく",
+        "meaning": "masukan, input"
+      },
+      {
+        "word": "許可",
+        "reading": "きょか",
+        "meaning": "izin"
+      },
+      {
+        "word": "支店",
+        "reading": "してん",
+        "meaning": "kantor cabang"
+      },
+      {
+        "word": "本社",
+        "reading": "ほんしゃ",
+        "meaning": "kantor pusat"
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "meaning": "kebakaran"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning": "kecelakaan"
+      },
+      {
+        "word": "戻ります",
+        "reading": "もどります",
+        "meaning": "kembali"
+      },
+      {
+        "word": "急用",
+        "reading": "きゅうよう",
+        "meaning": "keperluan mendadak"
+      },
+      {
+        "word": "間違い／ミス",
+        "reading": "まちがい／ミス",
+        "meaning": "kesalahan"
+      },
+      {
+        "word": "遅い",
+        "reading": "おそい",
+        "meaning": "lambat"
+      },
+      {
+        "word": "直接",
+        "reading": "ちょくせつ",
+        "meaning": "langsung"
+      },
+      {
+        "word": "地下",
+        "reading": "ちか",
+        "meaning": "lantai bawah tanah"
+      },
+      {
+        "word": "色々",
+        "reading": "いろいろ",
+        "meaning": "bermacam-macam"
+      },
+      {
+        "word": "怒ります",
+        "reading": "おこります",
+        "meaning": "marah"
+      },
+      {
+        "word": "深刻なミス",
+        "reading": "しんこくなミス",
+        "meaning": "kesalahan serius"
+      },
+      {
+        "word": "間違えます",
+        "reading": "まちがえます",
+        "meaning": "melakukan kesalahan"
+      },
+      {
+        "word": "修正します",
+        "reading": "しゅうせいします",
+        "meaning": "melakukan revisi"
+      },
+      {
+        "word": "写真を添付します",
+        "reading": "しゃしんをてんぷします",
+        "meaning": "melampirkan foto"
+      },
+      {
+        "word": "逃げます",
+        "reading": "にげます",
+        "meaning": "melarikan diri"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "規則を守ります",
+        "reading": "きそくをまもります",
+        "meaning": "mematuhi peraturan"
+      },
+      {
+        "word": "配ります",
+        "reading": "くばります",
+        "meaning": "membagikan"
+      },
+      {
+        "word": "片づけます",
+        "reading": "かたづけます",
+        "meaning": "membereskan"
+      },
+      {
+        "word": "直します",
+        "reading": "なおします",
+        "meaning": "membetulkan"
+      },
+      {
+        "word": "計画を立てます",
+        "reading": "けいかくをたてます",
+        "meaning": "membuat rencana"
+      },
+      {
+        "word": "調べます",
+        "reading": "しらべます",
+        "meaning": "memeriksa"
+      },
+      {
+        "word": "準備します",
+        "reading": "じゅんびします",
+        "meaning": "mempersiapkan"
+      },
+      {
+        "word": "抜きます",
+        "reading": "ぬきます",
+        "meaning": "mencabut"
+      },
+      {
+        "word": "反対します",
+        "reading": "はんたいします",
+        "meaning": "menentang, tidak menyetujui"
+      },
+      {
+        "word": "ペナルティを受けます",
+        "reading": "ペナルティをうけます",
+        "meaning": "menerima penalti"
+      },
+      {
+        "word": "素晴らしい",
+        "reading": "すばらしい",
+        "meaning": "mengagumkan"
+      },
+      {
+        "word": "チェックします",
+        "reading": "チェックします",
+        "meaning": "mengecek"
+      },
+      {
+        "word": "出席します",
+        "reading": "しゅっせきします",
+        "meaning": "menghadiri"
+      },
+      {
+        "word": "退職",
+        "reading": "たいしょく",
+        "meaning": "mengundurkan diri"
+      },
+      {
+        "word": "席を外します",
+        "reading": "せきをはずします",
+        "meaning": "meninggalkan tempat"
+      },
+      {
+        "word": "説明します",
+        "reading": "せつめいします",
+        "meaning": "menjelaskan"
+      },
+      {
+        "word": "伝えます",
+        "reading": "つたえます",
+        "meaning": "menyampaikan"
+      },
+      {
+        "word": "機械",
+        "reading": "きかい",
+        "meaning": "mesin"
+      },
+      {
+        "word": "コピー機",
+        "reading": "コピーき",
+        "meaning": "mesin fotokopi"
+      },
+      {
+        "word": "謝ります",
+        "reading": "あやまります",
+        "meaning": "minta maaf"
+      },
+      {
+        "word": "わかりやすい",
+        "reading": "わかりやすい",
+        "meaning": "mudah dimengerti"
+      },
+      {
+        "word": "イスラム教徒",
+        "reading": "イスラムきょうと",
+        "meaning": "muslim"
+      },
+      {
+        "word": "真面目な人",
+        "reading": "まじめなひと",
+        "meaning": "orang yang rajin"
+      },
+      {
+        "word": "工場",
+        "reading": "こうじょう",
+        "meaning": "pabrik"
+      },
+      {
+        "word": "停電",
+        "reading": "ていでん",
+        "meaning": "pemadaman listrik"
+      },
+      {
+        "word": "担当者",
+        "reading": "たんとうしゃ",
+        "meaning": "penanggung jawab"
+      },
+      {
+        "word": "意見",
+        "reading": "いけん",
+        "meaning": "pendapat"
+      },
+      {
+        "word": "お知らせ",
+        "reading": "おしらせ",
+        "meaning": "pengumuman"
+      },
+      {
+        "word": "売上",
+        "reading": "うりあげ",
+        "meaning": "penjualan"
+      },
+      {
+        "word": "原因",
+        "reading": "げんいん",
+        "meaning": "penyebab"
+      },
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "meaning": "permasalahan"
+      },
+      {
+        "word": "非常口",
+        "reading": "ひじょうぐち",
+        "meaning": "pintu darurat"
+      },
+      {
+        "word": "発表",
+        "reading": "はっぴょう",
+        "meaning": "presentasi"
+      },
+      {
+        "word": "プリンター",
+        "reading": "プリンター",
+        "meaning": "printer"
+      },
+      {
+        "word": "電気製品",
+        "reading": "でんきせいひん",
+        "meaning": "produk elektronik"
+      },
+      {
+        "word": "プログラマー",
+        "reading": "プログラマー",
+        "meaning": "programmer"
+      },
+      {
+        "word": "計画／プラン",
+        "reading": "けいかく／プラン",
+        "meaning": "rencana"
+      },
+      {
+        "word": "再起動／リスタート",
+        "reading": "さいきどう／リスタート",
+        "meaning": "mulai ulang"
+      },
+      {
+        "word": "複雑",
+        "reading": "ふくざつ",
+        "meaning": "rumit"
+      },
+      {
+        "word": "間違います",
+        "reading": "まちがいます",
+        "meaning": "salah"
+      },
+      {
+        "word": "ミスタイプ",
+        "reading": "ミスタイプ",
+        "meaning": "salah ketik"
+      },
+      {
+        "word": "外出中",
+        "reading": "がいしゅつちゅう",
+        "meaning": "sedang berada di luar kantor"
+      },
+      {
+        "word": "コンセント",
+        "reading": "コンセント",
+        "meaning": "stopkontak"
+      },
+      {
+        "word": "職場",
+        "reading": "しょくば",
+        "meaning": "tempat kerja"
+      },
+      {
+        "word": "有名",
+        "reading": "ゆうめい",
+        "meaning": "terkenal"
+      },
+      {
+        "word": "遅れます／遅刻します",
+        "reading": "おくれます／ちこくします",
+        "meaning": "terlambat"
+      },
+      {
+        "word": "欠席します",
+        "reading": "けっせきします",
+        "meaning": "tidak menghadiri"
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "words": [
+      {
+        "word": "ビデオチュートリアル",
+        "reading": "ビデオチュートリアル",
+        "meaning": "video tutorial"
+      },
+      {
+        "word": "息子",
+        "reading": "むすこ",
+        "meaning": "anak laki-laki, putra"
+      },
+      {
+        "word": "娘",
+        "reading": "むすめ",
+        "meaning": "anak perempuan, putri"
+      },
+      {
+        "word": "建築家",
+        "reading": "けんちくか",
+        "meaning": "arsitek"
+      },
+      {
+        "word": "自由に",
+        "reading": "じゆうに",
+        "meaning": "dengan bebas"
+      },
+      {
+        "word": "財布",
+        "reading": "さいふ",
+        "meaning": "dompet"
+      },
+      {
+        "word": "輸出",
+        "reading": "ゆしゅつ",
+        "meaning": "ekspor"
+      },
+      {
+        "word": "輸入",
+        "reading": "ゆにゅう",
+        "meaning": "impor"
+      },
+      {
+        "word": "国際",
+        "reading": "こくさい",
+        "meaning": "internasional"
+      },
+      {
+        "word": "大使館",
+        "reading": "たいしかん",
+        "meaning": "kantor duta besar"
+      },
+      {
+        "word": "満員電車",
+        "reading": "まんいんでんしゃ",
+        "meaning": "kereta penuh"
+      },
+      {
+        "word": "見学します",
+        "reading": "けんがくします",
+        "meaning": "melakukan observasi"
+      },
+      {
+        "word": "出張します",
+        "reading": "しゅっちょうします",
+        "meaning": "melakukan perjalanan dinas"
+      },
+      {
+        "word": "脱ぎます",
+        "reading": "ぬぎます",
+        "meaning": "melepas baju atau sepatu"
+      },
+      {
+        "word": "呼びます",
+        "reading": "よびます",
+        "meaning": "memanggil"
+      },
+      {
+        "word": "叱ります",
+        "reading": "しかります",
+        "meaning": "memarahi"
+      },
+      {
+        "word": "起こします",
+        "reading": "おこします",
+        "meaning": "membangunkan"
+      },
+      {
+        "word": "手伝います",
+        "reading": "てつだいます",
+        "meaning": "membantu"
+      },
+      {
+        "word": "捨てます",
+        "reading": "すてます",
+        "meaning": "membuang"
+      },
+      {
+        "word": "開きます",
+        "reading": "ひらきます",
+        "meaning": "membuka acara"
+      },
+      {
+        "word": "頼みます",
+        "reading": "たのみます",
+        "meaning": "meminta"
+      },
+      {
+        "word": "褒めます",
+        "reading": "ほめます",
+        "meaning": "memuji"
+      },
+      {
+        "word": "注意します",
+        "reading": "ちゅういします",
+        "meaning": "menegur, memperingatkan"
+      },
+      {
+        "word": "発明します",
+        "reading": "はつめいします",
+        "meaning": "menciptakan, menemukan"
+      },
+      {
+        "word": "盗みます",
+        "reading": "ぬすみます",
+        "meaning": "mencuri"
+      },
+      {
+        "word": "発見します",
+        "reading": "はっけんします",
+        "meaning": "menemukan (penemuan)"
+      },
+      {
+        "word": "翻訳します",
+        "reading": "ほんやくします",
+        "meaning": "menerjemahkan"
+      },
+      {
+        "word": "行います",
+        "reading": "おこないます",
+        "meaning": "mengadakan, menyelenggarakan"
+      },
+      {
+        "word": "誘います",
+        "reading": "さそいます",
+        "meaning": "mengajak"
+      },
+      {
+        "word": "いじめます",
+        "reading": "いじめます",
+        "meaning": "menganiaya, merundung"
+      },
+      {
+        "word": "噛みます",
+        "reading": "かみます",
+        "meaning": "menggigit"
+      },
+      {
+        "word": "踏みます",
+        "reading": "ふみます",
+        "meaning": "menginjak"
+      },
+      {
+        "word": "汚します",
+        "reading": "よごします",
+        "meaning": "mengotori"
+      },
+      {
+        "word": "助けます",
+        "reading": "たすけます",
+        "meaning": "menolong"
+      },
+      {
+        "word": "設計します",
+        "reading": "せっけいします",
+        "meaning": "merancang"
+      },
+      {
+        "word": "壊します",
+        "reading": "こわします",
+        "meaning": "merusak"
+      },
+      {
+        "word": "石油",
+        "reading": "せきゆ",
+        "meaning": "minyak bumi"
+      },
+      {
+        "word": "猿",
+        "reading": "さる",
+        "meaning": "monyet"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "novel"
+      },
+      {
+        "word": "工場",
+        "reading": "こうじょう",
+        "meaning": "pabrik"
+      },
+      {
+        "word": "展覧会",
+        "reading": "てんらんかい",
+        "meaning": "pameran seni"
+      },
+      {
+        "word": "お客さん",
+        "reading": "おきゃくさん",
+        "meaning": "pelanggan"
+      },
+      {
+        "word": "泥棒",
+        "reading": "どろぼう",
+        "meaning": "pencuri"
+      },
+      {
+        "word": "早退します",
+        "reading": "そうたいします",
+        "meaning": "pulang lebih awal"
+      },
+      {
+        "word": "サウジアラビア",
+        "reading": "サウジアラビア",
+        "meaning": "Arab Saudi"
+      },
+      {
+        "word": "世界中",
+        "reading": "せかいじゅう",
+        "meaning": "seluruh dunia"
+      },
+      {
+        "word": "感動します",
+        "reading": "かんどうします",
+        "meaning": "terharu"
+      },
+      {
+        "word": "笑います",
+        "reading": "わらいます",
+        "meaning": "tertawa"
+      },
+      {
+        "word": "ねずみ",
+        "reading": "ねずみ",
+        "meaning": "tikus"
+      },
+      {
+        "word": "結婚式",
+        "reading": "けっこんしき",
+        "meaning": "upacara pernikahan"
+      }
+    ]
+  }
+]

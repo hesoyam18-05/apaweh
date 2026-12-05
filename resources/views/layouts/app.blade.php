@@ -14,10 +14,11 @@
 </head>
 <body class="min-h-screen flex flex-col bg-stone-50 text-slate-800 antialiased selection:bg-rose-100 selection:text-rose-900">
     <!-- Top Navigation -->
-    <header x-data="{ mobileOpen: false }" class="sticky top-0 z-40 border-b border-stone-200/80 bg-white/90 backdrop-blur-md">
+    <header x-data="{ mobileOpen: false }" @keydown.escape="if (mobileOpen) { mobileOpen = false; $refs.mobileToggle.focus() }"
+            class="sticky top-0 z-40 border-b border-stone-200/80 bg-white/90 backdrop-blur-md">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div class="flex h-16 items-center justify-between">
-                <a href="{{ route('home') }}" class="flex items-center gap-3 group">
+            <div class="flex h-16 items-center justify-between gap-2">
+                <a href="{{ route('home') }}" class="group flex min-w-0 items-center gap-2 sm:gap-3">
                     <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-rose-600 to-rose-700 text-white shadow-sm shadow-rose-600/20 transition group-hover:scale-105">
                         <span class="font-jp text-lg font-bold leading-none">日</span>
                     </div>
@@ -58,9 +59,9 @@
                 </nav>
 
                 <!-- Mobile Menu Toggle -->
-                <button @click="mobileOpen = !mobileOpen" type="button"
-                        class="md:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-600 hover:bg-stone-100 hover:text-slate-900"
-                        aria-label="Toggle menu">
+                <button @click="mobileOpen = !mobileOpen" type="button" x-ref="mobileToggle"
+                        class="inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-slate-600 hover:bg-stone-100 hover:text-slate-900 md:hidden"
+                        :aria-expanded="mobileOpen" aria-controls="mobile-navigation" aria-label="Menu utama">
                     <svg x-show="!mobileOpen" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
@@ -72,13 +73,15 @@
         </div>
 
         <!-- Mobile Menu -->
-        <div x-show="mobileOpen" x-cloak x-transition class="md:hidden border-t border-stone-200 bg-white px-4 py-3 space-y-1">
+        <nav id="mobile-navigation" aria-label="Navigasi utama" x-show="mobileOpen" x-cloak x-transition
+             class="max-h-[calc(100dvh-4rem)] space-y-1 overflow-y-auto overscroll-contain border-t border-stone-200 bg-white px-4 py-3 md:hidden
+                    [&>a]:flex [&>a]:min-h-11 [&>a]:items-center">
             <a href="{{ route('home') }}" class="block rounded-lg px-3 py-2 text-sm font-medium {{ request()->routeIs('home') ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-stone-100' }}">Beranda</a>
             <a href="{{ route('study.kanji') }}" class="block rounded-lg px-3 py-2 text-sm font-medium {{ request()->routeIs('study.kanji') ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-stone-100' }}">Latihan Kanji</a>
             <a href="{{ route('study.kotoba') }}" class="block rounded-lg px-3 py-2 text-sm font-medium {{ request()->routeIs('study.kotoba') ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-stone-100' }}">List Kosakata (Kotoba)</a>
             <a href="{{ route('study.bunpou') }}" class="block rounded-lg px-3 py-2 text-sm font-medium {{ request()->routeIs('study.bunpou') ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-stone-100' }}">List Bunpou (Tata Bahasa)</a>
             <a href="{{ route('exam.index') }}" class="block rounded-lg bg-rose-600 px-3 py-2.5 text-center text-sm font-semibold text-white">Simulasi Ujian JFT-Basic</a>
-        </div>
+        </nav>
     </header>
 
     <!-- Main Content -->

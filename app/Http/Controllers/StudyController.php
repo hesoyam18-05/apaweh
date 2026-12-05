@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Services\JftDataService;
+use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class StudyController extends Controller
@@ -17,8 +18,26 @@ class StudyController extends Controller
         ]);
     }
 
-    public function kotoba(JftDataService $dataService): View
+    public function kotoba(Request $request, JftDataService $dataService): View
     {
+        if ($request->query('mode') !== 'regular') {
+            $bookDays = collect($dataService->getKotobaBookDays())->keyBy('day');
+
+            return view('study.kotoba', [
+                'bookDays' => $bookDays,
+                'selectedBookDay' => $bookDays->get($request->integer('day')) ?? $bookDays->first(),
+                'quizCards' => $bookDays->flatMap(fn (array $day): array => array_map(
+                    fn (array $word): array => [
+                        'day' => $day['day'],
+                        'kanji' => $word['word'],
+                        'reading' => $word['reading'],
+                        'meaning' => $word['meaning'],
+                    ],
+                    $day['words'],
+                ))->values()->all(),
+            ]);
+        }
+
         $filters = $dataService->getKotobaFilters();
 
         return view('study.kotoba', [

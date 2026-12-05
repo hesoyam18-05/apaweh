@@ -3,9 +3,9 @@
 @section('title', 'Beranda — Simulasi & Belajar JFT-Basic')
 
 @section('content')
-<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5 sm:py-12">
     <!-- Hero Banner -->
-    <section class="relative overflow-hidden rounded-3xl bg-slate-900 px-6 py-10 sm:px-12 sm:py-14 text-white shadow-xl">
+    <section class="relative overflow-hidden rounded-3xl bg-slate-900 px-4 py-7 sm:px-12 sm:py-14 text-white shadow-xl">
         <div class="pointer-events-none absolute -right-12 -top-12 h-72 w-72 rounded-full bg-rose-600/20 blur-3xl"></div>
         <div class="pointer-events-none absolute right-10 bottom-4 font-jp text-[120px] sm:text-[180px] font-bold leading-none text-white/[0.04] select-none">
             合格
@@ -25,7 +25,7 @@
                 Platform persiapan lengkap <strong>Japan Foundation Test for Basic Japanese</strong>. Pelajari Kanji, Kosakata (Kotoba), dan Tata Bahasa (Bunpou) secara interaktif, lalu uji kesiapan Anda melalui antarmuka simulasi CBT resmi dengan sistem penilaian akurat.
             </p>
 
-            <div class="mt-7 flex flex-wrap items-center gap-3">
+            <div class="mt-5 grid gap-3 sm:mt-7 sm:flex sm:flex-wrap sm:items-center [&>a]:justify-center">
                 <a href="{{ route('exam.index') }}"
                    class="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-rose-600/30 transition hover:bg-rose-500">
                     Mulai Simulasi Ujian
@@ -43,17 +43,17 @@
 
     <!-- 4 Kartu Navigasi Utama -->
     <section class="mt-10">
-        <div class="flex items-end justify-between mb-6">
+        <div class="flex items-end justify-between mb-4 sm:mb-6">
             <div>
                 <h2 class="text-xl font-bold text-slate-900">Menu Utama Pembelajaran & Ujian</h2>
                 <p class="text-sm text-slate-500 mt-0.5">Pilih modul belajar atau langsung masuk ke mode simulasi ujian.</p>
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-5">
             <!-- Card 1: Latihan Kanji -->
             <a href="{{ route('study.kanji') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-rose-300 hover:shadow-md">
+               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6 transition duration-200 hover:-translate-y-1 hover:border-rose-300 hover:shadow-md">
                 <div>
                     <div class="flex items-center justify-between">
                         <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-50 text-rose-600 font-jp text-2xl font-bold group-hover:bg-rose-600 group-hover:text-white transition">
@@ -80,7 +80,7 @@
 
             <!-- Card 2: List Kosakata (Kotoba) -->
             <a href="{{ route('study.kotoba') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-indigo-300 hover:shadow-md">
+               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6 transition duration-200 hover:-translate-y-1 hover:border-indigo-300 hover:shadow-md">
                 <div>
                     <div class="flex items-center justify-between">
                         <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600 font-jp text-2xl font-bold group-hover:bg-indigo-600 group-hover:text-white transition">
@@ -107,7 +107,7 @@
 
             <!-- Card 3: List Bunpou (Tata Bahasa) -->
             <a href="{{ route('study.bunpou') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-amber-300 hover:shadow-md">
+               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6 transition duration-200 hover:-translate-y-1 hover:border-amber-300 hover:shadow-md">
                 <div>
                     <div class="flex items-center justify-between">
                         <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-600 font-jp text-2xl font-bold group-hover:bg-amber-600 group-hover:text-white transition">
@@ -134,7 +134,7 @@
 
             <!-- Card 4: Simulasi Ujian JFT-Basic -->
             <a href="{{ route('exam.index') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border-2 border-slate-900 bg-slate-900 p-6 text-white shadow-md transition duration-200 hover:-translate-y-1 hover:bg-slate-800">
+               class="group relative flex flex-col justify-between rounded-2xl border-2 border-slate-900 bg-slate-900 p-4 text-white sm:p-6 shadow-md transition duration-200 hover:-translate-y-1 hover:bg-slate-800">
                 <div>
                     <div class="flex items-center justify-between">
                         <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-600 text-white font-jp text-2xl font-bold">
@@ -162,7 +162,7 @@
     </section>
 
     <!-- Ringkasan Struktur Penilaian -->
-    <section class="mt-10 rounded-2xl border border-stone-200 bg-white p-6 sm:p-8 shadow-sm">
+    <section class="mt-10 rounded-2xl border border-stone-200 bg-white p-4 sm:p-8 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 border-b border-stone-100">
             <div>
                 <h2 class="text-lg font-bold text-slate-900">Struktur Penilaian Resmi JFT-Basic</h2>

@@ -65,6 +65,14 @@ class JftDataService
     }
 
     /**
+     * @return list<array{day: int, words: list<array{word: string, reading: string, meaning: string}>}>
+     */
+    public function getKotobaBookDays(): array
+    {
+        return $this->readJsonFile('kotoba_book.json');
+    }
+
+    /**
      * Get unique Kotoba categories and topics for filtering.
      *
      * @return array{categories: array<int, string>, topics: array<int, string>}

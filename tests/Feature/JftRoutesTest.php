@@ -12,8 +12,20 @@ class JftRoutesTest extends TestCase
         $this->get('/study/kanji')
             ->assertStatus(200)
             ->assertSee('Kanji Buku JFT')
+            ->assertSee('Day Awal')
+            ->assertSee('Halaman tabel Kanji Buku JFT')
+            ->assertSee('Daftar kanji untuk Day ini belum tersedia.')
+            ->assertDontSee('Materi Asli')
+            ->assertDontSee('kanji_book/')
             ->assertSee("mode: 'book'", false);
-        $this->get('/study/kotoba')->assertStatus(200)->assertSee('Kosakata JFT-Basic');
+        $this->get('/study/kotoba')
+            ->assertOk()
+            ->assertSee('Day 01 · 55 kosakata')
+            ->assertDontSee('kotobaApp(', false);
+        $this->get('/study/kotoba?mode=regular')
+            ->assertOk()
+            ->assertSee('Kosakata JFT-Basic (Kotoba)')
+            ->assertSee('kotobaApp(', false);
         $this->get('/study/bunpou')->assertStatus(200)->assertSee('Tata Bahasa JFT-Basic');
         $this->get('/exam')
             ->assertStatus(200)
@@ -25,6 +37,46 @@ class JftRoutesTest extends TestCase
     {
         $this->get('/exam/cbt')->assertRedirect(route('exam.index'));
         $this->get('/exam/result')->assertRedirect(route('exam.index'));
+    }
+
+    public function test_kotoba_book_shows_transcribed_vocabulary_and_study_modes_for_the_selected_day(): void
+    {
+        $this->get('/study/kotoba?mode=book&day=23')
+            ->assertOk()
+            ->assertSee('Kotoba Buku JFT')
+            ->assertSee('Day 23 · 71 kosakata')
+            ->assertSee('Cara Baca')
+            ->assertSee('Flashcard')
+            ->assertSee('Day Awal')
+            ->assertSee('Day Akhir')
+            ->assertSee('Jumlah Soal')
+            ->assertSee('air mata')
+            ->assertSee('terus-menerus')
+            ->assertViewHas('selectedBookDay', fn (array $day): bool => $day['day'] === 23)
+            ->assertViewHas('quizCards', fn (array $cards): bool => in_array([
+                'day' => 1,
+                'kanji' => '洗面台',
+                'reading' => 'せんめんだい',
+                'meaning' => 'wastafel',
+            ], $cards, true))
+            ->assertDontSee('kotoba_book/')
+            ->assertDontSee('kotobaApp(', false);
+    }
+
+    public function test_kotoba_book_shows_an_empty_state_for_day_without_vocabulary(): void
+    {
+        $this->get('/study/kotoba?mode=book&day=17')
+            ->assertOk()
+            ->assertSee('Kosakata untuk hari ini belum tersedia.')
+            ->assertSee('Day Awal');
+    }
+
+    public function test_kotoba_book_defaults_to_day_one_for_an_unknown_day(): void
+    {
+        $this->get('/study/kotoba?mode=book&day=99')
+            ->assertOk()
+            ->assertSee('Day 01 · 55 kosakata')
+            ->assertSee('wastafel');
     }
 
     public function test_full_exam_flow_with_selected_package_from_start_to_certificate_result(): void
