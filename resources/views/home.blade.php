@@ -158,7 +158,7 @@
     <section class="pb-6">
         <h2 class="text-xl font-extrabold text-stone-900">Struktur penilaian</h2>
         <p class="mt-1 text-sm text-stone-600">
-            Skor = total tiga sesi aktif + skor dasar 10. Sesi Choukai dilewati untuk sementara. Batas lulus: 80% (200 dari 250).
+            Mode Acak Sesuai Pedoman JFT-Basic memuat <strong>4 bagian lengkap (50 soal · 60 menit)</strong> termasuk <strong>Choukai (audio 2&times; putar + gambar)</strong>. Skor total menggunakan skala resmi <strong>10–250 poin</strong>, dengan batas lulus Level A2 di <strong>200–250 poin</strong> (80%).
         </p>
 
         <!-- Tampilan HP: daftar ringkas tanpa scroll menyamping -->
@@ -166,11 +166,11 @@
             <div class="flex items-baseline justify-between gap-3 py-3">
                 <div>
                     <dt class="font-semibold text-stone-900">Moji to Goi</dt>
-                    <dd class="text-xs text-stone-600">Aksara &amp; kosakata</dd>
+                    <dd class="text-xs text-stone-600">Huruf &amp; kosakata</dd>
                 </div>
                 <dd class="shrink-0 text-right tabular-nums">
-                    <span class="font-semibold text-stone-900">39</span>
-                    <span class="block text-xs text-stone-500">13 × 3</span>
+                    <span class="font-semibold text-stone-900">12 soal</span>
+                    <span class="block text-xs text-stone-500">3 poin/soal</span>
                 </dd>
             </div>
             <div class="flex items-baseline justify-between gap-3 py-3">
@@ -179,28 +179,28 @@
                     <dd class="text-xs text-stone-600">Percakapan &amp; ungkapan</dd>
                 </div>
                 <dd class="shrink-0 text-right tabular-nums">
-                    <span class="font-semibold text-stone-900">60</span>
-                    <span class="block text-xs text-stone-500">15 × 4</span>
+                    <span class="font-semibold text-stone-900">12 soal</span>
+                    <span class="block text-xs text-stone-500">4 poin/soal</span>
                 </dd>
             </div>
-            <div class="flex items-baseline justify-between gap-3 py-3 text-stone-400">
+            <div class="flex items-baseline justify-between gap-3 py-3">
                 <div>
-                    <dt class="line-through">Choukai</dt>
-                    <dd class="text-xs">Mendengarkan (belum ada)</dd>
+                    <dt class="font-semibold text-stone-900">Choukai (聴解)</dt>
+                    <dd class="text-xs text-stone-600">Pendengaran · Audio 2&times; putar + gambar (Mode Acak)</dd>
                 </div>
                 <dd class="shrink-0 text-right tabular-nums">
-                    <span>60</span>
-                    <span class="block text-xs">15 × 4</span>
+                    <span class="font-semibold text-red-800">13 soal</span>
+                    <span class="block text-xs text-stone-500">4 poin/soal</span>
                 </dd>
             </div>
             <div class="flex items-baseline justify-between gap-3 py-3">
                 <div>
                     <dt class="font-semibold text-stone-900">Dokkai</dt>
-                    <dd class="text-xs text-stone-600">Membaca</dd>
+                    <dd class="text-xs text-stone-600">Pemahaman bacaan</dd>
                 </div>
                 <dd class="shrink-0 text-right tabular-nums">
-                    <span class="font-semibold text-stone-900">75</span>
-                    <span class="block text-xs text-stone-500">15 × 5</span>
+                    <span class="font-semibold text-stone-900">13 soal</span>
+                    <span class="block text-xs text-stone-500">5 poin/soal</span>
                 </dd>
             </div>
         </dl>
@@ -210,36 +210,36 @@
             <table class="w-full min-w-[32rem] border-y border-stone-400 text-left text-sm">
                 <thead class="border-b border-stone-300 text-xs text-stone-500">
                     <tr>
-                        <th class="py-2 pr-4 font-semibold">Sesi</th>
+                        <th class="py-2 pr-4 font-semibold">Bagian</th>
                         <th class="py-2 pr-4 font-semibold">Isi</th>
-                        <th class="py-2 pr-4 text-right font-semibold">Soal × poin</th>
-                        <th class="py-2 text-right font-semibold">Maks</th>
+                        <th class="py-2 pr-4 text-right font-semibold">Jumlah Soal (Mode Acak)</th>
+                        <th class="py-2 text-right font-semibold">Bobot / Soal</th>
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-stone-200 tabular-nums">
                     <tr>
                         <td class="py-3 pr-4 font-semibold text-stone-900">Moji to Goi</td>
-                        <td class="py-3 pr-4 text-stone-600">Aksara & kosakata</td>
-                        <td class="py-3 pr-4 text-right">13 × 3</td>
-                        <td class="py-3 text-right font-semibold">39</td>
+                        <td class="py-3 pr-4 text-stone-600">Huruf &amp; kosakata</td>
+                        <td class="py-3 pr-4 text-right font-semibold text-stone-900">12 soal</td>
+                        <td class="py-3 text-right text-stone-600">3 poin</td>
                     </tr>
                     <tr>
                         <td class="py-3 pr-4 font-semibold text-stone-900">Kaiwa to Hyougen</td>
-                        <td class="py-3 pr-4 text-stone-600">Percakapan & ungkapan</td>
-                        <td class="py-3 pr-4 text-right">15 × 4</td>
-                        <td class="py-3 text-right font-semibold">60</td>
+                        <td class="py-3 pr-4 text-stone-600">Percakapan &amp; ungkapan</td>
+                        <td class="py-3 pr-4 text-right font-semibold text-stone-900">12 soal</td>
+                        <td class="py-3 text-right text-stone-600">4 poin</td>
                     </tr>
-                    <tr class="text-stone-400">
-                        <td class="py-3 pr-4 line-through">Choukai</td>
-                        <td class="py-3 pr-4">Mendengarkan (belum ada)</td>
-                        <td class="py-3 pr-4 text-right">15 × 4</td>
-                        <td class="py-3 text-right">60</td>
+                    <tr>
+                        <td class="py-3 pr-4 font-semibold text-stone-900">Choukai (聴解)</td>
+                        <td class="py-3 pr-4 text-stone-600">Pendengaran · Audio 2&times; putar + gambar (Mode Acak)</td>
+                        <td class="py-3 pr-4 text-right font-semibold text-red-800">13 soal</td>
+                        <td class="py-3 text-right text-stone-600">4 poin</td>
                     </tr>
                     <tr>
                         <td class="py-3 pr-4 font-semibold text-stone-900">Dokkai</td>
-                        <td class="py-3 pr-4 text-stone-600">Membaca</td>
-                        <td class="py-3 pr-4 text-right">15 × 5</td>
-                        <td class="py-3 text-right font-semibold">75</td>
+                        <td class="py-3 pr-4 text-stone-600">Pemahaman bacaan</td>
+                        <td class="py-3 pr-4 text-right font-semibold text-stone-900">13 soal</td>
+                        <td class="py-3 text-right text-stone-600">5 poin</td>
                     </tr>
                 </tbody>
             </table>

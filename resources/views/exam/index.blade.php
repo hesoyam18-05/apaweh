@@ -27,9 +27,9 @@
                 </p>
             </div>
             <div class="flex items-center gap-4 text-xs font-semibold tabular-nums text-stone-600">
-                <span>Durasi: <strong class="text-stone-900">{{ $summary['metadata']['duration_minutes'] ?? 45 }} menit</strong></span>
+                <span>Durasi: <strong class="text-stone-900" x-text="(selectedPackage?.duration_minutes ?? 60) + ' menit'">60 menit</strong></span>
                 <span class="text-stone-300">|</span>
-                <span>Lulus: <strong class="text-stone-900">&ge; 80%</strong></span>
+                <span>Lulus A2: <strong class="text-stone-900">200–250 (80%)</strong></span>
             </div>
         </div>
 
@@ -87,7 +87,7 @@
                             {{ $randomPackage['name'] }}
                         </h2>
                         <p class="mt-0.5 text-xs leading-relaxed text-stone-600">
-                            Mengambil soal acak lengkap 4 sesi sesuai pedoman JFT-Basic (もじ・ごい 13, かいわ・ひょうげん 15, <strong>ちょうかい {{ $randomPackage['counts']['choukai'] ?? 0 }}</strong> dari {{ $randomPackage['choukai_bank_count'] ?? 0 }} soal audio+gambar resmi Japan Foundation, dan どっかい 15).
+                            Format resmi JFT-Basic: <strong>50 soal · 60 menit · skor 10–250</strong> (Level A2: 200–250). Pembagian 4 bagian: Huruf &amp; Kosakata {{ $randomPackage['counts']['moji_goi'] }}, Percakapan &amp; Ungkapan {{ $randomPackage['counts']['kaiwa_hyougen'] }}, <strong>Pendengaran (Choukai) {{ $randomPackage['counts']['choukai'] ?? 0 }}</strong> (acak dari {{ $randomPackage['choukai_bank_count'] ?? 0 }} soal audio 2&times; + gambar resmi), dan Pemahaman Bacaan {{ $randomPackage['counts']['dokkai'] }}.
                         </p>
                     </div>
                     <span :class="selectedSlug === '{{ $randomPackage['slug'] }}' ? 'bg-red-800 text-white' : 'border border-stone-300 bg-white text-stone-700'"
@@ -158,26 +158,34 @@
                 <div x-show="showDetails" x-cloak class="border-t border-stone-300 bg-white">
                     <div class="divide-y divide-stone-200">
                         @foreach($summary['sections'] as $section)
-                            <div class="p-4 {{ $section['enabled'] ? '' : 'bg-stone-50/70 text-stone-400' }}">
+                            @php($isChoukaiSec = $section['key'] === 'choukai')
+                            <div class="p-4"
+                                 :class="{{ $isChoukaiSec ? '!(selectedPackage && selectedPackage.choukai_included)' : ($section['enabled'] ? 'false' : 'true') }} ? 'bg-stone-50/70 text-stone-400' : ''">
                                 <div class="flex items-start justify-between gap-3">
                                     <div class="min-w-0">
-                                        <div class="text-sm font-bold {{ $section['enabled'] ? 'text-stone-900' : 'line-through text-stone-500' }}">
+                                        <div class="text-sm font-bold"
+                                             :class="{{ $isChoukaiSec ? '!(selectedPackage && selectedPackage.choukai_included)' : ($section['enabled'] ? 'false' : 'true') }} ? 'line-through text-stone-500' : 'text-stone-900'">
                                             {{ $section['title'] }}
                                         </div>
-                                        @if($section['enabled'] && !empty($section['subcategories']))
+                                        @if($isChoukaiSec)
+                                            <p class="mt-0.5 text-xs text-stone-600" x-show="selectedPackage && selectedPackage.choukai_included">
+                                                Aktif di Mode Acak · Audio asli maksimal 2&times; putar &amp; pilihan gambar (sumber resmi Japan Foundation)
+                                            </p>
+                                            <p class="mt-0.5 text-xs text-stone-500" x-show="!selectedPackage || !selectedPackage.choukai_included" x-cloak>
+                                                Tidak disertakan di paket PDF (pilih Mode Acak 50 soal untuk menyertakan Choukai)
+                                            </p>
+                                        @elseif($section['enabled'] && !empty($section['subcategories']))
                                             <p class="mt-1 text-xs leading-relaxed text-stone-600">
                                                 {{ implode(' · ', array_column($section['subcategories'], 'label')) }}
                                             </p>
-                                        @elseif(!$section['enabled'])
-                                            <p class="mt-0.5 text-xs text-stone-500">Sesi mendengarkan dilewati sementara</p>
                                         @endif
                                     </div>
                                     <div class="shrink-0 text-right text-xs tabular-nums">
-                                        <div class="font-bold {{ $section['enabled'] ? 'text-stone-900' : 'text-stone-500' }}">
-                                            @if($section['enabled'])
-                                                <span x-text="selectedPackage ? (selectedPackage.counts['{{ $section['key'] }}'] + ' soal') : '{{ $section['question_count'] }} soal'"></span>
+                                        <div class="font-bold text-stone-900">
+                                            @if($isChoukaiSec)
+                                                <span x-text="(selectedPackage && selectedPackage.choukai_included) ? ((selectedPackage.counts.choukai || 13) + ' soal') : '0 soal'"></span>
                                             @else
-                                                {{ $section['question_count'] }} soal
+                                                <span x-text="selectedPackage ? ((selectedPackage.counts['{{ $section['key'] }}'] ?? {{ $section['question_count'] }}) + ' soal') : '{{ $section['question_count'] }} soal'"></span>
                                             @endif
                                         </div>
                                         <div class="text-stone-500">{{ $section['points_per_question'] }} poin/soal</div>
@@ -212,29 +220,30 @@
                 </div>
             </dl>
 
-            <!-- Ringkasan singkat 3 sesi aktif -->
+            <!-- Ringkasan singkat 4 bagian ujian (berurutan 1–4) -->
             <div class="mt-4 space-y-1.5 text-xs text-stone-600 tabular-nums">
                 @foreach($summary['sections'] as $section)
-                    @if($section['enabled'])
+                    @if($section['key'] === 'choukai')
+                        <template x-if="selectedPackage && selectedPackage.choukai_included">
+                            <div class="flex items-center justify-between font-semibold text-red-800">
+                                <span>{{ $section['short_title'] ?? '3. ちょうかい' }} (Audio 2&times;)</span>
+                                <span x-text="(selectedPackage.counts.choukai || 13) + ' × {{ $section['points_per_question'] }} poin'"></span>
+                            </div>
+                        </template>
+                        <template x-if="!selectedPackage || !selectedPackage.choukai_included">
+                            <div class="flex items-center justify-between text-stone-400">
+                                <span class="line-through">{{ $section['short_title'] ?? '3. ちょうかい' }}</span>
+                                <span>khusus Mode Acak</span>
+                            </div>
+                        </template>
+                    @elseif($section['enabled'])
                         <div class="flex items-center justify-between">
                             <span>{{ $section['short_title'] ?? $section['title'] }}</span>
                             <span class="font-semibold text-stone-800"
-                                  x-text="selectedPackage ? (selectedPackage.counts['{{ $section['key'] }}'] + ' × {{ $section['points_per_question'] }} poin') : '-'"></span>
+                                  x-text="selectedPackage ? ((selectedPackage.counts['{{ $section['key'] }}'] ?? {{ $section['question_count'] }}) + ' × {{ $section['points_per_question'] }} poin') : '-'"></span>
                         </div>
                     @endif
                 @endforeach
-                <template x-if="selectedPackage && selectedPackage.choukai_included">
-                    <div class="flex items-center justify-between text-red-800 font-semibold">
-                        <span>3. ちょうかい (Audio 2&times;)</span>
-                        <span x-text="(selectedPackage.counts.choukai || 15) + ' × 4 poin'"></span>
-                    </div>
-                </template>
-                <template x-if="!selectedPackage || !selectedPackage.choukai_included">
-                    <div class="flex items-center justify-between text-stone-400">
-                        <span class="line-through">Choukai (Listening)</span>
-                        <span>dilewati</span>
-                    </div>
-                </template>
             </div>
 
             <form action="{{ route('exam.start') }}" method="POST" class="mt-5">

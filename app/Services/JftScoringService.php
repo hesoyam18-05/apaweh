@@ -108,7 +108,7 @@ class JftScoringService
         foreach ($sectionStats as $key => &$stat) {
             if (! $stat['enabled']) {
                 $stat['status'] = 'skipped';
-                $stat['note'] = 'Listening Comprehension (Choukai) belum disertakan pada mode simulasi ini.';
+                $stat['note'] = 'Choukai hanya disertakan pada Mode Acak 50 soal (tidak ada di paket PDF 3 bagian).';
                 continue;
             }
 
@@ -122,15 +122,17 @@ class JftScoringService
         }
         unset($stat);
 
-        // Rumus Resmi: (Moji to Goi) + (Kaiwa to Hyougen) + (Choukai [jika aktif]) + (Dokkai) + 10
-        $choukaiScore = 0;
-        // if ($choukaiIncluded && isset($sectionStats['choukai'])) {
-        //     $choukaiScore = $sectionStats['choukai']['earned_score'];
-        // }
-        unset($choukaiScore);
-
-        $totalScore = $activeRawScore + self::BASE_SCORE;
-        $activeMaxScore = $activeRawMax + self::BASE_SCORE; // 39 + 60 + 75 + 10 = 184 (tanpa Choukai)
+        if ($choukaiIncluded) {
+            // Skala resmi JFT-Basic: 10–250 poin (Lulus Level A2: 200–250 poin)
+            $scaledEarned = $activeRawMax > 0
+                ? (int) round(($activeRawScore / $activeRawMax) * (self::FULL_MAX_SCORE - self::BASE_SCORE))
+                : 0;
+            $totalScore = self::BASE_SCORE + $scaledEarned;
+            $activeMaxScore = self::FULL_MAX_SCORE;
+        } else {
+            $totalScore = $activeRawScore + self::BASE_SCORE;
+            $activeMaxScore = $activeRawMax + self::BASE_SCORE; // 39 + 60 + 75 + 10 = 184 (tanpa Choukai)
+        }
 
         $percentage = $activeMaxScore > 0
             ? round(($totalScore / $activeMaxScore) * 100, 1)

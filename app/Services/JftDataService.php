@@ -271,39 +271,59 @@ class JftDataService
     }
 
     /**
+     * Official 50-question JFT-Basic subcategory quotas for the randomized 4-section mode.
+     * Script & Vocab (12) + Conversation & Expression (12) + Listening (13) + Reading (13) = 50 questions.
+     *
+     * @var array<string, array<string, int>>
+     */
+    private const RANDOM_GUIDELINE_QUOTAS = [
+        'moji_goi' => [
+            'imi' => 3,
+            'youhou' => 3,
+            'yomikata' => 3,
+            'kanji_meaning_usage' => 3,
+        ],
+        'kaiwa_hyougen' => [
+            'bunpou' => 6,
+            'hyougen' => 6,
+        ],
+        'choukai' => [
+            'listening_comprehension' => 13,
+        ],
+        'dokkai' => [
+            'reading_content' => 9,
+            'info_search' => 4,
+        ],
+    ];
+
+    /**
      * Build descriptor for the virtual JFT-guideline random sampling package.
      *
      * @return array<string, mixed>
      */
     public function getRandomGuidelinePackageDescriptor(): array
     {
-        $summary = $this->getExamSummary();
         $choukaiBank = $this->getChoukaiData()['questions'] ?? [];
-        $choukaiQuota = 15;
-        $choukaiCount = min($choukaiQuota, count($choukaiBank));
-        $choukaiPoints = $choukaiCount * 4;
+        $mojiCount = array_sum(self::RANDOM_GUIDELINE_QUOTAS['moji_goi']);
+        $kaiwaCount = array_sum(self::RANDOM_GUIDELINE_QUOTAS['kaiwa_hyougen']);
+        $choukaiCount = min(array_sum(self::RANDOM_GUIDELINE_QUOTAS['choukai']), count($choukaiBank));
+        $dokkaiCount = array_sum(self::RANDOM_GUIDELINE_QUOTAS['dokkai']);
 
         $counts = [
-            'moji_goi' => 0,
-            'kaiwa_hyougen' => 0,
+            'moji_goi' => $mojiCount,
+            'kaiwa_hyougen' => $kaiwaCount,
             'choukai' => $choukaiCount,
-            'dokkai' => 0,
-            'total' => (int) ($summary['active_question_total'] ?? 43) + $choukaiCount,
+            'dokkai' => $dokkaiCount,
+            'total' => $mojiCount + $kaiwaCount + $choukaiCount + $dokkaiCount,
         ];
-
-        foreach ($summary['sections'] ?? [] as $section) {
-            if (! empty($section['enabled'])) {
-                $counts[$section['key']] = (int) ($section['question_count'] ?? 0);
-            }
-        }
 
         return [
             'slug' => self::RANDOM_GUIDELINE_SLUG,
             'name' => 'Acak Sesuai Pedoman JFT-Basic',
-            'source_file' => 'Acak proporsional 4 sesi lengkap (termasuk Choukai resmi Japan Foundation)',
+            'source_file' => '50 soal · 60 menit · Skala skor resmi 10–250 (Lulus A2: 200–250)',
             'counts' => $counts,
-            'max_score' => (int) ($summary['active_max_score'] ?? 184) + $choukaiPoints,
-            'duration_minutes' => $choukaiCount > 0 ? 60 : (int) ($summary['metadata']['duration_minutes'] ?? 45),
+            'max_score' => 250,
+            'duration_minutes' => 60,
             'choukai_included' => $choukaiCount > 0,
             'choukai_bank_count' => count($choukaiBank),
             'is_random' => true,
@@ -525,9 +545,13 @@ class JftDataService
             $selectedForSection = [];
             $usedIds = [];
 
-            // Ambil acak sesuai kuota resmi setiap sub-kategori secara berurutan
+            // Ambil acak sesuai kuota resmi 50 soal (12 + 12 + 13 + 13) per sub-kategori
+            $sectionQuotas = self::RANDOM_GUIDELINE_QUOTAS[$sectionKey] ?? null;
+
             foreach ($subcategories as $subKey => $subInfo) {
-                $quota = (int) ($subInfo['quota'] ?? 0);
+                $quota = $sectionQuotas !== null
+                    ? (int) ($sectionQuotas[$subKey] ?? 0)
+                    : (int) ($subInfo['quota'] ?? 0);
                 if ($quota <= 0) {
                     continue;
                 }
@@ -606,7 +630,9 @@ class JftDataService
                 'level' => $metadata['level'] ?? 'CEFR A2',
                 'base_score' => $baseScore,
                 'full_max_score' => (int) ($metadata['full_max_score'] ?? 250),
-                'active_max_score' => $activePointsTotal + $baseScore,
+                'active_max_score' => $choukaiEnabledInRandom
+                    ? (int) ($metadata['full_max_score'] ?? 250)
+                    : ($activePointsTotal + $baseScore),
                 'total_questions' => count($orderedQuestions),
                 'duration_minutes' => $choukaiEnabledInRandom ? 60 : (int) ($metadata['duration_minutes'] ?? 45),
                 'choukai_included' => $choukaiEnabledInRandom,

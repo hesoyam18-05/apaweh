@@ -104,7 +104,7 @@
     </section>
 
     @if(! $result['choukai_included'])
-        <p class="mt-3 text-xs text-slate-600">Sesi Choukai belum diujikan. Skor di atas memakai skala paket simulasi. Skala penuh JFT-Basic adalah {{ $result['full_max_score'] }} poin.</p>
+        <p class="mt-3 text-xs text-slate-600">Paket PDF ini terdiri dari 3 sesi tanpa Choukai. Untuk simulasi lengkap 4 sesi (50 soal, skala resmi 10–250 poin termasuk Choukai), gunakan Mode Acak Sesuai Pedoman JFT-Basic.</p>
     @endif
     <p class="mt-2 border-t border-stone-300 pt-2 text-center text-xs font-semibold text-slate-700">
         Dokumen hasil latihan JFT-Basic · Untuk pembelajaran

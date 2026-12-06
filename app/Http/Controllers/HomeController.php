@@ -16,7 +16,7 @@ class HomeController extends Controller
         $countersData = $dataService->getCountersData();
         $particlesData = $dataService->getParticlesData();
         $kaiwaData = $dataService->getKaiwaData();
-        $examSummary = $dataService->getExamSummary();
+        $randomPackage = $dataService->getRandomGuidelinePackageDescriptor();
 
         return view('home', [
             'stats' => [
@@ -27,9 +27,9 @@ class HomeController extends Controller
                 'counter_count' => count($countersData['counters'] ?? []),
                 'particle_count' => count($particlesData['particles'] ?? []),
                 'kaiwa_count' => count($kaiwaData['situations'] ?? []),
-                'exam_question_total' => $examSummary['active_question_total'],
-                'exam_max_score' => $examSummary['active_max_score'],
-                'exam_duration' => $examSummary['metadata']['duration_minutes'] ?? 45,
+                'exam_question_total' => $randomPackage['counts']['total'] ?? 50,
+                'exam_max_score' => $randomPackage['max_score'] ?? 250,
+                'exam_duration' => $randomPackage['duration_minutes'] ?? 60,
             ],
         ]);
     }
