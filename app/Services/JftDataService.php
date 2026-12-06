@@ -175,6 +175,16 @@ class JftDataService
     }
 
     /**
+     * Load official Choukai (listening comprehension) audio & image sets from choukai.json.
+     *
+     * @return array<string, mixed>
+     */
+    public function getChoukaiData(): array
+    {
+        return $this->readJsonFile('choukai.json');
+    }
+
+    /**
      * Load raw exam question bank from exam_questions.json.
      *
      * @return array<string, mixed>
@@ -268,11 +278,17 @@ class JftDataService
     public function getRandomGuidelinePackageDescriptor(): array
     {
         $summary = $this->getExamSummary();
+        $choukaiBank = $this->getChoukaiData()['questions'] ?? [];
+        $choukaiQuota = 15;
+        $choukaiCount = min($choukaiQuota, count($choukaiBank));
+        $choukaiPoints = $choukaiCount * 4;
+
         $counts = [
             'moji_goi' => 0,
             'kaiwa_hyougen' => 0,
+            'choukai' => $choukaiCount,
             'dokkai' => 0,
-            'total' => (int) ($summary['active_question_total'] ?? 43),
+            'total' => (int) ($summary['active_question_total'] ?? 43) + $choukaiCount,
         ];
 
         foreach ($summary['sections'] ?? [] as $section) {
@@ -284,9 +300,12 @@ class JftDataService
         return [
             'slug' => self::RANDOM_GUIDELINE_SLUG,
             'name' => 'Acak Sesuai Pedoman JFT-Basic',
-            'source_file' => 'Acak proporsional per sub-kategori dari seluruh bank soal',
+            'source_file' => 'Acak proporsional 4 sesi lengkap (termasuk Choukai resmi Japan Foundation)',
             'counts' => $counts,
-            'max_score' => (int) ($summary['active_max_score'] ?? 184),
+            'max_score' => (int) ($summary['active_max_score'] ?? 184) + $choukaiPoints,
+            'duration_minutes' => $choukaiCount > 0 ? 60 : (int) ($summary['metadata']['duration_minutes'] ?? 45),
+            'choukai_included' => $choukaiCount > 0,
+            'choukai_bank_count' => count($choukaiBank),
             'is_random' => true,
         ];
     }
@@ -439,8 +458,12 @@ class JftDataService
         $globalNumber = 1;
         $activePointsTotal = 0;
 
+        $choukaiBankQuestions = $this->getChoukaiData()['questions'] ?? [];
+        $choukaiEnabledInRandom = count($choukaiBankQuestions) > 0;
+
         foreach ($rawSections as $sectionKey => $section) {
-            $enabled = (bool) ($section['enabled'] ?? false);
+            $isChoukai = $sectionKey === 'choukai';
+            $enabled = $isChoukai ? $choukaiEnabledInRandom : (bool) ($section['enabled'] ?? false);
             $pointsPerQuestion = (int) ($section['points_per_question'] ?? 0);
             $subcategories = $section['subcategories'] ?? [];
 
@@ -470,17 +493,27 @@ class JftDataService
             $seenFingerprints = [];
             $allCandidates = [];
 
-            foreach ($packages as $pkg) {
-                foreach ($pkg['sections'][$sectionKey] ?? [] as $item) {
+            if ($isChoukai) {
+                $allCandidates = $choukaiBankQuestions;
+            } else {
+                foreach ($packages as $pkg) {
+                    foreach ($pkg['sections'][$sectionKey] ?? [] as $item) {
+                        $allCandidates[] = $item;
+                    }
+                }
+                foreach ($section['questions'] ?? [] as $item) {
                     $allCandidates[] = $item;
                 }
             }
-            foreach ($section['questions'] ?? [] as $item) {
-                $allCandidates[] = $item;
-            }
 
             foreach ($allCandidates as $item) {
-                $fingerprint = md5(trim((string) ($item['question'] ?? '')).'|'.trim((string) ($item['passage'] ?? '')).'|'.trim((string) ($item['image'] ?? '')));
+                $fingerprint = md5(
+                    trim((string) ($item['id'] ?? '')).'|'.
+                    trim((string) ($item['question'] ?? '')).'|'.
+                    trim((string) ($item['passage'] ?? '')).'|'.
+                    trim((string) ($item['image'] ?? '')).'|'.
+                    trim((string) ($item['audio'] ?? ''))
+                );
                 if (isset($seenFingerprints[$fingerprint])) {
                     continue;
                 }
@@ -531,7 +564,10 @@ class JftDataService
                     'passage_title' => $item['passage_title'] ?? null,
                     'passage' => $item['passage'] ?? null,
                     'question' => $item['question'] ?? '',
+                    'audio' => $item['audio'] ?? null,
+                    'max_plays' => isset($item['max_plays']) ? (int) $item['max_plays'] : null,
                     'image' => $item['image'] ?? null,
+                    'options_are_images' => (bool) ($item['options_are_images'] ?? false),
                     'options' => $item['options'] ?? [],
                     'correct_index' => (int) ($item['correct_index'] ?? 0),
                     'explanation' => $item['explanation'] ?? '',
@@ -566,14 +602,14 @@ class JftDataService
                 'title' => $metadata['title'] ?? 'JFT-Basic Simulation',
                 'package_slug' => self::RANDOM_GUIDELINE_SLUG,
                 'package_name' => 'Acak Sesuai Pedoman JFT-Basic',
-                'source_file' => 'Sampling acak proporsional per sub-kategori dari seluruh bank soal',
+                'source_file' => 'Sampling acak proporsional 4 sesi (termasuk Choukai resmi Japan Foundation)',
                 'level' => $metadata['level'] ?? 'CEFR A2',
                 'base_score' => $baseScore,
                 'full_max_score' => (int) ($metadata['full_max_score'] ?? 250),
                 'active_max_score' => $activePointsTotal + $baseScore,
                 'total_questions' => count($orderedQuestions),
-                'duration_minutes' => (int) ($metadata['duration_minutes'] ?? 45),
-                'choukai_included' => (bool) ($rawSections['choukai']['enabled'] ?? false),
+                'duration_minutes' => $choukaiEnabledInRandom ? 60 : (int) ($metadata['duration_minutes'] ?? 45),
+                'choukai_included' => $choukaiEnabledInRandom,
             ],
             'sections' => $sectionDescriptors,
             'questions' => $orderedQuestions,
@@ -603,7 +639,10 @@ class JftDataService
                 'passage_title' => $q['passage_title'],
                 'passage' => $q['passage'],
                 'question' => $q['question'],
+                'audio' => $q['audio'] ?? null,
+                'max_plays' => $q['max_plays'] ?? null,
                 'image' => $q['image'] ?? null,
+                'options_are_images' => (bool) ($q['options_are_images'] ?? false),
                 'options' => $q['options'],
             ];
         }, $examSet['questions'] ?? []);

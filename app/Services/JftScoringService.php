@@ -90,6 +90,7 @@ class JftScoringService
                 'passage_title' => $question['passage_title'],
                 'passage' => $question['passage'],
                 'question' => $question['question'],
+                'audio' => $question['audio'] ?? null,
                 'image' => $question['image'] ?? null,
                 'options' => $question['options'],
                 'selected_index' => $isAnswered ? $selectedIndex : null,

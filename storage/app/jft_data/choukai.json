@@ -1,0 +1,386 @@
+{
+  "metadata": {
+    "title": "Bank Soal Resmi Choukai (聴解)",
+    "sources": [
+      "Japan Foundation — JFT-Basic Official Sample Questions (jpf.go.jp)",
+      "Japan Foundation & JEES — JLPT Official Sample Questions N4 (2018 & 2012) & N5 (2012)"
+    ],
+    "max_plays": 2
+  },
+  "questions": [
+    {
+      "id": "chk_jpf_q07",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいい絵を一つ選んでください。（音声は2回まで再生できます）",
+      "question": "職場で二人がお正月の休みについて話しています。\n男の人はお正月の休みに友達と何をしましたか。",
+      "audio": "/jft_choukai/jpf_official/q07.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jpf_official/q7a1.jpg\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q7a2.jpg\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q7a3.jpg\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation — JFT-Basic Official Sample (Q7). Kunci resmi: C."
+    },
+    {
+      "id": "chk_jpf_q08",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいい絵を一つ選んでください。（音声は2回まで再生できます）",
+      "question": "コンビニで男の人が店員に商品について聞いています。\n男の人が食べたり飲んだりできるものはどれですか。",
+      "audio": "/jft_choukai/jpf_official/q08.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jpf_official/q8a1.jpg\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q8a2.jpg\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q8a3.jpg\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation — JFT-Basic Official Sample (Q8). Kunci resmi: C."
+    },
+    {
+      "id": "chk_jpf_q09_1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいい絵を一つ選んでください。（音声は2回まで再生できます）",
+      "question": "職場の避難訓練で係の人が火事のときの対応について話しています。\n火事が起きたとき、最初に何をしますか。",
+      "audio": "/jft_choukai/jpf_official/q09.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jpf_official/q9a1.jpg\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q9a2.jpg\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q9a3.jpg\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation — JFT-Basic Official Sample (Q9-1). Kunci resmi: A."
+    },
+    {
+      "id": "chk_jpf_q09_2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいい絵を一つ選んでください。（音声は2回まで再生できます）",
+      "question": "職場の避難訓練で係の人が火事のときの対応について話しています。\nどこへ避難しますか。",
+      "audio": "/jft_choukai/jpf_official/q09.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jpf_official/q10a1.jpg\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q10a2.jpg\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jpf_official/q10a3.jpg\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation — JFT-Basic Official Sample (Q9-2). Kunci resmi: B."
+    },
+    {
+      "id": "chk_n4_2018_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う組み合わせを選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q1.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n4_2018_q1_img.png",
+      "options_are_images": false,
+      "options": [
+        "1　ア・ウ",
+        "2　ア・エ",
+        "3　イ・ウ",
+        "4　イ・エ"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・1番). Kunci resmi: 1 (ア・ウ)."
+    },
+    {
+      "id": "chk_n4_2018_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "カレンダーを見て、音声に合う番号を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q2.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n4_2018_q2_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（6月15日）",
+        "2（6月22日）",
+        "3（6月21日）",
+        "4（6月23日）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・2番). Kunci resmi: 3."
+    },
+    {
+      "id": "chk_n4_2018_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q3.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q3_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q3_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q3_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q3_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・3番). Kunci resmi: 2 (B)."
+    },
+    {
+      "id": "chk_n4_2018_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う組み合わせを選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q4.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n4_2018_q4_img.png",
+      "options_are_images": false,
+      "options": [
+        "1　ア・イ・ウ・エ",
+        "2　ア・イ・ウ",
+        "3　イ・ウ・エ",
+        "4　イ・ウ"
+      ],
+      "correct_index": 3,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・4番). Kunci resmi: 4 (イ・ウ)."
+    },
+    {
+      "id": "chk_n4_2018_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う番号を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q5.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n4_2018_q5_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（一番上の引き出し）",
+        "2（上から2番目）",
+        "3（上から3番目）",
+        "4（上から4番目）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・5番). Kunci resmi: 3."
+    },
+    {
+      "id": "chk_n4_2018_q6",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q6.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q6_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q6_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q6_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2018_q6_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・6番). Kunci resmi: 3 (C)."
+    },
+    {
+      "id": "chk_n4_2018_q8",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う組み合わせを選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2018_q8.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n4_2018_q8_img.png",
+      "options_are_images": false,
+      "options": [
+        "1　ア・イ",
+        "2　ア・ウ",
+        "3　イ・ウ",
+        "4　イ"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題1・8番). Kunci resmi: 1 (ア・イ)."
+    },
+    {
+      "id": "chk_n4_2012_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2012_q1.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q1_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q1_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q1_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q1_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題1・1番). Kunci resmi: 1 (A)."
+    },
+    {
+      "id": "chk_n4_2012_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2012_q2.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q2_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q2_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q2_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q2_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 3,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題1・2番). Kunci resmi: 4 (D)."
+    },
+    {
+      "id": "chk_n4_2012_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う組み合わせを選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2012_q4.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n4_2012_q4_img.png",
+      "options_are_images": false,
+      "options": [
+        "1　ア・イ",
+        "2　ア・エ",
+        "3　イ・ウ",
+        "4　イ・エ"
+      ],
+      "correct_index": 3,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題1・4番). Kunci resmi: 4 (イ・エ)."
+    },
+    {
+      "id": "chk_n4_2012_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2012_q5.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q5_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q5_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q5_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q5_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題1・5番). Kunci resmi: 3 (C)."
+    },
+    {
+      "id": "chk_n4_2012_q6",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n4_2012_q6.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q6_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q6_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q6_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n4_2012_q6_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題1・6番). Kunci resmi: 2 (B)."
+    },
+    {
+      "id": "chk_n5_2012_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2012_q1.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q1_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q1_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q1_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q1_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題1・1番). Kunci resmi: 2 (B)."
+    },
+    {
+      "id": "chk_n5_2012_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う番号を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2012_q3.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n5_2012_q3_img.png",
+      "options_are_images": false,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題1・3番). Kunci resmi: 3."
+    },
+    {
+      "id": "chk_n5_2012_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2012_q4.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q4_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q4_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q4_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q4_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題1・4番). Kunci resmi: 3 (C)."
+    },
+    {
+      "id": "chk_n5_2012_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2012_q5.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q5_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q5_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q5_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q5_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題1・5番). Kunci resmi: 1 (A)."
+    },
+    {
+      "id": "chk_n5_2012_q6",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2012_q6.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q6_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q6_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q6_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2012_q6_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 3,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題1・6番). Kunci resmi: 4 (D)."
+    }
+  ]
+}

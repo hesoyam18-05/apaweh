@@ -151,10 +151,57 @@
                         <p class="text-xs sm:text-sm font-medium text-slate-500 font-jp pb-3 border-b border-slate-100"
                            x-html="currentQuestion.prompt_instruction"></p>
 
-                        <!-- Question Image (for Moji-Goi / Kaiwa visual questions) -->
+                        <!-- Choukai Audio Player (Strict Max 2x Play, No Seek/Rewind) -->
+                        <template x-if="currentQuestion.audio">
+                            <div class="mt-4 rounded-xl border border-sky-200 bg-sky-50/70 p-4">
+                                <div class="flex flex-wrap items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3">
+                                        <button type="button"
+                                                @click="playQuestionAudio()"
+                                                :disabled="audioPlaying || remainingAudioPlays(currentQuestion) <= 0"
+                                                :class="audioPlaying
+                                                    ? 'bg-slate-800 text-white cursor-wait'
+                                                    : (remainingAudioPlays(currentQuestion) > 0
+                                                        ? 'bg-[#102a43] text-white hover:bg-[#1b3a57] cursor-pointer'
+                                                        : 'bg-slate-300 text-slate-500 cursor-not-allowed')"
+                                                class="inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs sm:text-sm font-bold shadow-sm transition">
+                                            <svg x-show="!audioPlaying && remainingAudioPlays(currentQuestion) > 0" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                            </svg>
+                                            <svg x-show="audioPlaying" x-cloak class="h-4 w-4 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                                            </svg>
+                                            <span x-text="audioButtonText()"></span>
+                                        </button>
+
+                                        <div class="text-xs text-slate-700 tabular-nums">
+                                            <div class="font-bold">
+                                                Putaran:
+                                                <span :class="remainingAudioPlays(currentQuestion) <= 0 ? 'text-rose-600' : 'text-[#102a43]'"
+                                                      x-text="usedAudioPlays(currentQuestion) + ' / ' + (currentQuestion.max_plays || 2)"></span>
+                                            </div>
+                                            <div class="text-[11px] text-slate-500"
+                                                 x-text="audioPlaying ? 'Audio sedang berjalan (tidak bisa di-rewind)' : (remainingAudioPlays(currentQuestion) > 0 ? 'Maksimal 2× putar' : 'Kuota putar 2× telah habis')"></div>
+                                        </div>
+                                    </div>
+
+                                    <span class="font-mono text-xs font-bold text-slate-600 tabular-nums"
+                                          x-text="formatAudioTime(audioCurrentTime) + ' / ' + formatAudioTime(audioDuration)"></span>
+                                </div>
+
+                                <div class="mt-3 h-2 w-full overflow-hidden rounded-full bg-slate-200">
+                                    <div class="h-full bg-sky-600 transition-all duration-150"
+                                         :style="'width: ' + audioProgressPct() + '%'"></div>
+                                </div>
+                                <p x-show="audioError" x-cloak class="mt-2 text-xs font-semibold text-rose-600" x-text="audioError"></p>
+                            </div>
+                        </template>
+
+                        <!-- Question Image (for Moji-Goi / Kaiwa / Choukai visual questions) -->
                         <template x-if="currentQuestion.image && currentQuestion.section_key !== 'dokkai'">
                             <div class="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-3">
-                                <img :src="currentQuestion.image" alt="Gambar soal" class="mx-auto max-h-72 w-auto rounded-lg object-contain">
+                                <img :src="currentQuestion.image" alt="Gambar soal" class="mx-auto max-h-80 w-auto rounded-lg object-contain">
                             </div>
                         </template>
 
@@ -163,8 +210,8 @@
                              :class="largeText ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl'"
                              x-html="currentQuestion.question"></div>
 
-                        <!-- Radio Options A, B, C, D -->
-                        <div class="space-y-3 mt-6">
+                        <!-- Radio Options A, B, C, D (2-col grid when options are images) -->
+                        <div :class="currentQuestion.options_are_images ? 'grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6' : 'space-y-3 mt-6'">
                             <template x-for="(opt, idx) in currentQuestion.options" :key="idx">
                                 <label :class="getAnswer(currentQuestion.id) === idx
                                             ? 'border-sky-600 bg-sky-50 ring-2 ring-sky-600/20'
@@ -350,6 +397,12 @@ function cbtExam(examId, sections, questions, initialAnswers, initialFlags, init
         timerHandle: null,
         syncTimer: null,
         submitted: false,
+        audioPlays: {},
+        audioEl: null,
+        audioPlaying: false,
+        audioCurrentTime: 0,
+        audioDuration: 0,
+        audioError: '',
 
         init() {
             let restored = null;
@@ -361,15 +414,101 @@ function cbtExam(examId, sections, questions, initialAnswers, initialFlags, init
             if (restored && typeof restored === 'object') {
                 this.answers = restored.answers || initialAnswers || {};
                 this.flags = Array.isArray(restored.flags) ? restored.flags : (initialFlags || []);
+                this.audioPlays = (restored.audioPlays && typeof restored.audioPlays === 'object') ? restored.audioPlays : {};
                 if (typeof restored.currentIndex === 'number' && restored.currentIndex >= 0 && restored.currentIndex < this.questions.length) {
                     this.currentIndex = restored.currentIndex;
                 }
             } else {
                 this.answers = initialAnswers && !Array.isArray(initialAnswers) ? initialAnswers : {};
                 this.flags = Array.isArray(initialFlags) ? initialFlags : [];
+                this.audioPlays = {};
             }
 
             this.startTimer();
+        },
+
+        usedAudioPlays(q) {
+            if (!q || !q.id) return 0;
+            return Number(this.audioPlays[q.id] || 0);
+        },
+
+        remainingAudioPlays(q) {
+            if (!q) return 0;
+            const max = Number(q.max_plays || 2);
+            return Math.max(0, max - this.usedAudioPlays(q));
+        },
+
+        audioButtonText() {
+            if (this.audioPlaying) return 'Sedang diputar...';
+            const rem = this.remainingAudioPlays(this.currentQuestion);
+            const used = this.usedAudioPlays(this.currentQuestion);
+            if (rem <= 0) return 'Kuota Putar Habis (2/2)';
+            if (used === 0) return 'Putar Audio';
+            return 'Putar Ulang (Sisa ' + rem + '×)';
+        },
+
+        playQuestionAudio() {
+            const q = this.currentQuestion;
+            if (!q || !q.audio || this.audioPlaying) return;
+            if (this.remainingAudioPlays(q) <= 0) return;
+
+            this.stopQuestionAudio();
+            this.audioError = '';
+            this.audioPlays = { ...this.audioPlays, [q.id]: this.usedAudioPlays(q) + 1 };
+            this.saveLocalOnly();
+
+            const audio = new Audio(q.audio);
+            this.audioEl = audio;
+            this.audioPlaying = true;
+            this.audioCurrentTime = 0;
+            this.audioDuration = 0;
+
+            audio.addEventListener('loadedmetadata', () => {
+                this.audioDuration = isFinite(audio.duration) ? audio.duration : 0;
+            });
+            audio.addEventListener('timeupdate', () => {
+                this.audioCurrentTime = audio.currentTime || 0;
+                if (isFinite(audio.duration)) {
+                    this.audioDuration = audio.duration;
+                }
+            });
+            audio.addEventListener('ended', () => {
+                this.audioPlaying = false;
+                this.audioCurrentTime = this.audioDuration;
+            });
+            audio.addEventListener('error', () => {
+                this.audioPlaying = false;
+                this.audioError = 'Gagal memuat file audio. Periksa koneksi atau muat ulang.';
+            });
+
+            audio.play().catch(() => {
+                this.audioPlaying = false;
+                this.audioError = 'Browser memblokir pemutaran audio. Klik tombol Putar Audio lagi.';
+            });
+        },
+
+        stopQuestionAudio() {
+            if (this.audioEl) {
+                this.audioEl.pause();
+                this.audioEl.src = '';
+                this.audioEl = null;
+            }
+            this.audioPlaying = false;
+            this.audioCurrentTime = 0;
+            this.audioDuration = 0;
+            this.audioError = '';
+        },
+
+        audioProgressPct() {
+            if (!this.audioDuration || this.audioDuration <= 0) return 0;
+            return Math.min(100, Math.round((this.audioCurrentTime / this.audioDuration) * 100));
+        },
+
+        formatAudioTime(sec) {
+            const total = Math.max(0, Math.floor(sec || 0));
+            const m = Math.floor(total / 60);
+            const s = total % 60;
+            return m + ':' + String(s).padStart(2, '0');
         },
 
         get currentQuestion() {
@@ -439,6 +578,9 @@ function cbtExam(examId, sections, questions, initialAnswers, initialFlags, init
 
         goToIndex(index) {
             if (index >= 0 && index < this.questions.length) {
+                if (index !== this.currentIndex) {
+                    this.stopQuestionAudio();
+                }
                 this.currentIndex = index;
                 this.sidebarOpen = false;
                 this.saveLocalOnly();
@@ -491,6 +633,7 @@ function cbtExam(examId, sections, questions, initialAnswers, initialFlags, init
                 localStorage.setItem(storageKey, JSON.stringify({
                     answers: this.answers,
                     flags: this.flags,
+                    audioPlays: this.audioPlays,
                     currentIndex: this.currentIndex
                 }));
             } catch (e) {}
@@ -523,6 +666,7 @@ function cbtExam(examId, sections, questions, initialAnswers, initialFlags, init
         },
 
         submitExam() {
+            this.stopQuestionAudio();
             this.submitted = true;
             clearInterval(this.timerHandle);
             try {

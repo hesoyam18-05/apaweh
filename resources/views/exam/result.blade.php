@@ -126,6 +126,13 @@
                     </div>
                 @endif
 
+                @if(!empty($item['audio']))
+                    <div class="mt-4 rounded-xl border border-sky-200 bg-sky-50/70 p-3 flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-bold text-sky-900">Audio Soal Choukai (Mode Pembahasan):</span>
+                        <audio src="{{ $item['audio'] }}" controls class="h-9 max-w-full"></audio>
+                    </div>
+                @endif
+
                 @if(!empty($item['image']))
                     <div class="mt-4 rounded-xl border border-stone-200 bg-stone-50 p-3">
                         <img src="{{ $item['image'] }}" alt="Gambar soal {{ $item['number'] }}" class="mx-auto max-h-64 w-auto rounded-lg object-contain">

@@ -87,7 +87,7 @@
                             {{ $randomPackage['name'] }}
                         </h2>
                         <p class="mt-0.5 text-xs leading-relaxed text-stone-600">
-                            Mengambil soal secara acak dari seluruh bank soal sesuai kuota resmi tiap sub-bagian (ごのいみ 3, ごのようほう 3, かんじのよみ 4, かんじのいみ 3, ぶんぽう 7, ひょうげん 8, ないようりかい 10, じょうほうけんさく 5).
+                            Mengambil soal acak lengkap 4 sesi sesuai pedoman JFT-Basic (もじ・ごい 13, かいわ・ひょうげん 15, <strong>ちょうかい {{ $randomPackage['counts']['choukai'] ?? 0 }}</strong> dari {{ $randomPackage['choukai_bank_count'] ?? 0 }} soal audio+gambar resmi Japan Foundation, dan どっかい 15).
                         </p>
                     </div>
                     <span :class="selectedSlug === '{{ $randomPackage['slug'] }}' ? 'bg-red-800 text-white' : 'border border-stone-300 bg-white text-stone-700'"
@@ -99,6 +99,9 @@
                     <div class="flex flex-wrap gap-x-3 gap-y-0.5 font-jp">
                         <span>もじ {{ $randomPackage['counts']['moji_goi'] }}</span>
                         <span>かいわ {{ $randomPackage['counts']['kaiwa_hyougen'] }}</span>
+                        @if(!empty($randomPackage['counts']['choukai']))
+                            <span class="font-bold text-red-800">ちょうかい {{ $randomPackage['counts']['choukai'] }}</span>
+                        @endif
                         <span>どっかい {{ $randomPackage['counts']['dokkai'] }}</span>
                     </div>
                     <span class="text-red-800">Maks {{ $randomPackage['max_score'] }} poin</span>
@@ -201,7 +204,7 @@
                 </div>
                 <div class="flex items-center justify-between py-2.5">
                     <dt class="text-stone-600">Durasi ujian</dt>
-                    <dd class="font-bold text-stone-900">{{ $summary['metadata']['duration_minutes'] ?? 45 }} menit</dd>
+                    <dd class="font-bold text-stone-900" x-text="(selectedPackage?.duration_minutes ?? {{ $summary['metadata']['duration_minutes'] ?? 45 }}) + ' menit'"></dd>
                 </div>
                 <div class="flex items-center justify-between py-2.5">
                     <dt class="text-stone-600">Skor maks (+{{ $summary['base_score'] }} dasar)</dt>
@@ -220,10 +223,18 @@
                         </div>
                     @endif
                 @endforeach
-                <div class="flex items-center justify-between text-stone-400">
-                    <span class="line-through">Choukai (Listening)</span>
-                    <span>dilewati</span>
-                </div>
+                <template x-if="selectedPackage && selectedPackage.choukai_included">
+                    <div class="flex items-center justify-between text-red-800 font-semibold">
+                        <span>3. ちょうかい (Audio 2&times;)</span>
+                        <span x-text="(selectedPackage.counts.choukai || 15) + ' × 4 poin'"></span>
+                    </div>
+                </template>
+                <template x-if="!selectedPackage || !selectedPackage.choukai_included">
+                    <div class="flex items-center justify-between text-stone-400">
+                        <span class="line-through">Choukai (Listening)</span>
+                        <span>dilewati</span>
+                    </div>
+                </template>
             </div>
 
             <form action="{{ route('exam.start') }}" method="POST" class="mt-5">
