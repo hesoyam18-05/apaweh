@@ -3,7 +3,7 @@
     "title": "Bank Soal Resmi Choukai (聴解)",
     "sources": [
       "Japan Foundation — JFT-Basic Official Sample Questions (jpf.go.jp)",
-      "Japan Foundation & JEES — JLPT Official Sample Questions N4 (2018 & 2012) & N5 (2012)"
+      "Japan Foundation & JEES — JLPT Official Sample Questions N4 & N5 (2018 & 2012, 問題1・問題2・問題3)"
     ],
     "max_plays": 2
   },
@@ -381,6 +381,490 @@
       ],
       "correct_index": 3,
       "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題1・6番). Kunci resmi: 4 (D)."
+    },
+    {
+      "id": "chk_m3_n4_2018_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2018_q1.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2018_q1_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題3)・1番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n4_2018_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2018_q2.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2018_q2_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題3)・2番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n4_2018_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2018_q3.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2018_q3_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題3)・3番. Kunci resmi: 1."
+    },
+    {
+      "id": "chk_m3_n4_2018_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2018_q4.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2018_q4_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題3)・4番. Kunci resmi: 3."
+    },
+    {
+      "id": "chk_m3_n4_2018_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2018_q5.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2018_q5_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2018 (問題3)・5番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n5_2018_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2018_q1.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2018_q1_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題3)・1番. Kunci resmi: 3."
+    },
+    {
+      "id": "chk_m3_n5_2018_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2018_q2.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2018_q2_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題3)・2番. Kunci resmi: 3."
+    },
+    {
+      "id": "chk_m3_n5_2018_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2018_q3.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2018_q3_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題3)・3番. Kunci resmi: 1."
+    },
+    {
+      "id": "chk_m3_n5_2018_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2018_q4.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2018_q4_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題3)・4番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n5_2018_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2018_q5.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2018_q5_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題3)・5番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n4_2012_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2012_q1.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2012_q1_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題3)・1番. Kunci resmi: 1."
+    },
+    {
+      "id": "chk_m3_n4_2012_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2012_q2.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2012_q2_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題3)・2番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n4_2012_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2012_q3.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2012_q3_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題3)・3番. Kunci resmi: 1."
+    },
+    {
+      "id": "chk_m3_n4_2012_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2012_q4.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2012_q4_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題3)・4番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n4_2012_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n4_2012_q5.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n4_2012_q5_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N4 Official Sample 2012 (問題3)・5番. Kunci resmi: 1."
+    },
+    {
+      "id": "chk_m3_n5_2012_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2012_q1.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2012_q1_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題3)・1番. Kunci resmi: 1."
+    },
+    {
+      "id": "chk_m3_n5_2012_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2012_q2.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2012_q2_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題3)・2番. Kunci resmi: 3."
+    },
+    {
+      "id": "chk_m3_n5_2012_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2012_q3.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2012_q3_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題3)・3番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_m3_n5_2012_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2012_q4.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2012_q4_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題3)・4番. Kunci resmi: 3."
+    },
+    {
+      "id": "chk_m3_n5_2012_q5",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "絵を見ながら音声を聞いて、矢印（➡）の人は何と言いますか。1から3の中からいちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵の矢印（➡）の人は何と言いますか。音声の1・2・3から選んでください。",
+      "audio": "/jft_choukai/jlpt_official/m3_n5_2012_q5.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/m3_n5_2012_q5_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（音声の1番）",
+        "2（音声の2番）",
+        "3（音声の3番）"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2012 (問題3)・5番. Kunci resmi: 2."
+    },
+    {
+      "id": "chk_n5_2018_m1_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "地図を見て、音声に合う番号を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m1_q1.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n5_2018_m1_q1_img.png",
+      "options_are_images": false,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題1・1番). Kunci resmi: 3."
+    },
+    {
+      "id": "chk_n5_2018_m1_q2",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "絵を見て、音声に合う番号を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m1_q2.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n5_2018_m1_q2_img.png",
+      "options_are_images": false,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題1・2番). Kunci resmi: 1."
+    },
+    {
+      "id": "chk_n5_2018_m1_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "カレンダーを見て、音声に合う番号を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m1_q3.mp3",
+      "max_plays": 2,
+      "image": "/jft_choukai/jlpt_official/n5_2018_m1_q3_img.png",
+      "options_are_images": false,
+      "options": [
+        "1（9月4日・水）",
+        "2（9月9日・月）",
+        "3（9月6日・金）",
+        "4（9月10日・火）"
+      ],
+      "correct_index": 3,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題1・3番). Kunci resmi: 4."
+    },
+    {
+      "id": "chk_n5_2018_m1_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m1_q4.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q4_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q4_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q4_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q4_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 1,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題1・4番). Kunci resmi: 2 (B)."
+    },
+    {
+      "id": "chk_n5_2018_m1_q7",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m1_q7.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q7_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q7_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q7_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m1_q7_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題1・7番). Kunci resmi: 3 (C)."
+    },
+    {
+      "id": "chk_n5_2018_m2_q1",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m2_q1.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q1_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q1_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q1_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q1_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 3,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題2・1番). Kunci resmi: 4 (D)."
+    },
+    {
+      "id": "chk_n5_2018_m2_q3",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m2_q3.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q3_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q3_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q3_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q3_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 2,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題2・3番). Kunci resmi: 3 (C)."
+    },
+    {
+      "id": "chk_n5_2018_m2_q4",
+      "subcategory": "listening_comprehension",
+      "prompt_instruction": "音声を聞いて、いちばんいいものを一つ選んでください。（音声は2回まで再生できます）",
+      "question": "音声を聞いて、正しい絵を選んでください。",
+      "audio": "/jft_choukai/jlpt_official/n5_2018_m2_q4.mp3",
+      "max_plays": 2,
+      "image": null,
+      "options_are_images": true,
+      "options": [
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q4_opt1.png\" alt=\"Pilihan A\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q4_opt2.png\" alt=\"Pilihan B\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q4_opt3.png\" alt=\"Pilihan C\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">",
+        "<img src=\"/jft_choukai/jlpt_official/n5_2018_m2_q4_opt4.png\" alt=\"Pilihan D\" class=\"mx-auto max-h-40 w-auto rounded object-contain bg-white p-1\">"
+      ],
+      "correct_index": 0,
+      "explanation": "Sumber: Japan Foundation / JEES — JLPT N5 Official Sample 2018 (問題2・4番). Kunci resmi: 1 (A)."
     }
   ]
 }
