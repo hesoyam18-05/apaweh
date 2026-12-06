@@ -1,18 +1,18 @@
-<section class="mx-auto max-w-7xl px-4 py-4 sm:px-6 sm:py-6 lg:px-8"
+<section class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8"
          x-data="kotobaBook({{ Illuminate\Support\Js::from($selectedBookDay['words']) }})">
-    <div class="rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6">
-        <div class="flex flex-wrap items-end justify-between gap-4">
+    <div class="border border-stone-300 bg-white p-4 sm:p-6">
+        <div class="flex flex-col gap-3 border-b border-stone-200 pb-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
-                <h1 class="text-2xl font-extrabold text-slate-900">Kotoba Buku JFT</h1>
-                <p class="mt-1 text-sm text-slate-600">
+                <h2 class="font-serif text-xl font-extrabold text-stone-900">Kotoba Buku JFT</h2>
+                <p class="mt-0.5 text-xs text-stone-600">
                     Day {{ sprintf('%02d', $selectedBookDay['day']) }} · {{ count($selectedBookDay['words']) }} kosakata
                 </p>
             </div>
             <form x-show="bookMode !== 'quiz'" method="GET" action="{{ route('study.kotoba') }}" class="flex w-full items-end gap-2 sm:w-auto">
                 <input type="hidden" name="mode" value="book">
-                <label class="min-w-0 flex-1 text-sm font-semibold text-slate-700">
+                <label class="min-w-0 flex-1 text-xs font-bold uppercase tracking-wider text-stone-500">
                     Pilih hari
-                    <select name="day" class="mt-1 block min-h-11 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-base sm:text-sm">
+                    <select name="day" class="mt-1 block min-h-11 w-full border border-stone-300 bg-[#fbf9f4] px-3 py-2 text-sm font-semibold text-stone-900 focus:border-red-800 focus:bg-white focus:outline-none">
                         @foreach ($bookDays as $day)
                             <option value="{{ $day['day'] }}" @selected($selectedBookDay['day'] === $day['day'])>
                                 Day {{ sprintf('%02d', $day['day']) }}
@@ -20,38 +20,44 @@
                         @endforeach
                     </select>
                 </label>
-                <button type="submit" class="min-h-11 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white">Tampilkan</button>
+                <button type="submit" class="min-h-11 bg-stone-900 px-4 py-2 text-xs font-semibold text-white transition hover:bg-stone-800 sm:text-sm">Tampilkan</button>
             </form>
         </div>
 
-        <div class="mt-5 flex flex-wrap gap-2 max-sm:[&>button]:flex-1" aria-label="Mode Kotoba Buku JFT">
+        <div class="mt-4 grid grid-cols-3 gap-2 sm:flex sm:flex-wrap" aria-label="Mode Kotoba Buku JFT">
             @foreach (['table' => 'Tabel', 'flashcard' => 'Flashcard', 'quiz' => 'Kuis'] as $mode => $label)
                 <button type="button" @click="bookMode = '{{ $mode }}'" :aria-pressed="bookMode === '{{ $mode }}'"
-                        :class="bookMode === '{{ $mode }}' ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-stone-100'"
-                        class="min-h-11 rounded-lg border border-stone-200 px-2 py-2 text-sm sm:px-4 font-semibold">{{ $label }}</button>
+                        :class="bookMode === '{{ $mode }}' ? 'border-stone-900 bg-stone-900 text-white' : 'border-stone-300 bg-[#fbf9f4] text-stone-700 hover:border-stone-500'"
+                        class="min-h-10 border px-2 py-2 text-xs font-semibold transition sm:px-4 sm:text-sm">{{ $label }}</button>
             @endforeach
         </div>
 
         @if ($selectedBookDay['words'] === [])
-            <p x-show="bookMode !== 'quiz'" class="mt-5 text-sm text-slate-600">Kosakata untuk hari ini belum tersedia.</p>
+            <p x-show="bookMode !== 'quiz'" class="mt-5 text-sm text-stone-600">Kosakata untuk hari ini belum tersedia.</p>
         @else
             @include('study.book-jft-table', ['columnLabel' => 'Kosakata', 'wordField' => 'word', 'bookLabel' => 'Kotoba Buku JFT'])
 
-            <div x-show="bookMode === 'flashcard'" x-cloak class="mx-auto mt-6 max-w-lg text-center">
-                <p class="text-sm text-slate-600" x-text="'Kartu ' + (cardIndex + 1) + ' dari ' + words.length"></p>
+            <div x-show="bookMode === 'flashcard'" x-cloak class="mx-auto mt-6 max-w-xl text-center">
+                <p class="mb-2 text-xs font-semibold tabular-nums text-stone-500" x-text="'Kartu ' + (cardIndex + 1) + ' dari ' + words.length"></p>
                 <button type="button" @click="revealed = !revealed" :aria-pressed="revealed"
-                        class="mt-3 flex min-h-44 w-full flex-col items-center justify-center gap-2 rounded-2xl border border-indigo-200 bg-indigo-50 p-5">
-                    <span lang="ja" class="font-jp text-2xl font-bold text-slate-900 wrap-anywhere sm:text-3xl" x-text="words[cardIndex].word"></span>
-                    <span lang="ja" class="font-jp font-semibold text-indigo-800 wrap-anywhere" x-text="words[cardIndex].reading"></span>
-                    <span x-show="revealed" class="text-slate-700" x-text="words[cardIndex].meaning"></span>
-                    <span x-show="!revealed" class="text-sm text-indigo-700">Klik untuk melihat arti</span>
+                        class="flex min-h-48 w-full cursor-pointer flex-col items-center justify-center gap-2 border border-stone-300 bg-[#fbf9f4] p-6 transition hover:border-stone-500">
+                    <span lang="ja" class="font-jp text-2xl font-bold wrap-anywhere text-stone-900 sm:text-4xl" x-text="words[cardIndex].word"></span>
+                    <span lang="ja" class="font-jp text-sm font-semibold wrap-anywhere text-stone-600" x-text="words[cardIndex].reading"></span>
+                    <span x-show="revealed" class="mt-2 font-serif text-lg font-bold text-red-800 wrap-anywhere" x-text="words[cardIndex].meaning"></span>
+                    <span x-show="!revealed" class="mt-2 text-xs font-semibold text-red-800">Ketuk untuk melihat arti</span>
                 </button>
-                <div class="mt-3 flex justify-between gap-2 text-sm font-semibold">
-                    <button type="button" @click="moveCard(-1)" :disabled="cardIndex === 0" class="min-h-11 rounded-lg border border-stone-200 px-3 py-2 disabled:opacity-40">Sebelumnya</button>
-                    <button type="button" @click="moveCard(1)" :disabled="cardIndex === words.length - 1" class="min-h-11 rounded-lg border border-stone-200 px-3 py-2 disabled:opacity-40">Berikutnya</button>
+                <div class="mt-3 flex items-center justify-between gap-2 text-xs font-semibold sm:text-sm">
+                    <button type="button" @click="moveCard(-1)" :disabled="cardIndex === 0" class="min-h-11 border border-stone-300 bg-white px-4 py-2 text-stone-800 hover:bg-stone-100 disabled:opacity-40">&larr; Sebelumnya</button>
+                    <button type="button" @click="speakJp(words[cardIndex].reading)"
+                            class="inline-flex min-h-11 items-center gap-1.5 border border-stone-300 bg-[#fbf9f4] px-3.5 py-2 text-stone-800 hover:border-red-800 hover:text-red-800">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zm4.54 3.46a5 5 0 010 7.07" />
+                        </svg>
+                        Dengar
+                    </button>
+                    <button type="button" @click="moveCard(1)" :disabled="cardIndex === words.length - 1" class="min-h-11 bg-stone-900 px-4 py-2 text-white hover:bg-stone-800 disabled:opacity-40">Berikutnya &rarr;</button>
                 </div>
             </div>
-
         @endif
 
         @include('study.book-jft-quiz')

@@ -1,0 +1,110 @@
+{
+  "kosoado_rule": [
+    { "prefix": "こ〜", "label": "Dekat pembicara", "desc": "Benda/tempat yang dekat dengan saya (pembicara)." },
+    { "prefix": "そ〜", "label": "Dekat lawan bicara", "desc": "Benda/tempat yang dekat dengan Anda (lawan bicara)." },
+    { "prefix": "あ〜", "label": "Jauh dari keduanya", "desc": "Benda/tempat yang jauh dari pembicara maupun lawan bicara." },
+    { "prefix": "ど〜", "label": "Kata tanya", "desc": "Dipakai untuk menanyakan mana / di mana / yang mana." }
+  ],
+  "kosoado_rows": [
+    {
+      "group": "Benda (berdiri sendiri)",
+      "ko": "これ",
+      "so": "それ",
+      "a": "あれ",
+      "do": "どれ",
+      "note": "Ini / Itu / Itu (jauh) / Yang mana. Tidak diikuti kata benda langsung.",
+      "example_jp": "これは わたしの かさです。",
+      "example_id": "Ini adalah payung saya."
+    },
+    {
+      "group": "Benda (+ Kata Benda)",
+      "ko": "この〜",
+      "so": "その〜",
+      "a": "あの〜",
+      "do": "どの〜",
+      "note": "Wajib diikuti kata benda (contoh: このほん, そのかばん, どのひと).",
+      "example_jp": "この ほんは おもしろいです。",
+      "example_id": "Buku ini menarik."
+    },
+    {
+      "group": "Tempat",
+      "ko": "ここ",
+      "so": "そこ",
+      "a": "あそこ",
+      "do": "どこ",
+      "note": "Di sini / Di situ / Di sana / Di mana. Perhatikan あそこ (bukan あこ!).",
+      "example_jp": "トイレは あそこです。",
+      "example_id": "Toilet ada di sana."
+    },
+    {
+      "group": "Arah / Bentuk Sopan Tempat & Orang",
+      "ko": "こちら",
+      "so": "そちら",
+      "a": "あちら",
+      "do": "どちら",
+      "note": "Sebelah sini / situ / sana / mana. Juga bentuk sopan dari ここ/そこ/あそこ/どこ.",
+      "example_jp": "うけつけは あちらです。",
+      "example_id": "Resepsionis ada di sebelah sana."
+    },
+    {
+      "group": "Jenis / Seperti apa (+ Kata Benda)",
+      "ko": "こんな〜",
+      "so": "そんな〜",
+      "a": "あんな〜",
+      "do": "どんな〜",
+      "note": "Seperti ini / seperti itu / seperti apa (contoh: どんな たべものが すきですか).",
+      "example_jp": "どんな おんがくが すきですか。",
+      "example_id": "Musik seperti apa yang Anda suka?"
+    },
+    {
+      "group": "Cara / Keadaan",
+      "ko": "こう",
+      "so": "そう",
+      "a": "ああ",
+      "do": "どう",
+      "note": "Begini / begitu / bagaimana (contoh: にほんの せいかつは どうですか).",
+      "example_jp": "この りょうりは どうですか。",
+      "example_id": "Bagaimana rasa masakan ini?"
+    }
+  ],
+  "positions": [
+    { "kanji": "上", "reading": "うえ", "meaning": "Atas", "example_jp": "つくえの うえに ほんが あります。", "example_id": "Di atas meja ada buku." },
+    { "kanji": "下", "reading": "した", "meaning": "Bawah", "example_jp": "いすの したに ねこが います。", "example_id": "Di bawah kursi ada kucing." },
+    { "kanji": "前", "reading": "まえ", "meaning": "Depan", "example_jp": "えきの まえで ともだちに あいます。", "example_id": "Bertemu teman di depan stasiun." },
+    { "kanji": "後ろ", "reading": "うしろ", "meaning": "Belakang", "example_jp": "ぎんこうの うしろに こうえんが あります。", "example_id": "Di belakang bank ada taman." },
+    { "kanji": "右", "reading": "みぎ", "meaning": "Kanan", "example_jp": "つぎの かどを みぎへ まがってください。", "example_id": "Tolong belok kanan di belokan berikutnya." },
+    { "kanji": "左", "reading": "ひだり", "meaning": "Kiri", "example_jp": "ひだりに コンビニが みえます。", "example_id": "Di sebelah kiri terlihat minimarket." },
+    { "kanji": "中", "reading": "なか", "meaning": "Dalam", "example_jp": "かばんの なかに さいふが あります。", "example_id": "Di dalam tas ada dompet." },
+    { "kanji": "外", "reading": "そと", "meaning": "Luar", "example_jp": "そとは さむいです。", "example_id": "Di luar dingin." },
+    { "kanji": "隣", "reading": "となり", "meaning": "Sebelah (berdampingan langsung)", "example_jp": "ゆうびんきょくの となりに ぎんこうが あります。", "example_id": "Di sebelah kantor pos ada bank." },
+    { "kanji": "近く", "reading": "ちかく", "meaning": "Dekat / sekitar", "example_jp": "えきの ちかくに すんでいます。", "example_id": "Saya tinggal di dekat stasiun." },
+    { "kanji": "間", "reading": "あいだ", "meaning": "Di antara (A と B の あいだ)", "example_jp": "ほんやと はなやの あいだに カフェが あります。", "example_id": "Di antara toko buku dan toko bunga ada kafe." },
+    { "kanji": "向こう", "reading": "むこう", "meaning": "Seberang / sebelah sana", "example_jp": "かわの むこうに やまが みえます。", "example_id": "Di seberang sungai terlihat gunung." }
+  ],
+  "directions": [
+    { "kanji": "北", "reading": "きた", "meaning": "Utara" },
+    { "kanji": "南", "reading": "みなみ", "meaning": "Selatan" },
+    { "kanji": "東", "reading": "ひがし", "meaning": "Timur" },
+    { "kanji": "西", "reading": "にし", "meaning": "Barat" },
+    { "kanji": "真っすぐ", "reading": "まっすぐ", "meaning": "Lurus terus" },
+    { "kanji": "角", "reading": "かど", "meaning": "Belokan / sudut jalan" },
+    { "kanji": "交差点", "reading": "こうさてん", "meaning": "Perempatan" },
+    { "kanji": "信号", "reading": "しんごう", "meaning": "Lampu lalu lintas" }
+  ],
+  "quiz": [
+    { "id": 1, "group": "kosoado", "prompt": "（　）ほんは わたしの です。", "translation": "Buku ini adalah milik saya.", "answer": "この", "options": ["この", "これ", "ここ", "こう"], "explain": "Karena langsung diikuti kata benda (ほん), wajib memakai この, bukan これ." },
+    { "id": 2, "group": "kosoado", "prompt": "（　）は だれの かさですか。", "translation": "Ini payung milik siapa?", "answer": "これ", "options": ["これ", "この", "ここ", "こんな"], "explain": "Berdiri sendiri sebelum は (tanpa kata benda langsung) memakai これ." },
+    { "id": 3, "group": "kosoado", "prompt": "すみません、トイレは （　）ですか。", "translation": "Permisi, toilet ada di mana?", "answer": "どこ", "options": ["どこ", "どれ", "どの", "どう"], "explain": "Menanyakan tempat ('di mana') memakai どこ (atau bentuk sopannya どちら)." },
+    { "id": 4, "group": "kosoado", "prompt": "（　）スポーツが すきですか。", "translation": "Olahraga seperti apa yang Anda suka?", "answer": "どんな", "options": ["どんな", "どの", "どれ", "どう"], "explain": "Menanyakan jenis ('seperti apa') di depan kata benda memakai どんな." },
+    { "id": 5, "group": "kosoado", "prompt": "にほんの せいかつは （　）ですか。", "translation": "Bagaimana kehidupan di Jepang?", "answer": "どう", "options": ["どう", "どれ", "どこ", "どんな"], "explain": "Menanyakan keadaan/pendapat ('bagaimana') memakai どう." },
+    { "id": 6, "group": "kosoado", "prompt": "（　）に ぎんこうが あります。（jauh dari pembicara & lawan bicara）", "translation": "Di sana ada bank.", "answer": "あそこ", "options": ["あそこ", "そこ", "ここ", "あれ"], "explain": "Tempat yang jauh dari pembicara dan lawan bicara memakai あそこ." },
+    { "id": 7, "group": "kosoado", "prompt": "おおくに さんは （　）ひとですか。（memilih dari beberapa orang）", "translation": "Pak Okuni orang yang mana?", "answer": "どの", "options": ["どの", "どれ", "どこ", "どう"], "explain": "Memilih dari beberapa pilihan + diikuti kata benda (ひと) memakai どの." },
+    { "id": 8, "group": "kosoado", "prompt": "うけつけは （　）です。（sopan: sebelah sana）", "translation": "Resepsionis ada di sebelah sana.", "answer": "あちら", "options": ["あちら", "そちら", "こちら", "どちら"], "explain": "Bentuk sopan dari あそこ (sebelah sana) adalah あちら." },
+    { "id": 9, "group": "position", "prompt": "つくえの （　）に パソコンが あります。", "translation": "Di atas meja ada laptop.", "answer": "うえ（上）", "options": ["うえ（上）", "した（下）", "なか（中）", "そと（外）"], "explain": "上 (うえ) berarti atas." },
+    { "id": 10, "group": "position", "prompt": "ぎんこうと ゆうびんきょくの （　）に えきが あります。", "translation": "Di antara bank dan kantor pos ada stasiun.", "answer": "あいだ（間）", "options": ["あいだ（間）", "となり（隣）", "むこう（向こう）", "うしろ（後ろ）"], "explain": "A と B の あいだ (間) berarti di antara A dan B." },
+    { "id": 11, "group": "position", "prompt": "つぎの かどを （　）へ まがってください。", "translation": "Tolong belok kanan di belokan berikutnya.", "answer": "みぎ（右）", "options": ["みぎ（右）", "ひだり（左）", "まえ（前）", "うしろ（後ろ）"], "explain": "右 (みぎ) = kanan, 左 (ひだり) = kiri." },
+    { "id": 12, "group": "position", "prompt": "かばんの （　）に かぎが ありません。", "translation": "Di dalam tas tidak ada kunci.", "answer": "なか（中）", "options": ["なか（中）", "そと（外）", "うえ（上）", "そば"], "explain": "中 (なか) berarti di dalam." },
+    { "id": 13, "group": "position", "prompt": "この みちを （　）いってください。", "translation": "Tolong jalan lurus terus di jalan ini.", "answer": "まっすぐ", "options": ["まっすぐ", "ひだり", "みぎ", "かど"], "explain": "真っすぐ (まっすぐ) berarti lurus terus." },
+    { "id": 14, "group": "position", "prompt": "たいようは （　）から のぼります。", "translation": "Matahari terbit dari timur.", "answer": "ひがし（東）", "options": ["ひがし（東）", "にし（西）", "きた（北）", "みなみ（南）"], "explain": "東 (ひがし) = timur, 西 (にし) = barat, 北 (きた) = utara, 南 (みなみ) = selatan." }
+  ]
+}

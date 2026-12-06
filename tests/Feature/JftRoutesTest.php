@@ -27,9 +27,33 @@ class JftRoutesTest extends TestCase
             ->assertSee('Kosakata JFT-Basic (Kotoba)')
             ->assertSee('kotobaApp(', false);
         $this->get('/study/bunpou')->assertStatus(200)->assertSee('Tata Bahasa JFT-Basic');
+        $this->get('/study/perubahan-kata')
+            ->assertStatus(200)
+            ->assertSee('Perubahan Kata Kerja')
+            ->assertSee('かのうけい')
+            ->assertSee('けんじょうご')
+            ->assertSee('Kata Sifat');
+        $this->get('/study/tanggal-satuan')
+            ->assertStatus(200)
+            ->assertSee('Tanggal, Bulan, Tahun')
+            ->assertSee('ついたち')
+            ->assertSee('いっかい');
+        $this->get('/study/partikel')
+            ->assertStatus(200)
+            ->assertSee('Partikel Bahasa Jepang')
+            ->assertSee('Kuis Isian');
+        $this->get('/study/kaiwa')
+            ->assertStatus(200)
+            ->assertSee('Percakapan Harian')
+            ->assertSee('Kuis Respons Kaiwa');
+        $this->get('/study/kosoado')
+            ->assertStatus(200)
+            ->assertSee('こそあど')
+            ->assertSee('Posisi');
         $this->get('/exam')
             ->assertStatus(200)
             ->assertSee('Pilih Paket Soal Ujian')
+            ->assertSee('Acak Sesuai Pedoman JFT-Basic')
             ->assertSee('CHICHI 父 UPDATE');
     }
 

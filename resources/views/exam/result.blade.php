@@ -3,10 +3,44 @@
 @section('title', 'Test Result Notification — JFT-Basic')
 
 @section('content')
+@php
+    $historyPayload = [
+        'key' => md5(($result['package_slug'] ?? $result['package_name'] ?? 'exam').'|'.($result['evaluated_at'] ?? $result['evaluated_date'] ?? '').'|'.$result['total_score'].'|'.$result['total_correct']),
+        'package_slug' => $result['package_slug'] ?? '',
+        'package_name' => $result['package_name'] ?? 'Simulasi JFT-Basic',
+        'date' => $result['evaluated_date'] ?? '',
+        'total_score' => $result['total_score'],
+        'max_score' => $result['active_max_score'],
+        'percentage' => $result['percentage'],
+        'passed' => (bool) $result['passed'],
+        'total_correct' => $result['total_correct'],
+        'total_questions' => $result['total_questions'],
+    ];
+
+    $wrongItemsPayload = array_values(array_map(static fn (array $item): array => [
+        'id' => md5(($item['section_short_title'] ?? '').'|'.($item['question'] ?? '')),
+        'package_name' => $result['package_name'] ?? 'Simulasi JFT-Basic',
+        'section_short_title' => $item['section_short_title'] ?? '',
+        'subcategory_label' => $item['subcategory_label'] ?? '',
+        'passage_title' => $item['passage_title'] ?? null,
+        'passage' => $item['passage'] ?? null,
+        'image' => $item['image'] ?? null,
+        'question' => $item['question'] ?? '',
+        'options' => $item['options'] ?? [],
+        'correct_index' => (int) ($item['correct_index'] ?? 0),
+        'explanation' => $item['explanation'] ?? '',
+    ], array_filter($result['review_items'] ?? [], static fn (array $item): bool => ! ($item['is_correct'] ?? false))));
+
+    $correctIdsPayload = array_values(array_map(static fn (array $item): string => md5(($item['section_short_title'] ?? '').'|'.($item['question'] ?? '')), array_filter($result['review_items'] ?? [], static fn (array $item): bool => (bool) ($item['is_correct'] ?? false))));
+@endphp
 <div class="result-page mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-5 sm:py-10"
      x-data="{ showReview: false, reviewFilter: 'all' }">
 
     @include('exam.result-sheet')
+
+    <p class="mt-3 text-center text-xs text-stone-500 print:hidden">
+        ✓ Hasil ujian &amp; daftar soal salah otomatis tersimpan di riwayat perangkat ini.
+    </p>
 
     <!-- Action Buttons -->
     <div class="mt-8 grid gap-3 border-t border-stone-200 pt-6 sm:flex sm:flex-wrap sm:items-center sm:justify-between print:hidden">
@@ -131,4 +165,30 @@
         @endforeach
     </section>
 </div>
+
+<script>
+(() => {
+    try {
+        const entry = @json($historyPayload);
+        const history = JSON.parse(localStorage.getItem('jft_exam_history') || '[]');
+        if (!history.some(h => h.key === entry.key)) {
+            history.unshift(entry);
+            localStorage.setItem('jft_exam_history', JSON.stringify(history.slice(0, 30)));
+        }
+
+        const wrongItems = @json($wrongItemsPayload);
+        const correctIds = new Set(@json($correctIdsPayload));
+        let bank = JSON.parse(localStorage.getItem('jft_exam_wrong_bank') || '[]');
+        bank = bank.filter(item => !correctIds.has(item.id));
+        const existingIds = new Set(bank.map(item => item.id));
+        for (const w of wrongItems) {
+            if (!existingIds.has(w.id)) {
+                bank.unshift(w);
+                existingIds.add(w.id);
+            }
+        }
+        localStorage.setItem('jft_exam_wrong_bank', JSON.stringify(bank.slice(0, 120)));
+    } catch (e) {}
+})();
+</script>
 @endsection

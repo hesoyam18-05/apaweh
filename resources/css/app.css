@@ -9,6 +9,46 @@
     --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
 }
 
+@theme {
+    --font-serif: 'Shippori Mincho', 'Noto Serif JP', Georgia, serif;
+}
+
+/*
+ * Tema situs (di luar ruang ujian CBT): nuansa kertas & tinta.
+ * Variabel dioverride pada body.site agar halaman CBT tidak ikut berubah.
+ */
+.site {
+    overflow-x: clip;
+    --radius-lg: 0.25rem;
+    --radius-xl: 0.25rem;
+    --radius-2xl: 0.375rem;
+    --radius-3xl: 0.375rem;
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: 0 -1px 0 rgb(0 0 0 / 0.04);
+    --shadow-xl: none;
+}
+
+.site .rounded-full[class*='px-'] {
+    border-radius: 0.2rem;
+}
+
+.site h1,
+.site h2 {
+    font-family: var(--font-serif);
+    letter-spacing: 0;
+}
+
+.site .paper-rule {
+    background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 31px,
+        rgb(28 25 23 / 0.06) 31px,
+        rgb(28 25 23 / 0.06) 32px
+    );
+}
+
 @layer base {
     [x-cloak] {
         display: none !important;
@@ -23,5 +63,9 @@
         font-weight: 500;
         color: #475569;
         letter-spacing: 0.02em;
+    }
+
+    .hide-furigana ruby rt {
+        display: none;
     }
 }

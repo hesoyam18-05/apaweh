@@ -6,6 +6,8 @@ use RuntimeException;
 
 class JftDataService
 {
+    public const RANDOM_GUIDELINE_SLUG = 'random_jft_guideline';
+
     private string $dataPath;
 
     public function __construct(?string $dataPath = null)
@@ -37,6 +39,16 @@ class JftDataService
     public function getKanjiBookCards(): array
     {
         return $this->readJsonFile('kanji_book_cards.json');
+    }
+
+    /**
+     * Load multi-theme Japanese reading stories for Kanji practice.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    public function getKanjiStories(): array
+    {
+        return $this->readJsonFile('kanji_stories.json');
     }
 
     /**
@@ -110,6 +122,56 @@ class JftDataService
             ->unique()
             ->values()
             ->all();
+    }
+
+    /**
+     * Load verb and adjective conjugation reference data from conjugation.json.
+     *
+     * @return array<string, mixed>
+     */
+    public function getConjugationData(): array
+    {
+        return $this->readJsonFile('conjugation.json');
+    }
+
+    /**
+     * Load calendar (dates, months, years) and counter (josuushi) data from counters.json.
+     *
+     * @return array<string, mixed>
+     */
+    public function getCountersData(): array
+    {
+        return $this->readJsonFile('counters.json');
+    }
+
+    /**
+     * Load Japanese particles reference, comparisons, and fill-in-the-blank quiz data from particles.json.
+     *
+     * @return array<string, mixed>
+     */
+    public function getParticlesData(): array
+    {
+        return $this->readJsonFile('particles.json');
+    }
+
+    /**
+     * Load daily conversation (Kaiwa & Aizuchi) expressions and situational quiz data from kaiwa.json.
+     *
+     * @return array<string, mixed>
+     */
+    public function getKaiwaData(): array
+    {
+        return $this->readJsonFile('kaiwa.json');
+    }
+
+    /**
+     * Load Kosoado (demonstratives) and position/direction reference data from kosoado.json.
+     *
+     * @return array<string, mixed>
+     */
+    public function getKosoadoData(): array
+    {
+        return $this->readJsonFile('kosoado.json');
     }
 
     /**
@@ -199,12 +261,47 @@ class JftDataService
     }
 
     /**
-     * Generate an ordered exam set from a chosen PDF package (no random shuffling).
+     * Build descriptor for the virtual JFT-guideline random sampling package.
+     *
+     * @return array<string, mixed>
+     */
+    public function getRandomGuidelinePackageDescriptor(): array
+    {
+        $summary = $this->getExamSummary();
+        $counts = [
+            'moji_goi' => 0,
+            'kaiwa_hyougen' => 0,
+            'dokkai' => 0,
+            'total' => (int) ($summary['active_question_total'] ?? 43),
+        ];
+
+        foreach ($summary['sections'] ?? [] as $section) {
+            if (! empty($section['enabled'])) {
+                $counts[$section['key']] = (int) ($section['question_count'] ?? 0);
+            }
+        }
+
+        return [
+            'slug' => self::RANDOM_GUIDELINE_SLUG,
+            'name' => 'Acak Sesuai Pedoman JFT-Basic',
+            'source_file' => 'Acak proporsional per sub-kategori dari seluruh bank soal',
+            'counts' => $counts,
+            'max_score' => (int) ($summary['active_max_score'] ?? 184),
+            'is_random' => true,
+        ];
+    }
+
+    /**
+     * Generate an ordered exam set from a chosen PDF package, or random sampling following official JFT-Basic quotas.
      *
      * @return array<string, mixed>
      */
     public function generateExamSet(?string $packageSlug = null): array
     {
+        if ($packageSlug === self::RANDOM_GUIDELINE_SLUG) {
+            return $this->generateRandomGuidelineExamSet();
+        }
+
         $bank = $this->getExamBank();
         $metadata = $bank['metadata'] ?? [];
         $rawSections = $bank['sections'] ?? [];
@@ -312,6 +409,164 @@ class JftDataService
                 'package_slug' => $package['slug'] ?? 'default',
                 'package_name' => $package['name'] ?? 'Default Package',
                 'source_file' => $package['source_file'] ?? '',
+                'level' => $metadata['level'] ?? 'CEFR A2',
+                'base_score' => $baseScore,
+                'full_max_score' => (int) ($metadata['full_max_score'] ?? 250),
+                'active_max_score' => $activePointsTotal + $baseScore,
+                'total_questions' => count($orderedQuestions),
+                'duration_minutes' => (int) ($metadata['duration_minutes'] ?? 45),
+                'choukai_included' => (bool) ($rawSections['choukai']['enabled'] ?? false),
+            ],
+            'sections' => $sectionDescriptors,
+            'questions' => $orderedQuestions,
+        ];
+    }
+
+    /**
+     * Generate a randomized exam set strictly following official JFT-Basic section and subcategory quotas.
+     *
+     * @return array<string, mixed>
+     */
+    public function generateRandomGuidelineExamSet(): array
+    {
+        $bank = $this->getExamBank();
+        $metadata = $bank['metadata'] ?? [];
+        $rawSections = $bank['sections'] ?? [];
+        $packages = $bank['packages'] ?? [];
+
+        $sectionDescriptors = [];
+        $orderedQuestions = [];
+        $globalNumber = 1;
+        $activePointsTotal = 0;
+
+        foreach ($rawSections as $sectionKey => $section) {
+            $enabled = (bool) ($section['enabled'] ?? false);
+            $pointsPerQuestion = (int) ($section['points_per_question'] ?? 0);
+            $subcategories = $section['subcategories'] ?? [];
+
+            if (! $enabled) {
+                $placeholderQuota = array_sum(array_map(
+                    static fn (array $sub): int => (int) ($sub['quota'] ?? 0),
+                    $subcategories
+                ));
+
+                $sectionDescriptors[$sectionKey] = [
+                    'key' => $sectionKey,
+                    'title' => $section['title'] ?? $sectionKey,
+                    'short_title' => $section['short_title'] ?? $sectionKey,
+                    'enabled' => false,
+                    'points_per_question' => $pointsPerQuestion,
+                    'question_count' => $placeholderQuota,
+                    'max_score' => $placeholderQuota * $pointsPerQuestion,
+                    'start_number' => null,
+                    'end_number' => null,
+                ];
+
+                continue;
+            }
+
+            // Kumpulkan seluruh soal unik untuk sesi ini dari semua paket dan bank sesi
+            $poolBySub = [];
+            $seenFingerprints = [];
+            $allCandidates = [];
+
+            foreach ($packages as $pkg) {
+                foreach ($pkg['sections'][$sectionKey] ?? [] as $item) {
+                    $allCandidates[] = $item;
+                }
+            }
+            foreach ($section['questions'] ?? [] as $item) {
+                $allCandidates[] = $item;
+            }
+
+            foreach ($allCandidates as $item) {
+                $fingerprint = md5(trim((string) ($item['question'] ?? '')).'|'.trim((string) ($item['passage'] ?? '')).'|'.trim((string) ($item['image'] ?? '')));
+                if (isset($seenFingerprints[$fingerprint])) {
+                    continue;
+                }
+                $seenFingerprints[$fingerprint] = true;
+                $subKey = (string) ($item['subcategory'] ?? 'general');
+                $poolBySub[$subKey][] = $item;
+            }
+
+            $selectedForSection = [];
+            $usedIds = [];
+
+            // Ambil acak sesuai kuota resmi setiap sub-kategori secara berurutan
+            foreach ($subcategories as $subKey => $subInfo) {
+                $quota = (int) ($subInfo['quota'] ?? 0);
+                if ($quota <= 0) {
+                    continue;
+                }
+
+                $subPool = $poolBySub[$subKey] ?? [];
+                shuffle($subPool);
+                $picked = array_slice($subPool, 0, $quota);
+
+                foreach ($picked as $item) {
+                    $selectedForSection[] = $item;
+                    $usedIds[$item['id'] ?? spl_object_id((object) $item)] = true;
+                }
+            }
+
+            $sectionStart = $globalNumber;
+            $sectionNumber = 1;
+            $sectionQuestionCount = 0;
+
+            foreach ($selectedForSection as $item) {
+                $subKey = $item['subcategory'] ?? 'general';
+                $subLabel = $subcategories[$subKey]['label'] ?? $subKey;
+
+                $orderedQuestions[] = [
+                    'id' => 'rnd_'.$globalNumber.'_'.($item['id'] ?? $globalNumber),
+                    'number' => $globalNumber,
+                    'section_number' => $sectionNumber,
+                    'section_key' => $sectionKey,
+                    'section_title' => $section['title'] ?? $sectionKey,
+                    'section_short_title' => $section['short_title'] ?? $sectionKey,
+                    'subcategory' => $subKey,
+                    'subcategory_label' => $subLabel,
+                    'points' => $pointsPerQuestion,
+                    'prompt_instruction' => $item['prompt_instruction'] ?? '',
+                    'passage_title' => $item['passage_title'] ?? null,
+                    'passage' => $item['passage'] ?? null,
+                    'question' => $item['question'] ?? '',
+                    'image' => $item['image'] ?? null,
+                    'options' => $item['options'] ?? [],
+                    'correct_index' => (int) ($item['correct_index'] ?? 0),
+                    'explanation' => $item['explanation'] ?? '',
+                ];
+
+                $globalNumber++;
+                $sectionNumber++;
+                $sectionQuestionCount++;
+            }
+
+            $sectionMaxScore = $sectionQuestionCount * $pointsPerQuestion;
+            $activePointsTotal += $sectionMaxScore;
+
+            $sectionDescriptors[$sectionKey] = [
+                'key' => $sectionKey,
+                'title' => $section['title'] ?? $sectionKey,
+                'short_title' => $section['short_title'] ?? $sectionKey,
+                'enabled' => true,
+                'points_per_question' => $pointsPerQuestion,
+                'question_count' => $sectionQuestionCount,
+                'max_score' => $sectionMaxScore,
+                'start_number' => $sectionQuestionCount > 0 ? $sectionStart : null,
+                'end_number' => $sectionQuestionCount > 0 ? $globalNumber - 1 : null,
+            ];
+        }
+
+        $baseScore = (int) ($metadata['base_score'] ?? 10);
+
+        return [
+            'generated_at' => now()->toIso8601String(),
+            'metadata' => [
+                'title' => $metadata['title'] ?? 'JFT-Basic Simulation',
+                'package_slug' => self::RANDOM_GUIDELINE_SLUG,
+                'package_name' => 'Acak Sesuai Pedoman JFT-Basic',
+                'source_file' => 'Sampling acak proporsional per sub-kategori dari seluruh bank soal',
                 'level' => $metadata['level'] ?? 'CEFR A2',
                 'base_score' => $baseScore,
                 'full_max_score' => (int) ($metadata['full_max_score'] ?? 250),

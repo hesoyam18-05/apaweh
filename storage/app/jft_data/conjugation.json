@@ -1,0 +1,836 @@
+{
+  "verb_groups": [
+    {
+      "group": 1,
+      "name": "Kelompok 1 (Godan / う-verb)",
+      "summary": "Kata kerja yang sebelum ます berbunyi deret い (い, ち, り, み, び, に, き, ぎ, し). Contoh: かいます, いきます, のみます, はなします.",
+      "note": "Sebagian kecil kata kerja berakhiran 〜えます atau 〜います yang tampak seperti Kelompok 2 sebenarnya termasuk Kelompok 1, misalnya かえります (pulang), はいります (masuk), はしります (berlari), きります (memotong), しります (tahu)."
+    },
+    {
+      "group": 2,
+      "name": "Kelompok 2 (Ichidan / る-verb)",
+      "summary": "Kata kerja yang sebelum ます berbunyi deret え (misalnya たべます, ねます, おしえます) serta beberapa kata kerja pendek berbunyi い seperti みます, おきます, かります, います, できます.",
+      "note": "Perubahannya paling sederhana: cukup buang ます (atau る pada bentuk kamus), lalu tempelkan akhiran bentuk yang diinginkan."
+    },
+    {
+      "group": 3,
+      "name": "Kelompok 3 (Tidak Beraturan)",
+      "summary": "Hanya terdiri dari dua kata kerja utama: します (melakukan) dan きます (datang), termasuk gabungan kata benda + します seperti べんきょうします, うんてんします.",
+      "note": "Karena jumlahnya hanya dua, cukup dihafalkan langsung bentuk perubahannya."
+    }
+  ],
+  "special_verbs": [
+    {
+      "id": "group2-i",
+      "title": "Kata Kerja Spesial Kelompok 2 (Bunyi い sebelum ます)",
+      "description": "Biasanya bunyi deret い sebelum ます adalah Kelompok 1, tetapi kata-kata di bawah ini termasuk Kelompok 2 (cukup buang ます lalu tambah て / ない / た / る).",
+      "items": [
+        { "masu": "おきます", "kanji": "起きます", "dict": "おきる", "te": "おきて", "nai": "おきない", "meaning": "bangun tidur" },
+        { "masu": "みます", "kanji": "見ます", "dict": "みる", "te": "みて", "nai": "みない", "meaning": "melihat / menonton" },
+        { "masu": "かります", "kanji": "借ります", "dict": "かりる", "te": "かりて", "nai": "かりない", "meaning": "meminjam" },
+        { "masu": "います", "kanji": "居ます", "dict": "いる", "te": "いて", "nai": "いない", "meaning": "ada (makhluk hidup)" },
+        { "masu": "あびます", "kanji": "浴びます", "dict": "あびる", "te": "あびて", "nai": "あびない", "meaning": "mandi" },
+        { "masu": "できます", "kanji": "出来ます", "dict": "できる", "te": "できて", "nai": "できない", "meaning": "bisa / selesai" },
+        { "masu": "おります", "kanji": "降ります", "dict": "おりる", "te": "おりて", "nai": "おりない", "meaning": "turun (kendaraan)" },
+        { "masu": "きます", "kanji": "着ます", "dict": "きる", "te": "きて", "nai": "きない", "meaning": "memakai (baju/atasan)" },
+        { "masu": "たります", "kanji": "足ります", "dict": "たりる", "te": "たりて", "nai": "たりない", "meaning": "cukup" },
+        { "masu": "しんじます", "kanji": "信じます", "dict": "しんじる", "te": "しんじて", "nai": "しんじない", "meaning": "percaya" },
+        { "masu": "すぎます", "kanji": "過ぎます", "dict": "すぎる", "te": "すぎて", "nai": "すぎない", "meaning": "lewat / terlalu" },
+        { "masu": "おちます", "kanji": "落ちます", "dict": "おちる", "te": "おちて", "nai": "おちない", "meaning": "jatuh" }
+      ]
+    },
+    {
+      "id": "group1-ru",
+      "title": "Kata Kerja Kelompok 1 yang Mirip Kelompok 2 (Berakhiran 〜える / 〜いる)",
+      "description": "Bentuk kamusnya berakhiran 〜える atau 〜いる sehingga sering dikira Kelompok 2, padahal perubahannya mengikuti aturan Kelompok 1 (って / らない).",
+      "items": [
+        { "masu": "かえります", "kanji": "帰ります", "dict": "かえる", "te": "かえって", "nai": "かえらない", "meaning": "pulang" },
+        { "masu": "はいります", "kanji": "入ります", "dict": "はいる", "te": "はいって", "nai": "はいらない", "meaning": "masuk" },
+        { "masu": "はしります", "kanji": "走ります", "dict": "はしる", "te": "はしって", "nai": "はしらない", "meaning": "berlari" },
+        { "masu": "きります", "kanji": "切ります", "dict": "きる", "te": "きって", "nai": "きらない", "meaning": "memotong" },
+        { "masu": "しります", "kanji": "知ります", "dict": "しる", "te": "しって", "nai": "しらない", "meaning": "mengetahui" },
+        { "masu": "いります", "kanji": "要ります", "dict": "いる", "te": "いって", "nai": "いらない", "meaning": "memerlukan / butuh" },
+        { "masu": "しゃべります", "kanji": "喋ります", "dict": "しゃべる", "te": "しゃべって", "nai": "しゃべらない", "meaning": "mengobrol" },
+        { "masu": "すべります", "kanji": "滑ります", "dict": "すべる", "te": "すべって", "nai": "すべらない", "meaning": "terpeleset" },
+        { "masu": "へります", "kanji": "減ります", "dict": "へる", "te": "へって", "nai": "へらない", "meaning": "berkurang" }
+      ]
+    },
+    {
+      "id": "irregular-changes",
+      "title": "Pengecualian Perubahan Khusus",
+      "description": "Beberapa kata kerja memiliki bentuk perubahan khusus yang menyimpang dari rumus biasa.",
+      "items": [
+        { "masu": "いきます", "kanji": "行きます", "dict": "いく", "te": "いって (bukan いいて)", "nai": "いかない", "meaning": "pergi (bentuk た = いった)" },
+        { "masu": "あります", "kanji": "有ります", "dict": "ある", "te": "あって", "nai": "ない (bukan あらない)", "meaning": "ada (benda mati)" },
+        { "masu": "くれます", "kanji": "呉れます", "dict": "くれる", "te": "くれて", "nai": "くれない", "meaning": "memberi (bentuk perintah = くれ)" },
+        { "masu": "くださいます", "kanji": "下さいます", "dict": "くださる", "te": "くださって", "nai": "くださらない", "meaning": "memberi (sopan; perintah = ください)" },
+        { "masu": "いらっしゃいます", "kanji": "居らっしゃいます", "dict": "いらっしゃる", "te": "いらっしゃって", "nai": "いらっしゃらない", "meaning": "ada/datang/pergi (sopan; perintah = いらっしゃい)" }
+      ]
+    }
+  ],
+  "arimasu_imasu": {
+    "title": "Tabel Khusus: あります & います (Ada)",
+    "description": "あります dipakai untuk benda mati/tumbuhan (Kelompok 1, negatif biasanya spesial: ない / なかった). います dipakai untuk makhluk hidup seperti orang/hewan (Kelompok 2).",
+    "rows": [
+      {
+        "form": "Bentuk ます (Positif Sopan)",
+        "arimasu": "あります",
+        "imasu": "います",
+        "meaning": "ada"
+      },
+      {
+        "form": "Bentuk Kamus (Positif Biasa)",
+        "arimasu": "ある",
+        "imasu": "いる",
+        "meaning": "ada"
+      },
+      {
+        "form": "Negatif Sopan",
+        "arimasu": "ありません",
+        "imasu": "いません",
+        "meaning": "tidak ada"
+      },
+      {
+        "form": "Negatif Biasa (Bentuk ない)",
+        "arimasu": "ない (spesial)",
+        "imasu": "いない",
+        "meaning": "tidak ada"
+      },
+      {
+        "form": "Lampau Positif Sopan",
+        "arimasu": "ありました",
+        "imasu": "いました",
+        "meaning": "dulu / tadi ada"
+      },
+      {
+        "form": "Lampau Positif Biasa (Bentuk た)",
+        "arimasu": "あった",
+        "imasu": "いた",
+        "meaning": "dulu / tadi ada"
+      },
+      {
+        "form": "Lampau Negatif Sopan",
+        "arimasu": "ありませんでした",
+        "imasu": "いませんでした",
+        "meaning": "dulu / tadi tidak ada"
+      },
+      {
+        "form": "Lampau Negatif Biasa",
+        "arimasu": "なかった (spesial)",
+        "imasu": "いなかった",
+        "meaning": "dulu / tadi tidak ada"
+      },
+      {
+        "form": "Bentuk て",
+        "arimasu": "あって",
+        "imasu": "いて",
+        "meaning": "ada dan ..."
+      }
+    ]
+  },
+  "verb_forms": [
+    {
+      "slug": "te",
+      "name": "Bentuk て",
+      "jp": "てけい（て形）",
+      "meaning": "Menyambung kalimat, meminta tolong (〜てください), sedang berlangsung (〜ています), izin (〜てもいいですか).",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Lihat bunyi sebelum ます:\n• い・ち・り → って\n• み・び・に → んで\n• き → いて (kecuali いきます → いって)\n• ぎ → いで\n• し → して",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かって", "meaning": "membeli" },
+            { "masu": "まちます", "dict": "まつ", "result": "まって", "meaning": "menunggu" },
+            { "masu": "とります", "dict": "とる", "result": "とって", "meaning": "mengambil" },
+            { "masu": "のみます", "dict": "のむ", "result": "のんで", "meaning": "minum" },
+            { "masu": "あそびます", "dict": "あそぶ", "result": "あそんで", "meaning": "bermain" },
+            { "masu": "しにます", "dict": "しぬ", "result": "しんで", "meaning": "meninggal" },
+            { "masu": "かきます", "dict": "かく", "result": "かいて", "meaning": "menulis" },
+            { "masu": "いきます", "dict": "いく", "result": "いって", "meaning": "pergi (pengecualian)" },
+            { "masu": "およぎます", "dict": "およぐ", "result": "およいで", "meaning": "berenang" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなして", "meaning": "berbicara" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます, tambahkan て.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべて", "meaning": "makan" },
+            { "masu": "みます", "dict": "みる", "result": "みて", "meaning": "melihat" },
+            { "masu": "おきます", "dict": "おきる", "result": "おきて", "meaning": "bangun" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → して\nきます → きて",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "して", "meaning": "melakukan" },
+            { "masu": "べんきょうします", "dict": "べんきょうする", "result": "べんきょうして", "meaning": "belajar" },
+            { "masu": "きます", "dict": "くる", "result": "きて", "meaning": "datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "ここに なまえを かいて ください。",
+        "id": "Tolong tulis nama di sini."
+      }
+    },
+    {
+      "slug": "nai",
+      "name": "Bentuk ない",
+      "jp": "ないけい（ない形）",
+      "meaning": "Bentuk negatif biasa (tidak ...). Dipakai untuk larangan halus (〜ないでください), keharusan (〜なければなりません), saran (〜ないほうがいい).",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret あ, lalu tambah ない.\nPengecualian: い → わ (bukan あ), dan あります → ない.",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かわない", "meaning": "tidak membeli" },
+            { "masu": "かきます", "dict": "かく", "result": "かかない", "meaning": "tidak menulis" },
+            { "masu": "およぎます", "dict": "およぐ", "result": "およがない", "meaning": "tidak berenang" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなさない", "meaning": "tidak berbicara" },
+            { "masu": "まちます", "dict": "まつ", "result": "またない", "meaning": "tidak menunggu" },
+            { "masu": "のみます", "dict": "のむ", "result": "のまない", "meaning": "tidak minum" },
+            { "masu": "とります", "dict": "とる", "result": "とらない", "meaning": "tidak mengambil" },
+            { "masu": "あります", "dict": "ある", "result": "ない", "meaning": "tidak ada (pengecualian)" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます, tambahkan ない.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべない", "meaning": "tidak makan" },
+            { "masu": "みます", "dict": "みる", "result": "みない", "meaning": "tidak melihat" },
+            { "masu": "ねます", "dict": "ねる", "result": "ねない", "meaning": "tidak tidur" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → しない\nきます → こない (perhatikan perubahan き menjadi こ)",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "しない", "meaning": "tidak melakukan" },
+            { "masu": "うんてんします", "dict": "うんてんする", "result": "うんてんしない", "meaning": "tidak menyetir" },
+            { "masu": "きます", "dict": "くる", "result": "こない", "meaning": "tidak datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "しゃしんを とらないで ください。",
+        "id": "Tolong jangan mengambil foto."
+      }
+    },
+    {
+      "slug": "ta",
+      "name": "Bentuk た",
+      "jp": "たけい（た形）",
+      "meaning": "Bentuk lampau biasa (sudah ...). Dipakai untuk pengalaman (〜たことがあります), setelah (〜たあとで), pengandaian (〜たら), daftar kegiatan (〜たり〜たり).",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Aturannya sama persis dengan Bentuk て, cukup ganti て → た dan で → だ.\n• い・ち・り → った\n• み・び・に → んだ\n• き → いた (kecuali いきます → いった)\n• ぎ → いだ\n• し → した",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かった", "meaning": "sudah membeli" },
+            { "masu": "まちます", "dict": "まつ", "result": "まった", "meaning": "sudah menunggu" },
+            { "masu": "のみます", "dict": "のむ", "result": "のんだ", "meaning": "sudah minum" },
+            { "masu": "かきます", "dict": "かく", "result": "かいた", "meaning": "sudah menulis" },
+            { "masu": "いきます", "dict": "いく", "result": "いった", "meaning": "sudah pergi (pengecualian)" },
+            { "masu": "およぎます", "dict": "およぐ", "result": "およいだ", "meaning": "sudah berenang" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなした", "meaning": "sudah berbicara" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます, tambahkan た.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべた", "meaning": "sudah makan" },
+            { "masu": "みます", "dict": "みる", "result": "みた", "meaning": "sudah melihat" },
+            { "masu": "おしえます", "dict": "おしえる", "result": "おしえた", "meaning": "sudah mengajar" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → した\nきます → きた",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "した", "meaning": "sudah melakukan" },
+            { "masu": "コピーします", "dict": "コピーする", "result": "コピーした", "meaning": "sudah fotokopi" },
+            { "masu": "きます", "dict": "くる", "result": "きた", "meaning": "sudah datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "にほんへ いった ことが あります。",
+        "id": "Saya pernah pergi ke Jepang."
+      }
+    },
+    {
+      "slug": "kamus",
+      "name": "Bentuk Kamus",
+      "jp": "じしょけい（辞書形）",
+      "meaning": "Bentuk dasar kata kerja yang tercantum di kamus. Dipakai untuk rencana (〜つもりです), kemampuan (〜ことができます), sebelum (〜まえに), dan bentuk biasa.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret う:\nい→う, き→く, ぎ→ぐ, し→す, ち→つ, に→ぬ, び→ぶ, み→む, り→る.",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かう", "meaning": "membeli" },
+            { "masu": "かきます", "dict": "かく", "result": "かく", "meaning": "menulis" },
+            { "masu": "およぎます", "dict": "およぐ", "result": "およぐ", "meaning": "berenang" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなす", "meaning": "berbicara" },
+            { "masu": "まちます", "dict": "まつ", "result": "まつ", "meaning": "menunggu" },
+            { "masu": "のみます", "dict": "のむ", "result": "のむ", "meaning": "minum" },
+            { "masu": "とります", "dict": "とる", "result": "とる", "meaning": "mengambil" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます, tambahkan る.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべる", "meaning": "makan" },
+            { "masu": "みます", "dict": "みる", "result": "みる", "meaning": "melihat" },
+            { "masu": "かります", "dict": "かりる", "result": "かりる", "meaning": "meminjam" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → する\nきます → くる",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "する", "meaning": "melakukan" },
+            { "masu": "りょこうします", "dict": "りょこうする", "result": "りょこうする", "meaning": "berwisata" },
+            { "masu": "きます", "dict": "くる", "result": "くる", "meaning": "datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "ねる まえに、はを みがきます。",
+        "id": "Sebelum tidur, saya menggosok gigi."
+      }
+    },
+    {
+      "slug": "kanou",
+      "name": "かのうけい (Potensial)",
+      "jp": "かのうけい（可能形）",
+      "meaning": "Menyatakan kemampuan atau kemungkinan ('bisa ...'). Objeknya biasanya memakai partikel が. Semua hasil bentuk potensial berubah sifat menjadi Kelompok 2.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret え, lalu tambah る (bentuk sopan: ＋ます).\nい→える, き→ける, ぎ→げる, し→せる, ち→てる, び→べる, み→める, り→れる.",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かえる（かえます）", "meaning": "bisa membeli" },
+            { "masu": "かきます", "dict": "かく", "result": "かける（かけます）", "meaning": "bisa menulis" },
+            { "masu": "およぎます", "dict": "およぐ", "result": "およげる（およげます）", "meaning": "bisa berenang" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなせる（はなせます）", "meaning": "bisa berbicara" },
+            { "masu": "のみます", "dict": "のむ", "result": "のめる（のめます）", "meaning": "bisa minum" },
+            { "masu": "とります", "dict": "とる", "result": "とれる（とれます）", "meaning": "bisa mengambil" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan られる (bentuk sopan: られます).\nCatatan: dalam percakapan santai sering disingkat jadi れる (misalnya たべれる), tetapi untuk ujian gunakan られる.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべられる（たべられます）", "meaning": "bisa makan" },
+            { "masu": "みます", "dict": "みる", "result": "みられる（みられます）", "meaning": "bisa melihat" },
+            { "masu": "おぼえます", "dict": "おぼえる", "result": "おぼえられる（おぼえられます）", "meaning": "bisa menghafal" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → できる（できます）\nきます → こられる（こられます）",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "できる（できます）", "meaning": "bisa melakukan" },
+            { "masu": "うんてんします", "dict": "うんてんする", "result": "うんてんできる（うんてんできます）", "meaning": "bisa menyetir" },
+            { "masu": "きます", "dict": "くる", "result": "こられる（こられます）", "meaning": "bisa datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "にほんごが すこし はなせます。",
+        "id": "Saya bisa berbicara bahasa Jepang sedikit."
+      }
+    },
+    {
+      "slug": "ikou",
+      "name": "いこうけい (Ajakan / Kehendak)",
+      "jp": "いこうけい（意向形）",
+      "meaning": "Bentuk biasa dari 〜ましょう ('ayo ...'). Juga dipakai untuk menyatakan niat/rencana dalam pola 〜とおもっています.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret お, lalu tambah う.\nい→おう, き→こう, ぎ→ごう, し→そう, ち→とう, び→ぼう, み→もう, り→ろう.",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かおう", "meaning": "ayo beli / berniat beli" },
+            { "masu": "いきます", "dict": "いく", "result": "いこう", "meaning": "ayo pergi" },
+            { "masu": "およぎます", "dict": "およぐ", "result": "およごう", "meaning": "ayo berenang" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなそう", "meaning": "ayo bicara" },
+            { "masu": "まちます", "dict": "まつ", "result": "まとう", "meaning": "ayo tunggu" },
+            { "masu": "のみます", "dict": "のむ", "result": "のもう", "meaning": "ayo minum" },
+            { "masu": "かえります", "dict": "かえる", "result": "かえろう", "meaning": "ayo pulang" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan よう.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべよう", "meaning": "ayo makan" },
+            { "masu": "みます", "dict": "みる", "result": "みよう", "meaning": "ayo lihat" },
+            { "masu": "ねます", "dict": "ねる", "result": "ねよう", "meaning": "ayo tidur" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → しよう\nきます → こよう",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "しよう", "meaning": "ayo lakukan" },
+            { "masu": "べんきょうします", "dict": "べんきょうする", "result": "べんきょうしよう", "meaning": "ayo belajar" },
+            { "masu": "きます", "dict": "くる", "result": "こよう", "meaning": "ayo datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "らいねん にほんへ いこうと おもっています。",
+        "id": "Tahun depan saya berniat pergi ke Jepang."
+      }
+    },
+    {
+      "slug": "meirei",
+      "name": "めいれいけい (Perintah)",
+      "jp": "めいれいけい（命令形）",
+      "meaning": "Perintah langsung dan tegas ('lakukan!'). Banyak muncul pada rambu lalu lintas, keadaan darurat, teriakan semangat (がんばれ!), atau ucapan atasan/pria ke teman dekat.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret え.\nい→え, き→け, ぎ→げ, し→せ, ち→て, び→べ, み→め, り→れ.",
+          "examples": [
+            { "masu": "いきます", "dict": "いく", "result": "いけ", "meaning": "pergi!" },
+            { "masu": "かきます", "dict": "かく", "result": "かけ", "meaning": "tulis!" },
+            { "masu": "いそぎます", "dict": "いそぐ", "result": "いそげ", "meaning": "cepatlah!" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなせ", "meaning": "bicara!" },
+            { "masu": "まちます", "dict": "まつ", "result": "まて", "meaning": "tunggu!" },
+            { "masu": "のみます", "dict": "のむ", "result": "のめ", "meaning": "minum!" },
+            { "masu": "がんばります", "dict": "がんばる", "result": "がんばれ", "meaning": "semangat!" },
+            { "masu": "とまります", "dict": "とまる", "result": "とまれ", "meaning": "berhenti! (rambu)" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan ろ.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべろ", "meaning": "makan!" },
+            { "masu": "みます", "dict": "みる", "result": "みろ", "meaning": "lihat!" },
+            { "masu": "おきます", "dict": "おきる", "result": "おきろ", "meaning": "bangun!" },
+            { "masu": "にげます", "dict": "にげる", "result": "にげろ", "meaning": "lari / menyelamatkan diri!" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → しろ\nきます → こい",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "しろ", "meaning": "lakukan!" },
+            { "masu": "べんきょうします", "dict": "べんきょうする", "result": "べんきょうしろ", "meaning": "belajar!" },
+            { "masu": "きます", "dict": "くる", "result": "こい", "meaning": "kemari!" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "あそこに「とまれ」と かいて あります。",
+        "id": "Di sana tertulis 'BERHENTI'."
+      }
+    },
+    {
+      "slug": "kinshi",
+      "name": "きんしけい (Larangan)",
+      "jp": "きんしけい（禁止形）",
+      "meaning": "Larangan keras ('jangan ...!'). Sering terlihat pada papan larangan/peringatan atau situasi berbahaya.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Bentuk kamus + な. (Sangat mudah, tidak ada pengecualian!)",
+          "examples": [
+            { "masu": "はいります", "dict": "はいる", "result": "はいるな", "meaning": "dilarang masuk!" },
+            { "masu": "さわります", "dict": "さわる", "result": "さわるな", "meaning": "jangan sentuh!" },
+            { "masu": "いきます", "dict": "いく", "result": "いくな", "meaning": "jangan pergi!" },
+            { "masu": "のみます", "dict": "のむ", "result": "のむな", "meaning": "jangan minum!" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Bentuk kamus + な.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべるな", "meaning": "jangan makan!" },
+            { "masu": "みます", "dict": "みる", "result": "みるな", "meaning": "jangan lihat!" },
+            { "masu": "わすれます", "dict": "わすれる", "result": "わすれるな", "meaning": "jangan lupa!" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "する → するな\nくる → くるな",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "するな", "meaning": "jangan lakukan!" },
+            { "masu": "しんぱいします", "dict": "しんぱいする", "result": "しんぱいするな", "meaning": "jangan khawatir!" },
+            { "masu": "きます", "dict": "くる", "result": "くるな", "meaning": "jangan datang!" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "あぶないですから、きかいに さわるな。",
+        "id": "Karena berbahaya, jangan sentuh mesin!"
+      }
+    },
+    {
+      "slug": "jouken",
+      "name": "じょうけんけい (Pengandaian / ば)",
+      "jp": "じょうけんけい（条件形・ば形）",
+      "meaning": "Menyatakan syarat ('kalau / jika ...'). Contoh: kalau dipencet, kalau murah, bagaimana sebaiknya (〜ばいいですか).",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret え, lalu tambah ば.\nい→えば, き→けば, ぎ→げば, し→せば, ち→てば, び→べば, み→めば, り→れば.",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かえば", "meaning": "kalau membeli" },
+            { "masu": "いきます", "dict": "いく", "result": "いけば", "meaning": "kalau pergi" },
+            { "masu": "いそぎます", "dict": "いそぐ", "result": "いそげば", "meaning": "kalau buru-buru" },
+            { "masu": "おします", "dict": "おす", "result": "おせば", "meaning": "kalau menekan" },
+            { "masu": "まちます", "dict": "まつ", "result": "まてば", "meaning": "kalau menunggu" },
+            { "masu": "のみます", "dict": "のむ", "result": "のめば", "meaning": "kalau minum" },
+            { "masu": "とります", "dict": "とる", "result": "とれば", "meaning": "kalau mengambil" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan れば.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべれば", "meaning": "kalau makan" },
+            { "masu": "みます", "dict": "みる", "result": "みれば", "meaning": "kalau melihat" },
+            { "masu": "しらべます", "dict": "しらべる", "result": "しらべれば", "meaning": "kalau memeriksa" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → すれば\nきます → くれば",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "すれば", "meaning": "kalau melakukan" },
+            { "masu": "れんしゅうします", "dict": "れんしゅうする", "result": "れんしゅうすれば", "meaning": "kalau berlatih" },
+            { "masu": "きます", "dict": "くる", "result": "くれば", "meaning": "kalau datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "この ボタンを おせば、おゆが でます。",
+        "id": "Kalau menekan tombol ini, air panas keluar."
+      }
+    },
+    {
+      "slug": "ukemi",
+      "name": "うけみ (Pasif)",
+      "jp": "うけみけい（受身形）",
+      "meaning": "Kalimat pasif ('di-...'). Pelaku ditandai dengan partikel に. Sering juga dipakai untuk pasif dirugikan (misalnya kehujanan: あめに ふられました). Hasilnya bersifat Kelompok 2.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret あ, lalu tambah れる (sopan: れます).\nPengecualian: い → わ (misalnya かいます → かわれる).",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かわれる（かわれます）", "meaning": "dibeli" },
+            { "masu": "かきます", "dict": "かく", "result": "かかれる（かかれます）", "meaning": "ditulis" },
+            { "masu": "よびます", "dict": "よぶ", "result": "よばれる（よばれます）", "meaning": "dipanggil" },
+            { "masu": "ふみます", "dict": "ふむ", "result": "ふまれる（ふまれます）", "meaning": "diinjak" },
+            { "masu": "しかります", "dict": "しかる", "result": "しかられる（しかられます）", "meaning": "dimarahi" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなされる（はなされます）", "meaning": "dibicarakan" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan られる (sopan: られます).\nCatatan: bentuknya sama dengan かのうけい, dibedakan dari konteks dan partikel に.",
+          "examples": [
+            { "masu": "ほめます", "dict": "ほめる", "result": "ほめられる（ほめられます）", "meaning": "dipuji" },
+            { "masu": "たべます", "dict": "たべる", "result": "たべられる（たべられます）", "meaning": "dimakan" },
+            { "masu": "みます", "dict": "みる", "result": "みられる（みられます）", "meaning": "dilihat" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → される（されます）\nきます → こられる（こられます）",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "される（されます）", "meaning": "dilakukan" },
+            { "masu": "しょうたいします", "dict": "しょうたいする", "result": "しょうたいされる", "meaning": "diundang" },
+            { "masu": "きます", "dict": "くる", "result": "こられる（こられます）", "meaning": "didatangi" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "でんしゃの なかで あしを ふまれました。",
+        "id": "Kaki saya terinjak di dalam kereta."
+      }
+    },
+    {
+      "slug": "shieki",
+      "name": "しえき (Kausatif / Menyuruh)",
+      "jp": "しえきけい（使役形）",
+      "meaning": "Menyuruh atau mengizinkan orang lain melakukan sesuatu ('menyuruh ...' / 'membiarkan ...'). Juga dipakai untuk meminta izin secara sopan: 〜させてください. Hasilnya bersifat Kelompok 2.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Ubah bunyi deret い sebelum ます menjadi deret あ, lalu tambah せる (sopan: せます).\nPengecualian: い → わ (misalnya かいます → かわせる).",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かわせる（かわせます）", "meaning": "menyuruh membeli" },
+            { "masu": "いきます", "dict": "いく", "result": "いかせる（いかせます）", "meaning": "menyuruh/mengizinkan pergi" },
+            { "masu": "かきます", "dict": "かく", "result": "かかせる（かかせます）", "meaning": "menyuruh menulis" },
+            { "masu": "のみます", "dict": "のむ", "result": "のませる（のませます）", "meaning": "menyuruh minum" },
+            { "masu": "やすみます", "dict": "やすむ", "result": "やすませる（やすませます）", "meaning": "mengizinkan istirahat" },
+            { "masu": "まちます", "dict": "まつ", "result": "またせる（またせます）", "meaning": "membuat menunggu" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan させる (sopan: させます).",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべさせる（たべさせます）", "meaning": "menyuruh makan" },
+            { "masu": "みます", "dict": "みる", "result": "みさせる（みさせます）", "meaning": "memperlihatkan / menyuruh lihat" },
+            { "masu": "やめます", "dict": "やめる", "result": "やめさせる（やめさせます）", "meaning": "menyuruh berhenti" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → させる（させます）\nきます → こさせる（こさせます）",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "させる（させます）", "meaning": "menyuruh melakukan" },
+            { "masu": "そうじします", "dict": "そうじする", "result": "そうじさせる", "meaning": "menyuruh bersih-bersih" },
+            { "masu": "きます", "dict": "くる", "result": "こさせる（こさせます）", "meaning": "menyuruh datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "あした やすませて いただけませんか。",
+        "id": "Bolehkah saya meminta izin libur besok?"
+      }
+    },
+    {
+      "slug": "shieki-ukemi",
+      "name": "Kombinasi しえきーうけみ",
+      "jp": "しえきうけみけい（使役受身形）",
+      "meaning": "Kausatif pasif ('disuruh / dipaksa melakukan ...'). Menunjukkan bahwa pembicara terpaksa atau diminta melakukan sesuatu oleh orang lain (ditandai partikel に).",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Cara lengkap: bentuk しえき (〜せる) → ubah menjadi 〜せられる.\nCara singkat (sering dipakai): ubah bunyi い menjadi あ + される.\nPengecualian: kata kerja berakhiran す (seperti はなします) HANYA memakai 〜させられる (tidak disingkat).",
+          "examples": [
+            { "masu": "かいます", "dict": "かう", "result": "かわされる / かわせられる", "meaning": "disuruh membeli" },
+            { "masu": "いきます", "dict": "いく", "result": "いかされる / いかせられる", "meaning": "disuruh pergi" },
+            { "masu": "かきます", "dict": "かく", "result": "かかされる / かかせられる", "meaning": "disuruh menulis" },
+            { "masu": "のみます", "dict": "のむ", "result": "のまされる / のませられる", "meaning": "disuruh minum" },
+            { "masu": "まちます", "dict": "まつ", "result": "またされる / またせられる", "meaning": "dibuat menunggu" },
+            { "masu": "はなします", "dict": "はなす", "result": "はなさせられる (tidak disingkat)", "meaning": "disuruh berbicara" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Buang ます (atau る), tambahkan させられる (sopan: させられます). Tidak ada bentuk singkat.",
+          "examples": [
+            { "masu": "たべます", "dict": "たべる", "result": "たべさせられる（たべさせられます）", "meaning": "disuruh makan" },
+            { "masu": "おぼえます", "dict": "おぼえる", "result": "おぼえさせられる", "meaning": "disuruh menghafal" },
+            { "masu": "みます", "dict": "みる", "result": "みさせられる", "meaning": "disuruh melihat" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → させられる（させられます）\nきます → こさせられる（こさせられます）",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "させられる（させられます）", "meaning": "disuruh melakukan" },
+            { "masu": "ざんぎょうします", "dict": "ざんぎょうする", "result": "ざんぎょうさせられる", "meaning": "disuruh lembur" },
+            { "masu": "きます", "dict": "くる", "result": "こさせられる（こさせられます）", "meaning": "disuruh datang" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "ぶちょうに ながい レポートを かかされました。",
+        "id": "Saya disuruh kepala bagian menulis laporan yang panjang."
+      }
+    },
+    {
+      "slug": "kenjougo",
+      "name": "けんじょうご (Bahasa Merendah)",
+      "jp": "けんじょうご（謙譲語）",
+      "meaning": "Bahasa sopan yang merendahkan tindakan diri sendiri untuk menghormati lawan bicara (atasan, tamu, pelanggan). Ada pola umum お〜します / ご〜します dan beberapa kata kerja khusus.",
+      "groups": [
+        {
+          "group": 1,
+          "rule": "Pola umum: お + [kata kerja tanpa ます] + します (atau いたします).\nUntuk beberapa kata kerja umum, gunakan kata kerja khusus kenjougo (lihat contoh).",
+          "examples": [
+            { "masu": "もちます", "dict": "もつ", "result": "おもちします", "meaning": "membawakan (untuk Anda)" },
+            { "masu": "まちます", "dict": "まつ", "result": "おまちします", "meaning": "menunggu (Anda)" },
+            { "masu": "いきます", "dict": "いく", "result": "まいります (khusus)", "meaning": "pergi" },
+            { "masu": "いいます", "dict": "いう", "result": "もうします (khusus)", "meaning": "mengatakan / bernama" },
+            { "masu": "ききます", "dict": "きく", "result": "うかがいます (khusus)", "meaning": "bertanya / mendengar" },
+            { "masu": "あいます", "dict": "あう", "result": "おめにかかります (khusus)", "meaning": "bertemu" },
+            { "masu": "しっています", "dict": "しる", "result": "ぞんじております (khusus)", "meaning": "mengetahui" }
+          ]
+        },
+        {
+          "group": 2,
+          "rule": "Pola umum: お + [kata kerja tanpa ます] + します.\nCatatan: kata kerja 1 suku kata sebelum ます (seperti みます, います, ねます) tidak memakai pola お〜します, melainkan bentuk khusus.",
+          "examples": [
+            { "masu": "しらべます", "dict": "しらべる", "result": "おしらべします", "meaning": "memeriksa (untuk Anda)" },
+            { "masu": "つたえます", "dict": "つたえる", "result": "おつたえします", "meaning": "menyampaikan" },
+            { "masu": "みます", "dict": "みる", "result": "はいけんします (khusus)", "meaning": "melihat" },
+            { "masu": "たべます", "dict": "たべる", "result": "いただきます (khusus)", "meaning": "makan / menerima" },
+            { "masu": "います", "dict": "いる", "result": "おります (khusus)", "meaning": "ada / berada" },
+            { "masu": "あげます", "dict": "あげる", "result": "さしあげます (khusus)", "meaning": "memberi" }
+          ]
+        },
+        {
+          "group": 3,
+          "rule": "します → いたします\nきます → まいります\n[Kata benda kanji + します] → ご + [kata benda] + します (atau いたします).",
+          "examples": [
+            { "masu": "します", "dict": "する", "result": "いたします", "meaning": "melakukan" },
+            { "masu": "きます", "dict": "くる", "result": "まいります", "meaning": "datang" },
+            { "masu": "あんないします", "dict": "あんないする", "result": "ごあんないします", "meaning": "memandu" },
+            { "masu": "れんらくします", "dict": "れんらくする", "result": "ごれんらくします", "meaning": "menghubungi" },
+            { "masu": "せつめいします", "dict": "せつめいする", "result": "ごせつめいいたします", "meaning": "menjelaskan" }
+          ]
+        }
+      ],
+      "sample_sentence": {
+        "jp": "おにもつを おもちします。",
+        "id": "Biar saya bawakan barang bawaan Anda."
+      }
+    }
+  ],
+  "adjectives": {
+    "i_adj": {
+      "name": "Kata Sifat い（い形容詞）",
+      "description": "Kata sifat yang berakhiran huruf い (contoh: あつい, さむい, おおきい, おいしい, たかい). Huruf い terakhir berubah sesuai bentuknya.",
+      "exception": "Pengecualian penting: いい (bagus/baik) berubah dari akar よい → よくない (tidak bagus), よかった (bagus - lampau), よくなかった (tidak bagus - lampau), よくて (bagus dan...), よければ (kalau bagus).",
+      "rows": [
+        {
+          "form": "Positif (Sekarang)",
+          "rule": "Tetap 〜い (sopan: ＋です)",
+          "polite": "たかいです",
+          "plain": "たかい",
+          "meaning": "mahal / tinggi"
+        },
+        {
+          "form": "Negatif (Sekarang)",
+          "rule": "い → くない (sopan: ＋です / くありません)",
+          "polite": "たかくないです / たかくありません",
+          "plain": "たかくない",
+          "meaning": "tidak mahal"
+        },
+        {
+          "form": "Lampau Positif",
+          "rule": "い → かった (sopan: ＋です)",
+          "polite": "たかかったです",
+          "plain": "たかった",
+          "meaning": "dulu mahal"
+        },
+        {
+          "form": "Lampau Negatif",
+          "rule": "い → くなかった (sopan: ＋です / くありませんでした)",
+          "polite": "たかくなかったです / たかくありませんでした",
+          "plain": "たかくなかった",
+          "meaning": "dulu tidak mahal"
+        },
+        {
+          "form": "Bentuk て (Menyambung)",
+          "rule": "い → くて",
+          "polite": "たかくて、...",
+          "plain": "たかくて、...",
+          "meaning": "mahal dan ..."
+        },
+        {
+          "form": "Menjadi Kata Keterangan (+ Kata Kerja)",
+          "rule": "い → く + kata kerja",
+          "polite": "たかく なります",
+          "plain": "たかく なる",
+          "meaning": "menjadi mahal"
+        },
+        {
+          "form": "Menerangkan Kata Benda",
+          "rule": "Langsung 〜い + kata benda",
+          "polite": "たかい くるま",
+          "plain": "たかい くるま",
+          "meaning": "mobil yang mahal"
+        },
+        {
+          "form": "Pengandaian (ば)",
+          "rule": "い → ければ",
+          "polite": "たかければ",
+          "plain": "たかければ",
+          "meaning": "kalau mahal"
+        }
+      ],
+      "examples": [
+        { "word": "あつい", "meaning": "panas", "neg": "あつくない", "past": "あつかった", "past_neg": "あつくなかった", "te": "あつくて" },
+        { "word": "おいしい", "meaning": "enak", "neg": "おいしくない", "past": "おいしかった", "past_neg": "おいしくなかった", "te": "おいしくて" },
+        { "word": "いそがしい", "meaning": "sibuk", "neg": "いそがしくない", "past": "いそがしかった", "past_neg": "いそがしくなかった", "te": "いそがしくて" },
+        { "word": "いい (pengecualian)", "meaning": "bagus", "neg": "よくない", "past": "よかった", "past_neg": "よくなかった", "te": "よくて" }
+      ]
+    },
+    "na_adj": {
+      "name": "Kata Sifat な（な形容詞）",
+      "description": "Kata sifat yang memakai な saat menerangkan kata benda (contoh: しずか, げんき, べんり, ひま). Pola perubahannya sama dengan kata benda.",
+      "exception": "Hati-hati: ada kata sifat な yang berakhiran bunyi い, misalnya きれい (cantik/bersih), ゆうめい (terkenal), きらい (tidak suka), ていねい (sopan). Meski berakhiran い, semuanya berubah seperti kata sifat な (きれいじゃない, きれいな へや).",
+      "rows": [
+        {
+          "form": "Positif (Sekarang)",
+          "rule": "Sopan: ＋です | Biasa: ＋だ",
+          "polite": "しずかです",
+          "plain": "しずかだ",
+          "meaning": "tenang / sepi"
+        },
+        {
+          "form": "Negatif (Sekarang)",
+          "rule": "Sopan: ＋じゃありません / ではありません | Biasa: ＋じゃない",
+          "polite": "しずかじゃありません",
+          "plain": "しずかじゃない",
+          "meaning": "tidak tenang"
+        },
+        {
+          "form": "Lampau Positif",
+          "rule": "Sopan: ＋でした | Biasa: ＋だった",
+          "polite": "しずかでした",
+          "plain": "しずかだった",
+          "meaning": "dulu tenang"
+        },
+        {
+          "form": "Lampau Negatif",
+          "rule": "Sopan: ＋じゃありませんでした | Biasa: ＋じゃなかった",
+          "polite": "しずかじゃありませんでした",
+          "plain": "しずかじゃなかった",
+          "meaning": "dulu tidak tenang"
+        },
+        {
+          "form": "Bentuk て (Menyambung)",
+          "rule": "＋で",
+          "polite": "しずかで、...",
+          "plain": "しずかで、...",
+          "meaning": "tenang dan ..."
+        },
+        {
+          "form": "Menjadi Kata Keterangan (+ Kata Kerja)",
+          "rule": "＋に + kata kerja",
+          "polite": "しずかに なります",
+          "plain": "しずかに なる",
+          "meaning": "menjadi tenang"
+        },
+        {
+          "form": "Menerangkan Kata Benda",
+          "rule": "＋な + kata benda",
+          "polite": "しずかな まち",
+          "plain": "しずかな まち",
+          "meaning": "kota yang tenang"
+        },
+        {
+          "form": "Pengandaian (なら)",
+          "rule": "＋なら (atau ＋であれば)",
+          "polite": "しずかなら",
+          "plain": "しずかなら",
+          "meaning": "kalau tenang"
+        }
+      ],
+      "examples": [
+        { "word": "しずか", "meaning": "tenang", "neg": "しずかじゃない", "past": "しずかだった", "past_neg": "しずかじゃなかった", "te": "しずかで" },
+        { "word": "べんり", "meaning": "praktis", "neg": "べんりじゃない", "past": "べんりだった", "past_neg": "べんりじゃなかった", "te": "べんりで" },
+        { "word": "げんき", "meaning": "sehat", "neg": "げんきじゃない", "past": "げんきだった", "past_neg": "げんきじゃなかった", "te": "げんきで" },
+        { "word": "きれい (hati-hati)", "meaning": "bersih/cantik", "neg": "きれいじゃない", "past": "きれいだった", "past_neg": "きれいじゃなかった", "te": "きれいで" }
+      ]
+    }
+  }
+}

@@ -3,81 +3,73 @@
 @section('title', 'List Kosakata (Kotoba) — JFT-Basic')
 
 @section('content')
-<nav aria-label="Materi kosakata" class="mx-auto grid max-w-7xl grid-cols-2 gap-2 px-4 pt-5 sm:flex sm:px-6 sm:pt-8 lg:px-8
-                                       [&>a]:flex [&>a]:min-h-11 [&>a]:items-center [&>a]:justify-center [&>a]:text-center">
-    <a href="{{ route('study.kotoba') }}" @if (isset($bookDays)) aria-current="page" @endif
-       @class(['rounded-xl px-4 py-2 text-sm font-semibold', 'bg-slate-900 text-white' => isset($bookDays), 'border border-stone-200 bg-white text-slate-700 hover:bg-stone-100' => !isset($bookDays)])>
-        Kotoba Buku JFT
-    </a>
-    <a href="{{ route('study.kotoba', ['mode' => 'regular']) }}" @if (!isset($bookDays)) aria-current="page" @endif
-       @class(['rounded-xl px-4 py-2 text-sm font-semibold', 'bg-slate-900 text-white' => !isset($bookDays), 'border border-stone-200 bg-white text-slate-700 hover:bg-stone-100' => isset($bookDays)])>
-        Kosakata JFT-Basic
-    </a>
-</nav>
+<div class="mx-auto max-w-6xl px-4 pt-6 sm:px-6 sm:pt-10 lg:px-8">
+    <div class="border-b border-stone-300 pb-5">
+        <div class="flex items-center gap-2 text-xs font-semibold text-stone-500">
+            <a href="{{ route('home') }}" class="hover:text-red-800 hover:underline">Beranda</a>
+            <span>/</span>
+            <span class="text-red-800">Kotoba</span>
+        </div>
+        <h1 class="mt-2 text-2xl font-extrabold text-stone-900 sm:text-3xl">Kosakata JFT-Basic (Kotoba)</h1>
+        <p class="mt-1 max-w-2xl text-sm text-stone-600">
+            Pelajari kosakata buku JFT per hari atau jelajahi daftar kosakata lengkap dengan filter topik dan mode hafalan.
+        </p>
+
+        <nav aria-label="Materi kosakata" class="mt-5 -mb-5 flex flex-wrap gap-x-6 gap-y-1">
+            <a href="{{ route('study.kotoba') }}" @if (isset($bookDays)) aria-current="page" @endif
+               @class(['inline-flex min-h-11 items-center border-b-2 px-1 text-sm font-semibold transition', 'border-red-800 text-stone-900' => isset($bookDays), 'border-transparent text-stone-500 hover:text-stone-900' => !isset($bookDays)])>
+                Kotoba Buku JFT
+            </a>
+            <a href="{{ route('study.kotoba', ['mode' => 'regular']) }}" @if (!isset($bookDays)) aria-current="page" @endif
+               @class(['inline-flex min-h-11 items-center border-b-2 px-1 text-sm font-semibold transition', 'border-red-800 text-stone-900' => !isset($bookDays), 'border-transparent text-stone-500 hover:text-stone-900' => isset($bookDays)])>
+                Kosakata JFT-Basic
+            </a>
+        </nav>
+    </div>
+</div>
 
 @isset($bookDays)
     @include('study.kotoba-book')
 @else
-<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5 sm:py-8"
+<div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8"
      x-data="kotobaApp({{ \Illuminate\Support\Js::from($kotobaList) }})">
 
-    <!-- Header -->
-    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
-        <div>
-            <div class="flex items-center gap-2 text-xs font-semibold text-indigo-600 uppercase tracking-wider">
-                <a href="{{ route('home') }}" class="hover:underline">Beranda</a>
-                <span>/</span>
-                <span>List Kosakata</span>
-            </div>
-            <h1 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">Kosakata JFT-Basic (Kotoba)</h1>
-            <p class="text-sm text-slate-500 mt-1">Cari kata, filter berdasarkan topik atau jenis kata, dan aktifkan mode sembunyikan arti untuk latihan hafalan.</p>
-        </div>
+    <!-- Toolbar Toggle -->
+    <div class="mb-4 flex flex-col items-stretch justify-between gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+        <button @click="toggleHideMeaning()" type="button"
+                :aria-pressed="hideMeaning"
+                :class="hideMeaning ? 'border-red-800 bg-red-800 text-white' : 'border-stone-300 bg-white text-stone-800 hover:border-stone-500'"
+                class="min-h-11 border px-4 py-2 text-xs font-semibold transition sm:text-sm">
+            <span x-text="hideMeaning ? 'Tampilkan Semua Arti' : 'Sembunyikan Arti (Hafalan)'"></span>
+        </button>
 
-        <!-- Toolbar Toggle -->
-        <div class="flex flex-col items-stretch gap-2.5 sm:flex-row sm:flex-wrap sm:items-center [&_button]:min-h-11">
-            <!-- Toggle Hide Meaning -->
-            <button @click="toggleHideMeaning()" type="button"
-                    :class="hideMeaning ? 'bg-amber-500 text-white border-amber-500 shadow-sm' : 'bg-white text-slate-700 border-stone-200 hover:bg-stone-100'"
-                    class="inline-flex items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition">
-                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path x-show="!hideMeaning" stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
-                    <path x-show="hideMeaning" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                    <path x-show="hideMeaning" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                </svg>
-                <span x-text="hideMeaning ? 'Tampilkan Semua Arti' : 'Sembunyikan Arti (Hafalan)'"></span>
+        <!-- View Mode Toggle -->
+        <div class="grid grid-cols-2 gap-1 sm:inline-flex">
+            <button @click="viewMode = 'table'" type="button"
+                    :class="viewMode === 'table' ? 'border-stone-900 bg-stone-900 text-white' : 'border-stone-300 bg-white text-stone-700 hover:border-stone-500'"
+                    class="min-h-10 border px-4 py-1.5 text-xs font-semibold transition">
+                Tabel
             </button>
-
-            <!-- View Mode Toggle -->
-            <div class="grid grid-cols-2 rounded-xl border border-stone-200 bg-white p-1 sm:inline-flex">
-                <button @click="viewMode = 'table'" type="button"
-                        :class="viewMode === 'table' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'"
-                        class="rounded-lg px-3 py-1.5 text-xs font-semibold transition">
-                    Tabel
-                </button>
-                <button @click="viewMode = 'grid'" type="button"
-                        :class="viewMode === 'grid' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'"
-                        class="rounded-lg px-3 py-1.5 text-xs font-semibold transition">
-                    Kartu
-                </button>
-            </div>
+            <button @click="viewMode = 'grid'" type="button"
+                    :class="viewMode === 'grid' ? 'border-stone-900 bg-stone-900 text-white' : 'border-stone-300 bg-white text-stone-700 hover:border-stone-500'"
+                    class="min-h-10 border px-4 py-1.5 text-xs font-semibold transition">
+                Kartu
+            </button>
         </div>
     </div>
 
     <!-- Search & Filter Panel -->
-    <div class="rounded-2xl border border-stone-200 bg-white p-4 shadow-sm mb-6">
-        <div class="grid grid-cols-1 gap-3 md:grid-cols-12">
-            <div class="md:col-span-6 relative">
-                <svg class="pointer-events-none absolute left-3.5 top-3 h-5 w-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
+    <div class="mb-6 border border-stone-300 bg-[#fbf9f4] p-3.5 sm:p-4">
+        <div class="grid grid-cols-1 gap-2.5 md:grid-cols-12">
+            <div class="min-w-0 md:col-span-6">
                 <input x-model.debounce.150ms="search" type="text"
                        placeholder="Cari kata Jepang, hiragana, romaji, atau arti..."
-                       class="min-h-11 w-full rounded-xl border border-stone-200 bg-stone-50 pl-10 pr-4 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:bg-white focus:outline-none sm:text-sm">
+                       class="min-h-11 w-full border border-stone-300 bg-white px-3.5 py-2 text-sm text-stone-900 placeholder:text-stone-400 focus:border-red-800 focus:outline-none">
             </div>
 
-            <div class="md:col-span-3">
+            <div class="min-w-0 md:col-span-3">
                 <select x-model="selectedCategory"
-                        class="min-h-11 w-full rounded-xl border border-stone-200 bg-stone-50 px-3.5 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:bg-white focus:outline-none sm:text-sm">
+                        class="min-h-11 w-full border border-stone-300 bg-white px-3 py-2 text-sm text-stone-900 focus:border-red-800 focus:outline-none">
                     <option value="">Semua Jenis Kata</option>
                     @foreach($categories as $category)
                         <option value="{{ $category }}">{{ $category }}</option>
@@ -85,9 +77,9 @@
                 </select>
             </div>
 
-            <div class="md:col-span-3">
+            <div class="min-w-0 md:col-span-3">
                 <select x-model="selectedTopic"
-                        class="min-h-11 w-full rounded-xl border border-stone-200 bg-stone-50 px-3.5 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:bg-white focus:outline-none sm:text-sm">
+                        class="min-h-11 w-full border border-stone-300 bg-white px-3 py-2 text-sm text-stone-900 focus:border-red-800 focus:outline-none">
                     <option value="">Semua Topik</option>
                     @foreach($topics as $topic)
                         <option value="{{ $topic }}">{{ $topic }}</option>
@@ -96,10 +88,10 @@
             </div>
         </div>
 
-        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-            <span>Ditemukan <strong class="text-slate-800" x-text="filteredItems.length"></strong> dari <span x-text="items.length"></span> kosakata</span>
+        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-600">
+            <span>Ditemukan <strong class="text-stone-900" x-text="filteredItems.length"></strong> dari <span x-text="items.length"></span> kosakata</span>
             <button x-show="search || selectedCategory || selectedTopic" x-cloak @click="resetFilters()" type="button"
-                    class="font-semibold text-rose-600 hover:underline">
+                    class="font-semibold text-red-800 hover:underline">
                 Reset Filter
             </button>
         </div>
@@ -107,43 +99,54 @@
 
     <!-- TABLE VIEW -->
     <div x-show="viewMode === 'table' && filteredItems.length > 0" x-cloak
-         x-ref="vocabularyTable" class="scroll-mt-4 overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm">
+         x-ref="vocabularyTable" class="scroll-mt-4 overflow-hidden border border-stone-300 bg-white">
         <div class="overflow-x-auto">
             <table role="table" class="block w-full divide-y divide-stone-200 text-sm lg:table">
-                <thead role="rowgroup" class="sr-only bg-stone-50 text-left text-xs font-bold uppercase tracking-wider text-slate-500 lg:not-sr-only lg:table-header-group">
+                <thead role="rowgroup" class="sr-only border-b border-stone-300 bg-[#fbf9f4] text-left text-xs font-semibold uppercase tracking-wider text-stone-500 lg:not-sr-only lg:table-header-group">
                     <tr role="row">
-                        <th class="px-5 py-3.5">Kosakata</th>
-                        <th class="px-5 py-3.5">Cara Baca</th>
-                        <th class="px-5 py-3.5">Arti (Indonesia)</th>
-                        <th class="px-5 py-3.5">Kategori / Topik</th>
-                        <th class="px-5 py-3.5">Contoh Kalimat</th>
+                        <th class="px-4 py-3">Kosakata</th>
+                        <th class="px-4 py-3">Cara Baca</th>
+                        <th class="px-4 py-3">Arti (Indonesia)</th>
+                        <th class="px-4 py-3">Kategori / Topik</th>
+                        <th class="px-4 py-3">Contoh Kalimat</th>
                     </tr>
                 </thead>
-                <tbody role="rowgroup" class="block divide-y divide-stone-100 lg:table-row-group">
+                <tbody role="rowgroup" class="block divide-y divide-stone-200 lg:table-row-group">
                     <template x-for="item in pageItems" :key="item.id">
-                        <tr role="row" class="grid grid-cols-2 items-start gap-x-3 gap-y-2 px-3 py-3 transition hover:bg-stone-50/80 lg:table-row lg:p-0">
-                            <td role="cell" class="font-jp text-lg font-bold text-slate-900 wrap-anywhere lg:px-5 lg:py-4" x-text="item.word"></td>
-                            <td role="cell" class="wrap-anywhere lg:px-5 lg:py-4">
-                                <div class="font-jp font-medium text-indigo-700" x-text="item.reading"></div>
-                                <div class="text-xs text-slate-400" x-text="item.romaji"></div>
+                        <tr role="row" class="grid grid-cols-2 items-start gap-x-3 gap-y-2 px-3 py-3 transition hover:bg-[#fbf9f4] lg:table-row lg:p-0">
+                            <td role="cell" class="min-w-0 font-jp text-lg font-bold wrap-anywhere text-stone-900 lg:px-4 lg:py-3.5">
+                                <div class="flex items-center gap-2">
+                                    <button type="button" @click="speakJp(item.reading || item.word)"
+                                            aria-label="Dengarkan kosakata"
+                                            class="inline-flex h-7 w-7 shrink-0 items-center justify-center border border-stone-300 bg-white text-stone-600 transition hover:border-red-800 hover:text-red-800">
+                                        <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zm4.54 3.46a5 5 0 010 7.07" />
+                                        </svg>
+                                    </button>
+                                    <span x-text="item.word"></span>
+                                </div>
                             </td>
-                            <td role="cell" class="col-span-2 wrap-anywhere lg:px-5 lg:py-4">
-                                <button @click="togglePeek(item.id)" type="button" class="text-left group">
+                            <td role="cell" class="min-w-0 wrap-anywhere lg:px-4 lg:py-3.5">
+                                <div class="font-jp font-medium text-stone-800" x-text="item.reading"></div>
+                                <div class="text-xs text-stone-500" x-text="item.romaji"></div>
+                            </td>
+                            <td role="cell" class="col-span-2 min-w-0 wrap-anywhere lg:px-4 lg:py-3.5">
+                                <button @click="togglePeek(item.id)" type="button" class="text-left">
                                     <span x-show="!hideMeaning || peekedIds.includes(item.id)"
-                                          class="font-semibold text-slate-800" x-text="item.meaning"></span>
+                                          class="font-semibold text-red-800" x-text="item.meaning"></span>
                                     <span x-show="hideMeaning && !peekedIds.includes(item.id)" x-cloak
-                                          class="inline-flex min-h-11 items-center gap-1.5 rounded-lg bg-stone-200/80 px-3 py-1 text-xs font-semibold text-slate-600 group-hover:bg-amber-100 group-hover:text-amber-800 transition lg:min-h-0">
-                                        Klik untuk intip arti
+                                          class="inline-flex min-h-10 items-center border border-dashed border-stone-400 bg-[#fbf9f4] px-3 py-1 text-xs font-semibold text-stone-600 hover:border-red-800 hover:text-red-800 lg:min-h-0">
+                                        Ketuk untuk intip arti
                                     </span>
                                 </button>
                             </td>
-                            <td role="cell" class="col-span-2 flex flex-wrap gap-1 lg:table-cell lg:px-5 lg:py-4">
-                                <span class="inline-block rounded-md bg-indigo-50 px-2 py-0.5 text-xs font-semibold text-indigo-700" x-text="item.category"></span>
-                                <span class="ml-1 inline-block rounded-md bg-stone-100 px-2 py-0.5 text-xs font-medium text-slate-600" x-text="item.topic"></span>
+                            <td role="cell" class="col-span-2 flex flex-wrap gap-1 lg:table-cell lg:px-4 lg:py-3.5">
+                                <span class="inline-block border border-stone-300 bg-[#fbf9f4] px-2 py-0.5 text-[11px] font-semibold text-stone-700" x-text="item.category"></span>
+                                <span class="inline-block border border-stone-200 bg-stone-50 px-2 py-0.5 text-[11px] font-medium text-stone-600" x-text="item.topic"></span>
                             </td>
-                            <td role="cell" class="col-span-2 wrap-anywhere lg:px-5 lg:py-4">
-                                <div class="font-jp text-slate-800" x-text="item.example_jp"></div>
-                                <div x-show="!hideMeaning || peekedIds.includes(item.id)" class="text-xs text-slate-500 mt-0.5" x-text="item.example_id"></div>
+                            <td role="cell" class="col-span-2 min-w-0 wrap-anywhere lg:px-4 lg:py-3.5">
+                                <div class="font-jp text-stone-800" x-text="item.example_jp"></div>
+                                <div x-show="!hideMeaning || peekedIds.includes(item.id)" class="mt-0.5 text-xs text-stone-500" x-text="item.example_id"></div>
                             </td>
                         </tr>
                     </template>
@@ -151,18 +154,18 @@
             </table>
         </div>
         <nav x-show="totalPages > 1" aria-label="Halaman tabel kosakata"
-             class="flex flex-wrap items-center justify-between gap-3 border-t border-stone-200 px-5 py-3 text-sm">
-            <span class="text-slate-600" aria-live="polite"
+             class="flex flex-wrap items-center justify-between gap-3 border-t border-stone-300 bg-[#fbf9f4] px-4 py-3 text-xs">
+            <span class="tabular-nums text-stone-600" aria-live="polite"
                   x-text="`${pageOffset + 1}–${pageOffset + pageItems.length} dari ${filteredItems.length} kosakata`"></span>
             <div class="grid w-full grid-cols-2 items-center gap-2 text-center sm:flex sm:w-auto">
                 <button type="button" @click="changePage(page - 1)" :disabled="page === 1"
-                        class="min-h-11 rounded-lg border border-stone-200 px-3 py-1.5 font-semibold text-slate-700 hover:bg-stone-100 disabled:opacity-40">
-                    Sebelumnya
+                        class="min-h-10 border border-stone-300 bg-white px-3 py-1.5 font-semibold text-stone-800 hover:bg-stone-100 disabled:opacity-40">
+                    &larr; Sebelumnya
                 </button>
-                <span class="col-span-2 row-start-1 text-slate-600" x-text="`Halaman ${page} dari ${totalPages}`"></span>
+                <span class="col-span-2 row-start-1 tabular-nums text-stone-600" x-text="`Halaman ${page} dari ${totalPages}`"></span>
                 <button type="button" @click="changePage(page + 1)" :disabled="page >= totalPages"
-                        class="min-h-11 rounded-lg border border-stone-200 px-3 py-1.5 font-semibold text-slate-700 hover:bg-stone-100 disabled:opacity-40">
-                    Berikutnya
+                        class="min-h-10 border border-stone-300 bg-white px-3 py-1.5 font-semibold text-stone-800 hover:bg-stone-100 disabled:opacity-40">
+                    Berikutnya &rarr;
                 </button>
             </div>
         </nav>
@@ -170,37 +173,46 @@
 
     <!-- GRID VIEW -->
     <template x-if="viewMode === 'grid'">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
             <template x-for="item in filteredItems" :key="item.id">
-                <div class="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+                <div class="flex min-w-0 flex-col justify-between border border-stone-300 bg-white p-4 sm:p-5">
                     <div>
                         <div class="flex flex-wrap items-start justify-between gap-2">
-                            <div class="min-w-0 wrap-anywhere">
-                                <div class="font-jp text-2xl font-bold text-slate-900" x-text="item.word"></div>
-                                <div class="text-xs mt-0.5">
-                                    <span class="font-jp font-semibold text-indigo-700" x-text="item.reading"></span>
-                                    <span class="text-slate-400 ml-1" x-text="'(' + item.romaji + ')'"></span>
+                            <div class="flex min-w-0 items-start gap-2">
+                                <button type="button" @click="speakJp(item.reading || item.word)"
+                                        aria-label="Dengarkan kosakata"
+                                        class="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center border border-stone-300 bg-[#fbf9f4] text-stone-600 transition hover:border-red-800 hover:text-red-800">
+                                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zm4.54 3.46a5 5 0 010 7.07" />
+                                    </svg>
+                                </button>
+                                <div class="min-w-0 wrap-anywhere">
+                                    <div class="font-jp text-xl font-bold text-stone-900 sm:text-2xl" x-text="item.word"></div>
+                                    <div class="mt-0.5 text-xs">
+                                        <span class="font-jp font-semibold text-stone-700" x-text="item.reading"></span>
+                                        <span class="ml-1 text-stone-400" x-text="'(' + item.romaji + ')'"></span>
+                                    </div>
                                 </div>
                             </div>
-                            <span class="rounded-full bg-stone-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600" x-text="item.topic"></span>
+                            <span class="border border-stone-300 bg-[#fbf9f4] px-2 py-0.5 text-[11px] font-semibold text-stone-600" x-text="item.topic"></span>
                         </div>
 
-                        <div class="mt-4">
+                        <div class="mt-3.5">
                             <button @click="togglePeek(item.id)" type="button" class="w-full text-left">
                                 <div x-show="!hideMeaning || peekedIds.includes(item.id)"
-                                     class="rounded-xl bg-indigo-50/70 px-3.5 py-2 text-sm font-bold text-indigo-950"
+                                     class="border-l-2 border-red-800 bg-[#f6f2ea] px-3 py-2 text-sm font-bold text-stone-900"
                                      x-text="item.meaning"></div>
                                 <div x-show="hideMeaning && !peekedIds.includes(item.id)" x-cloak
-                                     class="rounded-xl border border-dashed border-amber-300 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-800 text-center">
-                                    Klik untuk melihat arti
+                                     class="border border-dashed border-stone-400 bg-[#fbf9f4] px-3 py-2 text-center text-xs font-semibold text-stone-600">
+                                    Ketuk untuk melihat arti
                                 </div>
                             </button>
                         </div>
                     </div>
 
-                    <div class="mt-4 pt-3 border-t border-stone-100 text-xs">
-                        <div class="font-jp text-slate-800 leading-relaxed" x-text="item.example_jp"></div>
-                        <div x-show="!hideMeaning || peekedIds.includes(item.id)" class="text-slate-500 mt-1" x-text="item.example_id"></div>
+                    <div class="mt-3.5 border-t border-stone-200 pt-3 text-xs">
+                        <div class="font-jp leading-relaxed wrap-anywhere text-stone-800" x-text="item.example_jp"></div>
+                        <div x-show="!hideMeaning || peekedIds.includes(item.id)" class="mt-1 text-stone-500" x-text="item.example_id"></div>
                     </div>
                 </div>
             </template>
@@ -208,9 +220,9 @@
     </template>
 
     <!-- Empty State -->
-    <div x-show="filteredItems.length === 0" x-cloak class="mt-6 rounded-2xl border border-dashed border-stone-300 bg-white p-10 text-center">
-        <p class="text-sm font-semibold text-slate-700">Tidak ada kosakata yang cocok dengan pencarian Anda.</p>
-        <button @click="resetFilters()" type="button" class="mt-3 text-xs font-semibold text-indigo-600 hover:underline">
+    <div x-show="filteredItems.length === 0" x-cloak class="mt-6 border border-dashed border-stone-400 bg-white p-8 text-center">
+        <p class="text-sm font-semibold text-stone-700">Tidak ada kosakata yang cocok dengan pencarian Anda.</p>
+        <button @click="resetFilters()" type="button" class="mt-3 min-h-10 border border-stone-300 bg-[#fbf9f4] px-4 py-1.5 text-xs font-semibold text-stone-800 hover:border-stone-500">
             Tampilkan semua kosakata
         </button>
     </div>

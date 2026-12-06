@@ -1,4 +1,4 @@
 *
-!private/
-!public/
+!jft_data/
+!jft_data/*.json
 !.gitignore

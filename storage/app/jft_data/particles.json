@@ -1,0 +1,254 @@
+{
+  "particles": [
+    {
+      "id": "wa",
+      "particle": "は",
+      "reading": "wa",
+      "summary": "Penanda topik kalimat ('mengenai ...', 'kalau ...').",
+      "functions": [
+        "Menandai topik pembicaraan (わたしは がくせいです).",
+        "Membandingkan dua hal (にくは たべますが、さかなは たべません)."
+      ],
+      "tip": "Ditulis dengan huruf は (ha), tetapi saat menjadi partikel selalu dibaca 'wa'.",
+      "examples": [
+        { "jp": "わたしは インドネシアじんです。", "id": "Saya adalah orang Indonesia." },
+        { "jp": "コーヒーは のみますが、おさけは のみません。", "id": "Kopi saya minum, tetapi alkohol tidak." }
+      ]
+    },
+    {
+      "id": "ga",
+      "particle": "が",
+      "reading": "ga",
+      "summary": "Penanda subjek, keberadaan (あります/います), kesukaan (すき), kemampuan (できます/わかります), dan 'tetapi'.",
+      "functions": [
+        "Menandai subjek pada keberadaan (つくえの うえに ほんが あります).",
+        "Dipakai sebelum すき・きらい・じょうず・へた・ほしい・わかります・できます.",
+        "Di tengah kalimat berarti 'tetapi' (たかいですが、おいしいです)."
+      ],
+      "tip": "Jika ada kata tanya di posisi subjek (だれが、なにが), WAJIB pakai が, bukan は.",
+      "examples": [
+        { "jp": "わたしは にほんごが 少し わかります。", "id": "Saya mengerti bahasa Jepang sedikit." },
+        { "jp": "あそこに ねこが います。", "id": "Di sana ada kucing." }
+      ]
+    },
+    {
+      "id": "wo",
+      "particle": "を",
+      "reading": "o",
+      "summary": "Penanda objek langsung dari kata kerja, serta tempat yang dilalui/ditinggalkan.",
+      "functions": [
+        "Objek kata kerja transitif (ごはんを たべます, みずを のみます).",
+        "Tempat yang dilalui/berjalan (こうえんを さんぽします, はしを わたります).",
+        "Titik keluar/turun (いえを でます, でんしゃを おります)."
+      ],
+      "tip": "Untuk turun kendaraan gunakan を (バスを おります), sedangkan naik kendaraan gunakan に (バスに のります).",
+      "examples": [
+        { "jp": "まいあさ パンを たべます。", "id": "Setiap pagi saya makan roti." },
+        { "jp": "つぎの えきで でんしゃを おります。", "id": "Saya turun kereta di stasiun berikutnya." }
+      ]
+    },
+    {
+      "id": "ni",
+      "particle": "に",
+      "reading": "ni",
+      "summary": "Waktu spesifik, lokasi keberadaan, tujuan (pergi/masuk/naik), dan penerima tindakan.",
+      "functions": [
+        "Waktu pasti dengan angka (7じに おきます, げつようびに あいます).",
+        "Tempat keberadaan (ここに います, とうきょうに すんでいます).",
+        "Tujuan pergerakan/masuk/naik (にほんに いきます, バスに のります, へやに はいります).",
+        "Penerima / lawan interaksi (ともだちに あいます, ははに あげます)."
+      ],
+      "tip": "Kata waktu tanpa angka seperti きょう, あした, まいにち, らいしゅう TIDAK memakai に.",
+      "examples": [
+        { "jp": "まいあさ 6じに おきます。", "id": "Setiap pagi saya bangun jam 6." },
+        { "jp": "ともだちに プレゼントを あげました。", "id": "Saya memberi hadiah kepada teman." }
+      ]
+    },
+    {
+      "id": "de",
+      "particle": "で",
+      "reading": "de",
+      "summary": "Tempat berlangsungnya aktivitas, alat/cara/transportasi, bahan, dan penyebab.",
+      "functions": [
+        "Tempat melakukan aksi/kegiatan (としょかんで べんきょうします, レストランで たべます).",
+        "Alat, kendaraan, atau bahasa (バスで いきます, はしで たべます, にほんごで はなします).",
+        "Jumlah orang saat beraktivitas (ひとりで いきます, みんなで たべます)."
+      ],
+      "tip": "Bedakan dengan に: jika di tempat itu ada AKSI (makan, belajar, bekerja) pakai で; jika hanya ADA/TINGGAL pakai に.",
+      "examples": [
+        { "jp": "わたしは バスで かいしゃへ いきます。", "id": "Saya pergi ke kantor naik bus." },
+        { "jp": "きのう スーパーで りんごを かいました。", "id": "Kemarin saya membeli apel di supermarket." }
+      ]
+    },
+    {
+      "id": "e",
+      "particle": "へ",
+      "reading": "e",
+      "summary": "Arah tujuan pergerakan ('ke ...') bersama いきます, きます, かえります.",
+      "functions": [
+        "Menunjukkan arah tujuan (にほんへ いきます, くにへ かえります)."
+      ],
+      "tip": "Ditulis dengan huruf へ (he), tetapi sebagai partikel selalu dibaca 'e'.",
+      "examples": [
+        { "jp": "らいねん にほんへ いきます。", "id": "Tahun depan saya pergi ke Jepang." },
+        { "jp": "5じに いえへ かえります。", "id": "Jam 5 saya pulang ke rumah." }
+      ]
+    },
+    {
+      "id": "to",
+      "particle": "と",
+      "reading": "to",
+      "summary": "'Dan' (daftar lengkap), 'bersama' orang lain, serta penanda kutipan ('bahwa ...').",
+      "functions": [
+        "Menghubungkan kata benda secara lengkap (パンと たまごを たべます).",
+        "Melakukan bersama seseorang (ともだちと えいがを みます).",
+        "Sebelum おもいます / いいます (あしたは あめだと おもいます)."
+      ],
+      "tip": "Jika daftarnya hanya contoh sebagian ('seperti A, B, dan lain-lain'), gunakan や, bukan と.",
+      "examples": [
+        { "jp": "にちようびに ともだちと かいものに いきます。", "id": "Hari Minggu saya pergi belanja bersama teman." },
+        { "jp": "あしたは はれると おもいます。", "id": "Saya rasa besok akan cerah." }
+      ]
+    },
+    {
+      "id": "ya",
+      "particle": "や",
+      "reading": "ya",
+      "summary": "'Dan lain-lain' (menyebutkan sebagian contoh benda, sering berpasangan dengan など).",
+      "functions": [
+        "Menyebutkan 2–3 contoh benda dari banyak benda lain (かばんの なかに ほんや ペンなどが あります)."
+      ],
+      "tip": "Tidak bisa dipakai untuk kata kerja; untuk kata kerja gunakan 〜たり〜たりします.",
+      "examples": [
+        { "jp": "スーパーで やさいや くだものを かいました。", "id": "Saya membeli sayur, buah, dan lain-lain di supermarket." },
+        { "jp": "つくえの うえに ノートや じしょなどが あります。", "id": "Di atas meja ada buku catatan, kamus, dan sebagainya." }
+      ]
+    },
+    {
+      "id": "mo",
+      "particle": "も",
+      "reading": "mo",
+      "summary": "'Juga' (menggantikan は, が, を). Bersama kata tanya + negatif berarti 'tidak ... sama sekali'.",
+      "functions": [
+        "Menyatakan kesamaan ('juga': わたしも いきます).",
+        "Menggantikan は/が/を, sedangkan pada に/で/へ menempel di belakangnya (にほんにも いきたいです).",
+        "だれも〜ません (tidak ada siapa pun), なにも〜ません (tidak ada apa pun)."
+      ],
+      "tip": "Jangan menulis はも atau をも! Partikel も langsung menggantikan は, が, dan を.",
+      "examples": [
+        { "jp": "わたしも ラーメンが すきです。", "id": "Saya juga suka ramen." },
+        { "jp": "へやに だれも いません。", "id": "Di kamar tidak ada siapa pun." }
+      ]
+    },
+    {
+      "id": "no",
+      "particle": "の",
+      "reading": "no",
+      "summary": "Kepemilikan, keterangan kata benda (KB1 の KB2), posisi, dan pembuat kata benda.",
+      "functions": [
+        "Kepemilikan (わたしの ほん = buku saya).",
+        "Keterangan asal/isi/jenis (にほんごの せんせい, くるまの かぎ).",
+        "Posisi (つくえの うえ, えきの まえ)."
+      ],
+      "tip": "Urutannya terbalik dari bahasa Indonesia: 'guru bahasa Jepang' = にほんご の せんせい.",
+      "examples": [
+        { "jp": "これは たなかさんの かさです。", "id": "Ini adalah payung milik Pak Tanaka." },
+        { "jp": "ぎんこうは ゆうびんきょくの となりに あります。", "id": "Bank ada di sebelah kantor pos." }
+      ]
+    },
+    {
+      "id": "kara",
+      "particle": "から",
+      "reading": "kara",
+      "summary": "'Dari' (titik awal waktu/tempat) dan 'karena' (alasan).",
+      "functions": [
+        "Titik mulai waktu atau tempat (9じから はたらきます, いえから えきまで).",
+        "Alasan/sebab di akhir klausa (あめですから、でかけません)."
+      ],
+      "tip": "Sering berpasangan dengan まで (〜から〜まで = dari ... sampai ...).",
+      "examples": [
+        { "jp": "しごとは 9じから 5じまでです。", "id": "Pekerjaan dari jam 9 sampai jam 5." },
+        { "jp": "あついですから、まどを あけましょう。", "id": "Karena panas, mari kita buka jendela." }
+      ]
+    },
+    {
+      "id": "made",
+      "particle": "まで",
+      "reading": "made",
+      "summary": "'Sampai' (batas akhir waktu atau tempat).",
+      "functions": [
+        "Batas akhir waktu (10じまで べんきょうします).",
+        "Batas akhir tempat (えきまで あるきます)."
+      ],
+      "tip": "Bedakan まで (terus berlangsung sampai jam X) dengan までに (tenggat waktu / paling lambat jam X).",
+      "examples": [
+        { "jp": "うちから かいしゃまで 30ぷん かかります。", "id": "Dari rumah sampai kantor butuh 30 menit." },
+        { "jp": "きんようびまでに レポートを だしてください。", "id": "Tolong kumpulkan laporan paling lambat hari Jumat." }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": "は vs が",
+      "summary": "は menandai topik umum atau perbandingan; が menandai subjek baru, keberadaan (あります/います), kesukaan (すき), kemampuan (できます/わかります), dan kata tanya di subjek.",
+      "left": { "label": "Pakai は", "jp": "わたしは にほんごを べんきょうします。", "id": "Saya belajar bahasa Jepang (topik: saya)." },
+      "right": { "label": "Pakai が", "jp": "わたしは にほんごが わかります。", "id": "Saya mengerti bahasa Jepang (kata sifat/kemampuan → が)." }
+    },
+    {
+      "pair": "に vs で (Tempat)",
+      "summary": "に untuk lokasi diam/keberadaan (あります, います, すんでいます) atau tujuan masuk; で untuk lokasi terjadinya aksi/kegiatan.",
+      "left": { "label": "Pakai に (ada/tinggal)", "jp": "とうきょうに すんでいます。", "id": "Saya tinggal di Tokyo." },
+      "right": { "label": "Pakai で (beraktivitas)", "jp": "とうきょうで はたらいています。", "id": "Saya bekerja di Tokyo." }
+    },
+    {
+      "pair": "に vs を (Kendaraan)",
+      "summary": "Naik kendaraan memakai に (のります), sedangkan turun kendaraan memakai を (おります).",
+      "left": { "label": "Naik → に", "jp": "えきで でんしゃに のります。", "id": "Naik kereta di stasiun." },
+      "right": { "label": "Turun → を", "jp": "しんじゅくで でんしゃを おります。", "id": "Turun kereta di Shinjuku." }
+    },
+    {
+      "pair": "と vs や",
+      "summary": "と menyebutkan semua benda secara lengkap; や hanya menyebutkan sebagian contoh ('dan lain-lain').",
+      "left": { "label": "Lengkap → と", "jp": "りんごと バナナを かいました。", "id": "Saya membeli apel dan pisang (hanya 2 itu)." },
+      "right": { "label": "Sebagian → や", "jp": "りんごや バナナを かいました。", "id": "Saya membeli apel, pisang, dan lain-lain." }
+    },
+    {
+      "pair": "まで vs までに",
+      "summary": "まで berarti berlangsung terus hingga waktu tertentu; までに berarti batas akhir / deadline (paling lambat).",
+      "left": { "label": "Berlangsung → まで", "jp": "5じまで かいしゃに います。", "id": "Saya berada di kantor sampai jam 5." },
+      "right": { "label": "Deadline → までに", "jp": "5じまでに かいしゃへ もどります。", "id": "Saya kembali ke kantor paling lambat jam 5." }
+    }
+  ],
+  "quiz": [
+    { "id": 1, "sentence": "まいあさ 6じ（　）おきます。", "translation": "Setiap pagi saya bangun jam 6.", "answer": "に", "options": ["に", "で", "を", "へ"], "particle": "ni", "explain": "Waktu spesifik yang memakai angka (6じ) memakai partikel に." },
+    { "id": 2, "sentence": "としょかん（　）にほんごを べんきょうします。", "translation": "Saya belajar bahasa Jepang di perpustakaan.", "answer": "で", "options": ["で", "に", "を", "へ"], "particle": "de", "explain": "Tempat berlangsungnya aktivitas (べんきょうします) memakai で." },
+    { "id": 3, "sentence": "わたしは すし（　）すきです。", "translation": "Saya suka sushi.", "answer": "が", "options": ["が", "を", "に", "で"], "particle": "ga", "explain": "Kata sifat kesukaan (すき・きらい) selalu memakai partikel が." },
+    { "id": 4, "sentence": "わたしは バス（　）かいしゃへ いきます。", "translation": "Saya pergi ke kantor naik bus.", "answer": "で", "options": ["で", "に", "を", "と"], "particle": "de", "explain": "Alat transportasi / cara menuju tempat memakai で." },
+    { "id": 5, "sentence": "えきで でんしゃ（　）のります。", "translation": "Saya naik kereta di stasiun.", "answer": "に", "options": ["に", "を", "で", "が"], "particle": "ni", "explain": "Kata kerja naik kendaraan (のります) berpasangan dengan に." },
+    { "id": 6, "sentence": "つぎの えきで バス（　）おります。", "translation": "Saya turun bus di halte berikutnya.", "answer": "を", "options": ["を", "に", "で", "から"], "particle": "wo", "explain": "Kata kerja turun kendaraan (おります) berpasangan dengan を." },
+    { "id": 7, "sentence": "つくえの うえに ほん（　）あります。", "translation": "Di atas meja ada buku.", "answer": "が", "options": ["が", "を", "に", "で"], "particle": "ga", "explain": "Subjek keberadaan bersama あります / います memakai が." },
+    { "id": 8, "sentence": "にほんご（　）てがみを かきました。", "translation": "Saya menulis surat dalam bahasa Jepang.", "answer": "で", "options": ["で", "に", "を", "の"], "particle": "de", "explain": "Alat atau bahasa yang digunakan untuk melakukan aksi memakai で." },
+    { "id": 9, "sentence": "にちようびに ともだち（　）えいがを みました。", "translation": "Hari Minggu saya menonton film bersama teman.", "answer": "と", "options": ["と", "に", "で", "や"], "particle": "to", "explain": "Melakukan kegiatan bersama orang lain memakai と." },
+    { "id": 10, "sentence": "わたしは とうきょう（　）すんでいます。", "translation": "Saya tinggal di Tokyo.", "answer": "に", "options": ["に", "で", "へ", "を"], "particle": "ni", "explain": "Kata kerja tinggal/berada (すんでいます) memakai に." },
+    { "id": 11, "sentence": "あには ぎんこう（　）はたらいています。", "translation": "Kakak laki-laki saya bekerja di bank.", "answer": "で", "options": ["で", "に", "を", "へ"], "particle": "de", "explain": "Tempat melakukan aktivitas bekerja (はたらいています) memakai で." },
+    { "id": 12, "sentence": "だれ（　）まどを あけましたか。", "translation": "Siapa yang membuka jendela?", "answer": "が", "options": ["が", "は", "を", "に"], "particle": "ga", "explain": "Kata tanya di posisi subjek (だれ, なに) wajib memakai が, bukan は." },
+    { "id": 13, "sentence": "はは（　）たんじょうびの プレゼントを あげました。", "translation": "Saya memberi hadiah ulang tahun kepada ibu.", "answer": "に", "options": ["に", "を", "で", "と"], "particle": "ni", "explain": "Penerima tindakan memberi (あげます) ditandai dengan に." },
+    { "id": 14, "sentence": "しごとは 9じ（　）5じまでです。", "translation": "Pekerjaan dari jam 9 sampai jam 5.", "answer": "から", "options": ["から", "まで", "に", "で"], "particle": "kara", "explain": "Titik awal waktu ('dari jam 9') memakai から." },
+    { "id": 15, "sentence": "いえから えき（　）あるいて 10ぷんです。", "translation": "Dari rumah sampai stasiun 10 menit jalan kaki.", "answer": "まで", "options": ["まで", "から", "に", "へ"], "particle": "made", "explain": "Batas akhir jarak/tempat ('sampai stasiun') memakai まで." },
+    { "id": 16, "sentence": "かばんの なかに ほん（　）ペンなどが あります。", "translation": "Di dalam tas ada buku, pulpen, dan lain-lain.", "answer": "や", "options": ["や", "と", "の", "も"], "particle": "ya", "explain": "Jika ada など (dan lain-lain), gunakan や untuk menyebut sebagian contoh." },
+    { "id": 17, "sentence": "わたし（　）にほんの りょうりが すきです。", "translation": "Saya juga suka masakan Jepang.", "answer": "も", "options": ["も", "は", "が", "と"], "particle": "mo", "explain": "Untuk menyatakan 'juga', partikel も langsung menggantikan は." },
+    { "id": 18, "sentence": "へやに だれ（　）いません。", "translation": "Di dalam kamar tidak ada siapa pun.", "answer": "も", "options": ["も", "が", "は", "か"], "particle": "mo", "explain": "Pola だれも〜ません berarti 'tidak ada siapa pun'." },
+    { "id": 19, "sentence": "これは わたし（　）じしょです。", "translation": "Ini adalah kamus milik saya.", "answer": "の", "options": ["の", "に", "を", "が"], "particle": "no", "explain": "Kepemilikan ('milik saya') memakai partikel の." },
+    { "id": 20, "sentence": "こうえん（　）さんぽします。", "translation": "Saya berjalan-jalan di taman.", "answer": "を", "options": ["を", "に", "へ", "が"], "particle": "wo", "explain": "Tempat yang dilalui saat bergerak (さんぽします, あるきます, わたります) memakai を." },
+    { "id": 21, "sentence": "わたしは くるまの うんてん（　）できます。", "translation": "Saya bisa menyetir mobil.", "answer": "が", "options": ["が", "を", "で", "に"], "particle": "ga", "explain": "Kata kerja kemampuan (できます) memakai partikel が." },
+    { "id": 22, "sentence": "あめです（　）、タクシーで かえりましょう。", "translation": "Karena hujan, mari pulang naik taksi.", "answer": "から", "options": ["から", "まで", "が", "と"], "particle": "kara", "explain": "Menyatakan alasan/sebab ('karena ...') memakai から." },
+    { "id": 23, "sentence": "あしたは テストがある（　）おもいます。", "translation": "Saya rasa besok ada ujian.", "answer": "と", "options": ["と", "が", "を", "に"], "particle": "to", "explain": "Sebelum おもいます (berpikir/merasa) selalu memakai partikel と." },
+    { "id": 24, "sentence": "らいしゅうの きんようび（　）このほんを かえしてください。", "translation": "Tolong kembalikan buku ini paling lambat Jumat minggu depan.", "answer": "までに", "options": ["までに", "まで", "から", "に"], "particle": "made", "explain": "Tenggat waktu / deadline ('paling lambat') memakai までに." },
+    { "id": 25, "sentence": "コーヒー（　）のみますが、こうちゃは のみません。", "translation": "Kopi saya minum, tetapi teh hitam tidak.", "answer": "は", "options": ["は", "が", "を", "も"], "particle": "wa", "explain": "Untuk membandingkan/mengontraskan dua hal, gunakan は." },
+    { "id": 26, "sentence": "はし（　）ごはんを たべます。", "translation": "Saya makan nasi memakai sumpit.", "answer": "で", "options": ["で", "を", "に", "と"], "particle": "de", "explain": "Alat yang digunakan untuk melakukan sesuatu (はし = sumpit) memakai で." },
+    { "id": 27, "sentence": "7じに いえ（　）でます。", "translation": "Saya keluar rumah jam 7.", "answer": "を", "options": ["を", "に", "で", "へ"], "particle": "wo", "explain": "Titik keberangkatan / tempat yang ditinggalkan (でます) memakai を." },
+    { "id": 28, "sentence": "あした ともだち（　）あいます。", "translation": "Besok saya bertemu teman.", "answer": "に", "options": ["に", "を", "で", "が"], "particle": "ni", "explain": "Kata kerja bertemu (あいます) memakai partikel に (atau と)." },
+    { "id": 29, "sentence": "ぎんこうは えき（　）ちかくに あります。", "translation": "Bank ada di dekat stasiun.", "answer": "の", "options": ["の", "に", "で", "へ"], "particle": "no", "explain": "Menghubungkan benda dengan kata posisi (えきの ちかく) memakai の." },
+    { "id": 30, "sentence": "らいねん にほん（　）いきたいです。", "translation": "Tahun depan saya ingin pergi ke Jepang.", "answer": "へ", "options": ["へ", "で", "を", "が"], "particle": "e", "explain": "Arah tujuan pergi (いきます) memakai へ (atau に)." }
+  ]
+}

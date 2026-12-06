@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "daily-tokyo",
+    "theme": "Sehari di Tokyo",
+    "days": [1, 2, 3, 14],
+    "levels": {
+      "mudah": {
+        "title": "[今日|きょう]の[一日|いちにち]",
+        "grammar": ["〜ています", "〜まえに", "〜てから", "〜たい", "〜つもりです"],
+        "paragraphs": [
+          {
+            "jp": "[今日|きょう]は[日曜日|にちようび]です。[今|いま]、[午前|ごぜん][八時|はちじ]です。わたしは[毎日|まいにち][七時|しちじ]に[起|お]きています。ごはんを[食|た]べる[前|まえ]に、[手|て]をあらいます。",
+            "id": "Hari ini adalah hari Minggu. Sekarang pukul 8 pagi. Setiap hari saya bangun pukul 7. Sebelum makan, saya mencuci tangan."
+          },
+          {
+            "jp": "[朝|あさ]ごはんを[食|た]べてから、[駅|えき]の[前|まえ]へ[行|い]きます。[友達|ともだち]と[会|あ]って、[本屋|ほんや]で[本|ほん]を[二|ふた]つ[買|か]いたいです。[一|ひと]つは[日本語|にほんご]の[本|ほん]で、もう[一|ひと]つは[旅行|りょこう]の[本|ほん]です。",
+            "id": "Setelah sarapan, saya pergi ke depan stasiun. Saya ingin bertemu teman dan membeli 2 buku di toko buku. Satunya buku bahasa Jepang, dan satunya lagi buku perjalanan."
+          },
+          {
+            "jp": "[午後|ごご]は[喫茶店|きっさてん]で[休|やす]みます。[喫茶店|きっさてん]は[駅|えき]の[隣|となり]にあります。コーヒーは[三百|さんびゃく][円|えん]です。[友達|ともだち]と[二時間|にじかん]ぐらい[話|はな]すつもりです。",
+            "id": "Sore hari saya beristirahat di kafe. Kafenya ada di sebelah stasiun. Kopinya 300 yen. Saya berencana mengobrol sekitar 2 jam bersama teman."
+          },
+          {
+            "jp": "[夜|よる]は[家|いえ]へ[帰|かえ]って、[明日|あした]の[仕事|しごと]のじゅんびをします。[今晩|こんばん]は[早|はや]くねたいです。",
+            "id": "Malam hari saya pulang ke rumah dan menyiapkan pekerjaan untuk besok. Malam ini saya ingin tidur lebih cepat."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[忙|いそが]しい[毎日|まいにち]と[休|やす]みの[日|ひ]",
+        "grammar": ["〜たり〜たりします", "〜たあとで", "〜ながら", "〜てみます", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "[昨日|きのう]はとても[忙|いそが]しかったので、[夜|よる][十時|じゅうじ]に[家|いえ]へ[帰|かえ]りました。[今月|こんげつ]は[仕事|しごと]が[多|おお]いですが、[今日|きょう]は[休|やす]みです。",
+            "id": "Karena kemarin sangat sibuk, saya pulang ke rumah pukul 10 malam. Bulan ini pekerjaan banyak, tetapi hari ini saya libur."
+          },
+          {
+            "jp": "[朝|あさ]ごはんを[食|た]べたあとで、[音楽|おんがく]を[聞|き]きながら[部屋|へや]をそうじしました。そのあと、[外|そと]へ[出|で]かけて、[本屋|ほんや]や[花屋|はなや]で[買|か]い[物|もの]をしたり、[喫茶店|きっさてん]でおちゃを[飲|の]んだりしました。",
+            "id": "Setelah sarapan, saya membersihkan kamar sambil mendengarkan musik. Setelah itu saya pergi keluar, berbelanja di toko buku dan toko bunga, serta minum teh di kafe."
+          },
+          {
+            "jp": "[駅|えき]の[右|みぎ]に[新|あたら]しいみせができていました。[中|なか]へ[入|はい]ってみると、[安|やす]くていい[傘|かさ]が[五百|ごひゃく][円|えん]でうっていました。[来月|らいげつ]は[雨|あめ]が[多|おお]いかもしれないので、[一|ひと]つ[買|か]いました。",
+            "id": "Di sebelah kanan stasiun ada toko baru. Ketika saya coba masuk ke dalam, payung yang murah dan bagus dijual seharga 500 yen. Karena bulan depan mungkin sering hujan, saya membeli satu."
+          },
+          {
+            "jp": "[夕方|ゆうがた]に[友達|ともだち]に[電話|でんわ]して、[明日|あした]の[約束|やくそく]をかくにんしました。[今晩|こんばん]はゆっくり[休|やす]もうと[思|おも]います。",
+            "id": "Sore harinya saya menelepon teman untuk memastikan janji besok. Malam ini saya berniat beristirahat dengan santai."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[時間|じかん]を[守|まも]る[生活|せいかつ]",
+        "grammar": ["〜ために", "〜ようにしています", "〜のに", "〜たばかりです", "〜たほうがいいです"],
+        "paragraphs": [
+          {
+            "jp": "[日本|にほん]へ[来|き]たばかりですが、[毎日|まいにち][時間|じかん]を[守|まも]るようにしています。[約束|やくそく]の[時間|じかん]に[遅|おく]れないために、[朝|あさ][六時|ろくじ][半|はん]に[起|お]きています。",
+            "id": "Meskipun baru saja datang ke Jepang, saya selalu berusaha menepati waktu setiap hari. Supaya tidak terlambat dari waktu janji, saya bangun pukul 6.30 pagi."
+          },
+          {
+            "jp": "[昨日|きのう]は[早|はや]く[家|いえ]を[出|で]たのに、[電車|でんしゃ]がとまってしまいました。[駅|えき]の[前|まえ]には[何人|なんにん]も[人|ひと]がまっていて、とても[大変|たいへん]でした。",
+            "id": "Padahal kemarin saya keluar rumah lebih awal, keretanya malah berhenti. Di depan stasiun banyak orang menunggu, sungguh merepotkan."
+          },
+          {
+            "jp": "[友達|ともだち]に[電話|でんわ]をして、「[十分|じゅっぷん]ぐらい[遅|おく]れるかもしれません」と[伝|つた]えました。[急|いそ]ぐときでも、かならず[連絡|れんらく]したほうがいいと[思|おも]います。",
+            "id": "Saya menelepon teman dan menyampaikan, 'Mungkin saya akan terlambat sekitar 10 menit.' Bahkan saat terburu-buru pun, saya rasa sebaiknya selalu menghubungi."
+          },
+          {
+            "jp": "[来月|らいげつ]からは[会社|かいしゃ]の[近|ちか]くへひっこすつもりです。そうすれば、[毎日|まいにち]の[時間|じかん]をもっとじょうずに[使|つか]えるようになるでしょう。",
+            "id": "Mulai bulan depan saya berencana pindah ke dekat kantor. Kalau begitu, saya pasti akan menjadi bisa menggunakan waktu setiap hari dengan lebih baik."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "family-weekend",
+    "theme": "Akhir Pekan Bersama Keluarga",
+    "days": [4, 5, 6, 11],
+    "levels": {
+      "mudah": {
+        "title": "[家族|かぞく]との[日曜日|にちようび]",
+        "grammar": ["〜ています", "〜ことができます", "〜たい", "〜ましょう"],
+        "paragraphs": [
+          {
+            "jp": "わたしの[家族|かぞく]は[五人|ごにん]です。[父|ちち]と[母|はは]と[兄|あに]と[姉|あね]がいます。[家|いえ]は[駅|えき]に[近|ちか]くて、とても[広|ひろ]いです。",
+            "id": "Keluarga saya terdiri dari 5 orang. Ada ayah, ibu, kakak laki-laki, dan kakak perempuan. Rumah kami dekat dengan stasiun dan sangat luas."
+          },
+          {
+            "jp": "[日曜日|にちようび]は[家族|かぞく]みんなで[朝|あさ]ごはんを[食|た]べています。[母|はは]は[料理|りょうり]がとても[上手|じょうず]です。[姉|あね]もおいしいケーキを[作|つく]ることができます。",
+            "id": "Pada hari Minggu, seluruh keluarga makan sarapan bersama. Ibu sangat pandai memasak. Kakak perempuan juga bisa membuat kue yang enak."
+          },
+          {
+            "jp": "[午後|ごご]は[父|ちち]の[車|くるま]で[大|おお]きい[公園|こうえん]へ[行|い]きます。[公園|こうえん]には[色々|いろいろ]な[花|はな]があります。[兄|あに]と[写真|しゃしん]をたくさん[撮|と]りたいです。",
+            "id": "Sore harinya kami pergi ke taman besar naik mobil ayah. Di taman ada bermacam-macam bunga. Saya ingin mengambil banyak foto bersama kakak laki-laki."
+          },
+          {
+            "jp": "[夜|よる]は[家|いえ]で[映画|えいが]をみます。[来週|らいしゅう]の[休|やす]みもみんなで[出|で]かけましょうと[話|はな]しました。",
+            "id": "Malam harinya kami menonton film di rumah. Kami berbincang, 'Mari pergi jalan-jalan bersama lagi di hari libur minggu depan.'"
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[兄|あに]と[買|か]い[物|もの]",
+        "grammar": ["〜てあげます", "〜てもらいます", "〜すぎる", "〜やすい", "〜てしまいます"],
+        "paragraphs": [
+          {
+            "jp": "[先週|せんしゅう]の[土曜日|どようび]、[母|はは]のために[新|あたら]しいかばんを[買|か]いに[行|い]きました。[一人|ひとり]では[選|えら]ぶのが[大変|たいへん]なので、[姉|あね]に[手伝|てつだ]ってもらいました。",
+            "id": "Sabtu minggu lalu, saya pergi membeli tas baru untuk ibu. Karena memilih sendirian itu sulit, saya minta dibantu kakak perempuan."
+          },
+          {
+            "jp": "[店|みせ]には[黒|くろ]いかばんや[青|あお]いかばんが[多|おお]くありました。[大|おお]きいかばんは[重|おも]すぎるので、[小|ちい]さくて[使|つか]いやすいかばんを[選|えら]びました。",
+            "id": "Di toko ada banyak tas hitam dan tas biru. Karena tas yang besar terlalu berat, saya memilih tas yang kecil dan mudah dipakai."
+          },
+          {
+            "jp": "そのあと、[二人|ふたり]で[喫茶店|きっさてん]へ[行|い]きました。わたしが[姉|あね]においしいコーヒーをごちそうしてあげました。とても[楽|たの]しくて、[時間|じかん]を[忘|わす]れてしまいました。",
+            "id": "Setelah itu, kami berdua pergi ke kafe. Saya mentraktir kakak perempuan kopi yang enak. Sangat menyenangkan sampai-sampai lupa waktu."
+          },
+          {
+            "jp": "[家|いえ]へ[帰|かえ]ってかばんをわたすと、[母|はは]はとてもよろこんでくれました。",
+            "id": "Saat pulang ke rumah dan menyerahkan tasnya, ibu sangat senang."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[家族|かぞく]の[大切|たいせつ]さ",
+        "grammar": ["〜たことがあります", "〜のに", "〜ようになります", "〜そうです", "〜でしょう"],
+        "paragraphs": [
+          {
+            "jp": "わたしは[一人|ひとり]で[遠|とお]くへ[旅行|りょこう]したことがありますが、やっぱり[家族|かぞく]と[一緒|いっしょ]のほうが[楽|たの]しいです。[父|ちち]は[仕事|しごと]が[忙|いそが]しいのに、[休|やす]みの[日|ひ]はかならず[家|いえ]で[料理|りょうり]をしてくれます。",
+            "id": "Saya pernah berwisata jauh sendirian, tetapi tetap lebih menyenangkan bersama keluarga. Padahal ayah sibuk bekerja, di hari libur beliau selalu memasak di rumah untuk kami."
+          },
+          {
+            "jp": "[兄|あに]は[前|まえ]まで[料理|りょうり]が[嫌|きら]いでしたが、[最近|さいきん]は[色々|いろいろ]なものを[作|つく]れるようになりました。[母|はは]によると、[兄|あに]のカレーはとてもおいしいそうです。",
+            "id": "Kakak laki-laki dulu tidak suka memasak, tetapi akhir-akhir ini menjadi bisa membuat bermacam-macam masakan. Menurut ibu, katanya kari buatan kakak sangat enak."
+          },
+          {
+            "jp": "[今度|こんど]の[日曜日|にちようび]は[天気|てんき]がよければ、[海|うみ]の[近|ちか]くへ[出|で]かけるつもりです。[強|つよ]い[風|かぜ]がふかなければ、きっと[気持|きも]ちがいいでしょう。",
+            "id": "Hari Minggu mendatang kalau cuacanya bagus, kami berencana pergi ke dekat laut. Kalau angin kencang tidak bertiup, pasti akan sangat nyaman."
+          },
+          {
+            "jp": "[家族|かぞく]みんなで[笑|わら]ってすごす[時間|じかん]は、なによりも[大切|たいせつ]だと[思|おも]います。",
+            "id": "Waktu yang dihabiskan dengan tertawa bersama seluruh keluarga, menurut saya lebih berharga dari apa pun."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "school-jft-exam",
+    "theme": "Sekolah & Persiapan Ujian JFT",
+    "days": [7, 16],
+    "levels": {
+      "mudah": {
+        "title": "[日本語|にほんご]の[試験|しけん]",
+        "grammar": ["〜ています", "〜まえに", "〜たい", "〜ことができます"],
+        "paragraphs": [
+          {
+            "jp": "わたしは[大学|だいがく]の[学生|がくせい]です。[毎日|まいにち][学校|がっこう]で[日本語|にほんご]の[授業|じゅぎょう]を[受|う]けています。[会話|かいわ]の[練習|れんしゅう]はとても[楽|たの]しいです。",
+            "id": "Saya adalah mahasiswa universitas. Setiap hari saya mengikuti pelajaran bahasa Jepang di sekolah. Latihan percakapan sangat menyenangkan."
+          },
+          {
+            "jp": "[来月|らいげつ]、JFTの[試験|しけん]があります。[試験|しけん]の[前|まえ]に、[漢字|かんじ]をたくさん[覚|おぼ]えたいです。[毎日|まいにち][問題|もんだい]を[練習|れんしゅう]しています。",
+            "id": "Bulan depan ada ujian JFT. Sebelum ujian, saya ingin menghafal banyak kanji. Setiap hari saya berlatih mengerjakan soal."
+          },
+          {
+            "jp": "[先生|せんせい]に[質問|しつもん]をすると、やさしく[答|こた]えてくれます。[簡単|かんたん]な[問題|もんだい]はもうすぐに[答|こた]えることができます。",
+            "id": "Kalau saya bertanya kepada guru, beliau menjawab dengan ramah. Soal-soal yang mudah sekarang sudah bisa saya jawab dengan cepat."
+          },
+          {
+            "jp": "[試験|しけん]に[合格|ごうかく]したいですから、[今日|きょう]も[図書館|としょかん]で[勉強|べんきょう]します。",
+            "id": "Karena saya ingin lulus ujian, hari ini juga saya belajar di perpustakaan."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[試験|しけん]の[申込|もうしこ]みと[準備|じゅんび]",
+        "grammar": ["〜なければなりません", "〜ておきます", "〜てみます", "〜たら", "〜てはいけません"],
+        "paragraphs": [
+          {
+            "jp": "[試験|しけん]を[受|う]けるためには、[先|さき]に[申|もう]し[込|こ]まなければなりません。[昨日|きのう]、[受験料|じゅけんりょう]をはらって、[申|もう]し[込|こ]みを[終|お]わらせました。",
+            "id": "Untuk mengikuti ujian, saya harus mendaftar lebih dulu. Kemarin saya membayar biaya ujian dan menyelesaikan pendaftaran."
+          },
+          {
+            "jp": "[試験|しけん]の[日|ひ]は、[受験票|じゅけんひょう]と[身分証明書|みぶんしょうめいしょ]をかならずもっていかなくてはいけません。[忘|わす]れないように、[前|まえ]の[夜|よる]にかばんに[入|い]れておきます。",
+            "id": "Pada hari ujian, saya harus membawa kartu ujian dan kartu identitas diri. Agar tidak lupa, saya akan memasukkannya ke tas malam sebelumnya."
+          },
+          {
+            "jp": "[試験|しけん]が[始|はじ]まったら、[隣|となり]の[人|ひと]と[話|はな]してはいけません。[静|しず]かに[座|すわ]って、[問題|もんだい]をよく[読|よ]みます。",
+            "id": "Kalau ujian sudah mulai, tidak boleh berbicara dengan orang sebelah. Duduk dengan tenang dan membaca soal baik-baik."
+          },
+          {
+            "jp": "[難|むずか]しい[漢字|かんじ]もありますが、あきらめないで[最後|さいご]までやってみます。いい[結果|けっか]がでるといいです。",
+            "id": "Ada juga kanji yang sulit, tetapi saya tidak menyerah dan mencoba mengerjakannya sampai akhir. Semoga hasilnya bagus."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[合格|ごうかく]する[為|ため]の[工夫|くふう]",
+        "grammar": ["〜のに", "〜ようにしています", "〜ようになる", "〜たほうがいいです", "〜でしょう"],
+        "paragraphs": [
+          {
+            "jp": "[高校|こうこう]のときは[数学|すうがく]が[得意|とくい]だったのに、[外国語|がいこくご]の[漢字|かんじ]を[覚|おぼ]えるのは[難|むずか]しかったです。[最初|さいしょ]の[試験|しけん]では[失敗|しっぱい]して、[不合格|ふごうかく]になってしまいました。",
+            "id": "Padahal saat SMA saya pandai matematika, menghafal kanji bahasa asing terasa sulit. Pada ujian pertama saya gagal dan menjadi tidak lulus."
+          },
+          {
+            "jp": "でも、あきらめないで[毎日|まいにち][三十分|さんじゅっぷん][漢字|かんじ]を[書|か]くようにしています。[先生|せんせい]に「[声|こえ]にだして[読|よ]んだほうがいいですよ」といわれたので、それもつづけています。",
+            "id": "Namun saya tidak menyerah dan selalu berusaha menulis kanji 30 menit setiap hari. Karena guru berkata 'sebaiknya dibaca dengan suara keras', itu juga saya teruskan."
+          },
+          {
+            "jp": "[三か月|さんかげつ]つづけた[結果|けっか]、[長|なが]い[文章|ぶんしょう]も[読|よ]めるようになりました。[前|まえ]より[授業|じゅぎょう]の[質問|しつもん]にもじしんをもって[答|こた]えられます。",
+            "id": "Hasil dari meneruskannya selama 3 bulan, saya menjadi bisa membaca bacaan panjang juga. Dibanding dulu, saya bisa menjawab pertanyaan di kelas dengan lebih percaya diri."
+          },
+          {
+            "jp": "[今度|こんど]の[試験|しけん]はきっと[成功|せいこう]するでしょう。[合格|ごうかく]の[知|し]らせを[家族|かぞく]にはやく[伝|つた]えたいです。",
+            "id": "Ujian kali ini pasti akan berhasil. Saya ingin cepat menyampaikan kabar kelulusan kepada keluarga."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nature-travel",
+    "theme": "Liburan ke Gunung & Laut",
+    "days": [8, 9],
+    "levels": {
+      "mudah": {
+        "title": "[秋|あき]の[旅行|りょこう]",
+        "grammar": ["〜ています", "〜たい", "〜つもりです", "〜てから"],
+        "paragraphs": [
+          {
+            "jp": "[日本|にほん]には[春|はる]・[夏|なつ]・[秋|あき]・[冬|ふゆ]があります。わたしは[秋|あき]がいちばんすきです。[空|そら]がきれいで、[風|かぜ]もすずしいからです。",
+            "id": "Di Jepang ada musim semi, panas, gugur, dan dingin. Saya paling suka musim gugur. Karena langitnya indah dan anginnya sejuk."
+          },
+          {
+            "jp": "[来週|らいしゅう]、[友達|ともだち]と[田舎|いなか]へ[旅行|りょこう]するつもりです。[電車|でんしゃ]で[町|まち]を[出|で]て、[大|おお]きい[山|やま]と[川|かわ]を[見|み]に[行|い]きます。",
+            "id": "Minggu depan saya berencana berwisata ke desa bersama teman. Keluar kota naik kereta, lalu pergi melihat gunung besar dan sungai."
+          },
+          {
+            "jp": "[山|やま]に[登|のぼ]ってから、[海|うみ]の[近|ちか]くのホテルにとまります。[島|しま]の[道|みち]を[歩|ある]いて、[写真|しゃしん]をたくさん[撮|と]りたいです。",
+            "id": "Setelah mendaki gunung, kami menginap di hotel dekat laut. Saya ingin berjalan di jalanan pulau dan mengambil banyak foto."
+          },
+          {
+            "jp": "[雨|あめ]がふらないといいです。[旅行|りょこう]がとてもたのしみです。",
+            "id": "Semoga tidak turun hujan. Saya sangat menantikan perjalanan ini."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[夏|なつ]の[島|しま]と[冬|ふゆ]の[雪|ゆき]",
+        "grammar": ["〜たことがあります", "〜たり〜たりしました", "〜そうです", "〜かもしれません"],
+        "paragraphs": [
+          {
+            "jp": "[去年|きょねん]の[夏|なつ]、[沖縄|おきなわ]の[小|ちい]さい[島|しま]へ[行|い]ったことがあります。[海|うみ]がとても[青|あお]くて、[雲|くも]の[形|かたち]もきれいでした。",
+            "id": "Musim panas tahun lalu, saya pernah pergi ke pulau kecil di Okinawa. Lautnya sangat biru, dan bentuk awannya juga indah."
+          },
+          {
+            "jp": "[島|しま]では[海|うみ]でおよいだり、きれいな[川|かわ]のそばをさんぽしたりしました。[夕方|ゆうがた]は[風|かぜ]がすずしくて、ずっと[外|そと]にいたかったです。",
+            "id": "Di pulau, saya berenang di laut, berjalan-jalan di tepi sungai yang bersih, dan lain-lain. Sore harinya anginnya sejuk sampai saya ingin terus di luar."
+          },
+          {
+            "jp": "[今年|ことし]の[冬|ふゆ]は[北|きた]の[町|まち]へ[行|い]ってみようと[思|おも]っています。[天気|てんき]よほうによると、[週末|しゅうまつ]は[雪|ゆき]がふるかもしれません。",
+            "id": "Musim dingin tahun ini saya berniat mencoba pergi ke kota di utara. Menurut prakiraan cuaca, akhir pekan mungkin akan turun salju."
+          },
+          {
+            "jp": "[雪|ゆき]の[道|みち]はすべりやすそうですが、[白|しろ]い[山|やま]を[見|み]るのはすてきだと[思|おも]います。",
+            "id": "Jalan bersalju kelihatannya mudah licin, tetapi melihat gunung putih menurut saya sangat indah."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[田舎|いなか]の[自然|しぜん]を[楽|たの]しむ",
+        "grammar": ["〜なら", "〜ば", "〜のに", "〜ようにします", "〜ところです"],
+        "paragraphs": [
+          {
+            "jp": "[静|しず]かな[旅行|りょこう]がしたいなら、[大|おお]きい[町|まち]より[田舎|いなか]のほうがいいですよ。[車|くるま]がすくないので、[空気|くうき]がとてもきれいです。",
+            "id": "Kalau ingin perjalanan yang tenang, desa lebih baik daripada kota besar. Karena mobilnya sedikit, udaranya sangat bersih."
+          },
+          {
+            "jp": "[春|はる]に[行|い]けば、[川|かわ]の[道|みち]でさくらを[見|み]ることができます。[昨日|きのう]までは[雨|あめ]だったのに、[今朝|けさ]は[空|そら]がすっきり[晴|は]れました。",
+            "id": "Kalau pergi di musim semi, bisa melihat sakura di jalan tepi sungai. Padahal sampai kemarin hujan, pagi ini langit cerah sekali."
+          },
+          {
+            "jp": "[今|いま]から[荷物|にもつ]をじゅんびして、[駅|えき]へ[出|で]かけるところです。[山|やま]の[天気|てんき]はかわることがあるので、[傘|かさ]とあたたかい[服|ふく]をわすれないようにします。",
+            "id": "Sekarang saya baru akan menyiapkan barang dan berangkat ke stasiun. Karena cuaca gunung bisa berubah, saya berusaha agar tidak lupa payung dan baju hangat."
+          },
+          {
+            "jp": "[自然|しぜん]の[中|なか]でゆっくりすごせば、[仕事|しごと]のつかれもきっととれるでしょう。",
+            "id": "Kalau bersantai di tengah alam, lelah bekerja pun pasti akan hilang."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cooking-kitchen",
+    "theme": "Memasak & Belanja Bahan",
+    "days": [13, 15, 1],
+    "levels": {
+      "mudah": {
+        "title": "[今晩|こんばん]の[料理|りょうり]",
+        "grammar": ["〜たい", "〜まえに", "〜てから", "〜ています"],
+        "paragraphs": [
+          {
+            "jp": "[今晩|こんばん]は[家|いえ]でカレーを[作|つく]りたいです。[仕事|しごと]がおわってから、スーパーで[買|か]い[物|もの]をします。",
+            "id": "Malam ini saya ingin membuat kari di rumah. Setelah pekerjaan selesai, saya berbelanja di supermarket."
+          },
+          {
+            "jp": "[肉|にく]と[野菜|やさい]を[買|か]います。たまねぎを[二|ふた]つと、にんじんを[一|ひと]つ[買|か]いました。ぜんぶで[八百|はっぴゃく][円|えん]でした。",
+            "id": "Saya membeli daging dan sayur. Saya membeli 2 bawang bombai dan 1 wortel. Semuanya 800 yen."
+          },
+          {
+            "jp": "[料理|りょうり]をする[前|まえ]に、[野菜|やさい]をよく[洗|あら]います。それから、[包丁|ほうちょう]で[小|ちい]さく[切|き]ります。",
+            "id": "Sebelum memasak, saya mencuci sayur baik-baik. Setelah itu, saya memotongnya kecil-kecil dengan pisau."
+          },
+          {
+            "jp": "[今|いま]、なべで[野菜|やさい]を[煮|に]ています。いいにおいがします。[早|はや]く[食|た]べたいです。",
+            "id": "Sekarang saya sedang merebus sayur di panci. Baunya harum. Saya ingin cepat makan."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "はじめての[日本|にほん][料理|りょうり]",
+        "grammar": ["〜てみます", "〜ながら", "〜すぎました", "〜やすい", "〜てしまいます"],
+        "paragraphs": [
+          {
+            "jp": "[週末|しゅうまつ]に[友達|ともだち]が[来|く]るので、[日本|にほん][料理|りょうり]を[作|つく]ってみることにしました。スマホで[作|つく]り[方|かた]を[見|み]ながら[準備|じゅんび]をしました。",
+            "id": "Karena akhir pekan teman akan datang, saya memutuskan mencoba membuat masakan Jepang. Saya menyiapkan sambil melihat cara membuatnya di ponsel."
+          },
+          {
+            "jp": "みそしるは[簡単|かんたん]で[作|つく]りやすかったです。でも、[塩|しお]を[入|い]れすぎてしまって、すこしからくなりました。",
+            "id": "Sup miso mudah dibuat. Tetapi saya malah terlalu banyak memasukkan garam sehingga agak asin."
+          },
+          {
+            "jp": "[水|みず]をすこし[足|た]してもう[一度|いちど][味|あじ]を[見|み]ると、ちょうどよくなりました。[魚|さかな]もきれいに[焼|や]けました。",
+            "id": "Saat saya tambahkan sedikit air dan cicipi sekali lagi, rasanya jadi pas. Ikannya juga matang dengan bagus."
+          },
+          {
+            "jp": "[友達|ともだち]は「とてもおいしいね」といって、ぜんぶ[食|た]べてしまいました。",
+            "id": "Teman saya berkata 'Enak sekali ya!' lalu menghabiskan semuanya."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[健康|けんこう]のための[自炊|じすい]",
+        "grammar": ["〜ために", "〜ようにしています", "〜てあります", "〜たばかりです", "〜たほうがいいです"],
+        "paragraphs": [
+          {
+            "jp": "[健康|けんこう]のために、[毎日|まいにち]なるべく[自分|じぶん]で[料理|りょうり]をするようにしています。[外|そと]で[食|た]べるより[安|やす]いし、[野菜|やさい]もたくさん[食|た]べられます。",
+            "id": "Demi kesehatan, setiap hari saya selalu berusaha memasak sendiri sebisa mungkin. Lebih murah daripada makan di luar, dan bisa makan banyak sayur."
+          },
+          {
+            "jp": "[冷蔵庫|れいぞうこ]の[中|なか]には、[昨日|きのう][買|か]った[野菜|やさい]と[魚|さかな]が[入|い]れてあります。[新|あたら]しいフライパンも[買|か]ったばかりなので、[料理|りょうり]が[楽|たの]しいです。",
+            "id": "Di dalam kulkas sudah disimpan sayur dan ikan yang dibeli kemarin. Karena baru saja membeli wajan baru juga, memasak jadi menyenangkan."
+          },
+          {
+            "jp": "[夜|よる][遅|おそ]くに[食|た]べないほうがいいと[聞|き]いたので、[七時|しちじ]までに[夕飯|ゆうはん]を[終|お]わらせています。",
+            "id": "Karena saya dengar sebaiknya tidak makan terlalu larut malam, saya menyelesaikan makan malam paling lambat pukul 7."
+          },
+          {
+            "jp": "これからも[色々な|いろいろな][料理|りょうり]の[作|つく]り[方|かた]を[覚|おぼ]えていきたいです。",
+            "id": "Ke depannya saya ingin terus menghafal cara membuat bermacam-macam masakan."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "health-hospital",
+    "theme": "Kesehatan & Rumah Sakit",
+    "days": [12, 23],
+    "levels": {
+      "mudah": {
+        "title": "[病院|びょういん]へ[行|い]きます",
+        "grammar": ["〜ています", "〜てください", "〜てはいけません", "〜たい"],
+        "paragraphs": [
+          {
+            "jp": "[今朝|けさ]から[頭|あたま]が[痛|いた]いです。[熱|ねつ]もすこしあります。きのう[雨|あめ]にぬれたからです。",
+            "id": "Sejak pagi tadi kepala saya sakit. Saya juga sedikit demam. Karena kemarin kehujanan."
+          },
+          {
+            "jp": "[会社|かいしゃ]に[電話|でんわ]をして、[今日|きょう]は[休|やす]みますと[伝|つた]えました。それから、[近|ちか]くの[病院|びょういん]へ[行|い]きました。",
+            "id": "Saya menelepon kantor dan menyampaikan bahwa hari ini saya libur. Lalu saya pergi ke rumah sakit terdekat."
+          },
+          {
+            "jp": "[医者|いしゃ]は「かぜですね。この[薬|くすり]を[飲|の]んでください。[今日|きょう]はおふろに[入|はい]ってはいけません」といいました。",
+            "id": "Dokter berkata, 'Ini masuk angin ya. Tolong minum obat ini. Hari ini tidak boleh berendam/mandi air hangat.'"
+          },
+          {
+            "jp": "[家|いえ]へ[帰|かえ]って[薬|くすり]を[飲|の]みました。[早|はや]く[元気|げんき]になりたいです。",
+            "id": "Saya pulang ke rumah dan minum obat. Saya ingin cepat sehat."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[体|からだ]の[調子|ちょうし]と[安心|あんしん]",
+        "grammar": ["〜たあとで", "〜てしまいました", "〜なければなりません", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "[先週|せんしゅう]は[仕事|しごと]で[無理|むり]をしすぎたので、[体|からだ]の[調子|ちょうし]がわるくなってしまいました。[夜|よる]もあまりねむれませんでした。",
+            "id": "Karena minggu lalu terlalu memaksakan diri dalam pekerjaan, kondisi tubuh saya menjadi buruk. Malam pun tidak bisa tidur nyenyak."
+          },
+          {
+            "jp": "[心配|しんぱい]だったので、[病院|びょういん]で[診|み]てもらいました。[医者|いしゃ]に「[二日|ふつか]ぐらいゆっくり[休|やす]まなければなりませんよ」といわれました。",
+            "id": "Karena khawatir, saya memeriksakan diri di rumah sakit. Dokter bilang, 'Anda harus istirahat santai sekitar 2 hari.'"
+          },
+          {
+            "jp": "[薬|くすり]を[飲|の]んだあとで、ずっとベッドでねました。[友達|ともだち]が[果物|くだもの]をもってきてくれて、とてもうれしかったです。",
+            "id": "Setelah minum obat, saya terus tidur di ranjang. Teman membawakan buah untuk saya, saya sangat senang."
+          },
+          {
+            "jp": "[今朝|けさ]は[熱|ねつ]がさがって、[安心|あんしん]しました。",
+            "id": "Pagi ini demamnya sudah turun dan saya merasa lega."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[病気|びょうき]をふせぐ[習慣|しゅうかん]",
+        "grammar": ["〜のに", "〜たほうがいいです", "〜ようにしています", "〜たまま"],
+        "paragraphs": [
+          {
+            "jp": "[冬|ふゆ]は[寒|さむ]いのに、[窓|まど]を[開|あ]けたままねてしまったことがあります。その[次|つぎ]の[日|ひ]、のどが[痛|いた]くて[声|こえ]がでなくなりました。",
+            "id": "Padahal musim dingin itu dingin, saya pernah ketiduran dengan jendela dibiarkan terbuka. Keesokan harinya tenggorokan sakit dan suara tidak keluar."
+          },
+          {
+            "jp": "[医者|いしゃ]から「[外|そと]から[帰|かえ]ったら、すぐ[手|て]を[洗|あら]ってうがいをしたほうがいいですよ」と[教|おし]えてもらいました。",
+            "id": "Dokter memberi tahu saya, 'Kalau pulang dari luar, sebaiknya segera cuci tangan dan berkumur.'"
+          },
+          {
+            "jp": "それからは、[毎日|まいにち][早|はや]くねて、[野菜|やさい]をたくさん[食|た]べるようにしています。[運動|うんどう]も[週|しゅう]に[二回|にかい]つづけています。",
+            "id": "Sejak itu, saya selalu berusaha tidur lebih awal setiap hari dan makan banyak sayur. Olahraga juga saya teruskan 2 kali seminggu."
+          },
+          {
+            "jp": "[健康|けんこう]なら、[仕事|しごと]も[勉強|べんきょう]も[楽|たの]しくつづけられるでしょう。",
+            "id": "Kalau sehat, pekerjaan maupun belajar pasti bisa terus dilakukan dengan menyenangkan."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bank-post-office",
+    "theme": "Bank & Kantor Pos",
+    "days": [19, 15],
+    "levels": {
+      "mudah": {
+        "title": "[銀行|ぎんこう]と[郵便局|ゆうびんきょく]",
+        "grammar": ["〜ています", "〜たい", "〜てから", "〜ことができます"],
+        "paragraphs": [
+          {
+            "jp": "[今日|きょう]の[午後|ごご]、[銀行|ぎんこう]と[郵便局|ゆうびんきょく]へ[行|い]きます。[銀行|ぎんこう]は[駅|えき]の[近|ちか]くにあって、とても[便利|べんり]です。",
+            "id": "Sore ini saya pergi ke bank dan kantor pos. Banknya ada di dekat stasiun dan sangat praktis."
+          },
+          {
+            "jp": "[最初|さいしょ]に[銀行|ぎんこう]のATMで[現金|げんきん]を[下|お]ろします。[暗証番号|あんしょうばんごう]を[押|お]して、[金額|きんがく]をえらびます。",
+            "id": "Pertama saya mengambil uang tunai di ATM bank. Saya menekan nomor PIN lalu memilih jumlah uang."
+          },
+          {
+            "jp": "[銀行|ぎんこう]を[出|で]てから、[郵便局|ゆうびんきょく]へ[行|い]きます。[国|くに]の[家族|かぞく]に[荷物|にもつ]と[手紙|てがみ]を[送|おく]りたいです。",
+            "id": "Setelah keluar dari bank, saya pergi ke kantor pos. Saya ingin mengirim paket dan surat kepada keluarga di negara asal."
+          },
+          {
+            "jp": "[郵便局|ゆうびんきょく]では[住所|じゅうしょ]を[記入|きにゅう]して、[送料|そうりょう]を[払|はら]いました。[一週間|いっしゅうかん]ぐらいでとどくそうです。",
+            "id": "Di kantor pos saya mengisi alamat lalu membayar biaya kirim. Katanya akan sampai dalam waktu sekitar 1 minggu."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[口座|こうざ]を[作|つく]る",
+        "grammar": ["〜なければなりません", "〜てもらいます", "〜ておきます", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "[日本|にほん]で[働|はたら]くので、[銀行|ぎんこう]の[口座|こうざ]を[作|つく]らなければなりません。[銀行員|ぎんこういん]に[作|つく]り[方|かた]を[説明|せつめい]してもらいました。",
+            "id": "Karena bekerja di Jepang, saya harus membuat rekening bank. Saya minta dijelaskan cara membuatnya kepada pegawai bank."
+          },
+          {
+            "jp": "[紙|かみ]に[名前|なまえ]と[住所|じゅうしょ]を[記入|きにゅう]して、[身分証明書|みぶんしょうめいしょ]をみせました。[間違|まちが]いがないか、よく[確認|かくにん]しておきました。",
+            "id": "Saya mengisi nama dan alamat di formulir, lalu menunjukkan kartu identitas. Saya memeriksa baik-baik terlebih dahulu agar tidak ada kesalahan."
+          },
+          {
+            "jp": "[口座番号|こうざばんごう]がわかったので、あとで[会社|かいしゃ]に[伝|つた]えます。ATMは[昼|ひる]なら[手数料|てすうりょう]が[無料|むりょう]なので[便利|べんり]です。",
+            "id": "Karena nomor rekeningnya sudah diketahui, nanti saya sampaikan ke kantor. ATM kalau siang biaya adminnya gratis sehingga praktis."
+          },
+          {
+            "jp": "[帰|かえ]りに[細|こま]かいお[金|かね]で[切手|きって]を[買|か]って、[手紙|てがみ]も[送|おく]りました。",
+            "id": "Saat pulang saya membeli perangko dengan uang receh lalu mengirim surat juga."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[宅配便|たくはいびん]と[ATM|ATM]の[利用|りよう]",
+        "grammar": ["〜のに", "〜たばかりです", "〜ようにします", "〜ば"],
+        "paragraphs": [
+          {
+            "jp": "[日本|にほん]の[宅配便|たくはいびん]は[時間|じかん]を[指定|してい]できるので、[仕事|しごと]が[忙|いそが]しくても[荷物|にもつ]を[受|う]けとることができます。[昨日|きのう][注文|ちゅうもん]したばかりなのに、[今日|きょう]の[午後|ごご]もうとどきました。",
+            "id": "Karena layanan kirim di Jepang bisa menentukan jam, meski sibuk bekerja tetap bisa menerima paket. Padahal baru saja memesan kemarin, sore ini sudah sampai."
+          },
+          {
+            "jp": "[銀行|ぎんこう]のATMも[利用|りよう]すれば、[並|なら]ばなくてもすぐにお[金|かね]を[払|はら]うことができます。ただ、[夜|よる]は[閉|し]まることもあるので、[早|はや]めに[行|い]くようにしています。",
+            "id": "Kalau memanfaatkan ATM bank juga, tanpa antre pun bisa langsung membayar uang. Hanya saja karena malam hari terkadang tutup, saya berusaha pergi lebih awal."
+          },
+          {
+            "jp": "[暗証番号|あんしょうばんごう]は[他|ほか]の[人|ひと]に[知|し]られないように、[大切|たいせつ]に[管理|かんり]したほうがいいです。",
+            "id": "Nomor PIN sebaiknya dijaga baik-baik agar tidak diketahui orang lain."
+          },
+          {
+            "jp": "[生活|せいかつ]に[慣|な]れれば、[銀行|ぎんこう]や[郵便局|ゆうびんきょく]の[手続|てつづ]きも[簡単|かんたん]になるでしょう。",
+            "id": "Kalau sudah terbiasa dengan kehidupan di sini, urusan bank dan kantor pos pun pasti akan menjadi mudah."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "internet-plan",
+    "theme": "Internet & Rencana Masa Depan",
+    "days": [20, 21, 16],
+    "levels": {
+      "mudah": {
+        "title": "インターネットで[勉強|べんきょう]",
+        "grammar": ["〜ています", "〜ことができます", "〜たい", "〜つもりです"],
+        "paragraphs": [
+          {
+            "jp": "わたしは[毎日|まいにち]インターネットで[日本語|にほんご]を[勉強|べんきょう]しています。スマホでもパソコンでも[動画|どうが]を[見|み]ることができます。",
+            "id": "Setiap hari saya belajar bahasa Jepang lewat internet. Baik di ponsel maupun komputer, saya bisa menonton video."
+          },
+          {
+            "jp": "[分からない|わからない][言葉|ことば]があったら、すぐに[調|しら]べています。[無料|むりょう]のアプリもたくさんあって、とても[便利|べんり]です。",
+            "id": "Kalau ada kata yang tidak dimengerti, saya langsung mencarinya. Aplikasi gratis juga banyak dan sangat praktis."
+          },
+          {
+            "jp": "[来年|らいねん]は[日本|にほん]で[働|はたら]きたいです。そのために、[今年|ことし]の[予定|よてい]をしっかり[決|き]めるつもりです。",
+            "id": "Tahun depan saya ingin bekerja di Jepang. Untuk itu, saya berencana menentukan rencana tahun ini dengan baik."
+          },
+          {
+            "jp": "[毎日|まいにち]すこしずつ[練習|れんしゅう]をつづけます。",
+            "id": "Setiap hari saya terus berlatih sedikit demi sedikit."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "Wi-Fiのトラブルと[連絡|れんらく]",
+        "grammar": ["〜てしまいました", "〜ので", "〜てみます", "〜なければなりません"],
+        "paragraphs": [
+          {
+            "jp": "[昨日|きのう]の[夜|よる]、[急|きゅう]に[部屋|へや]のインターネットが[切|き]れてしまいました。オンラインの[授業|じゅぎょう]があったので、とてもあわてました。",
+            "id": "Tadi malam tiba-tiba internet di kamar terputus. Karena ada kelas online, saya sangat panik."
+          },
+          {
+            "jp": "ルーターの[電源|でんげん]を[一度|いちど][消|け]して、[再起動|さいきどう]してみました。でも、まだつながらなかったので、スマホから[先生|せんせい]に[メッセージ|メッセージ]を[送|おく]りました。",
+            "id": "Saya mencoba mematikan daya router sekali lalu me-restart-nya. Tetapi masih belum tersambung, jadi saya mengirim pesan ke guru lewat ponsel."
+          },
+          {
+            "jp": "[今朝|けさ]はもう[直|なお]っていて、[安心|あんしん]しました。[大事な|だいじな][予定|よてい]の[前|まえ]には、[接続|せつぞく]を[確認|かくにん]しなければなりませんね。",
+            "id": "Pagi ini sudah kembali normal dan saya lega. Sebelum jadwal penting, memang harus memeriksa koneksi dulu ya."
+          },
+          {
+            "jp": "[次|つぎ]の[授業|じゅぎょう]は[問題|もんだい]なく[参加|さんか]できそうです。",
+            "id": "Kelas berikutnya tampaknya bisa diikuti tanpa masalah."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[将来|しょうらい]の[計画|けいかく]",
+        "grammar": ["〜ようと思っています", "〜ために", "〜ようになる", "〜でしょう"],
+        "paragraphs": [
+          {
+            "jp": "[大学|だいがく]を[卒業|そつぎょう]したら、[日本|にほん]の[会社|かいしゃ]で[働|はたら]こうと[思|おも]っています。その[夢|ゆめ]をかなえるために、[今|いま]から[情報|じょうほう]を[集|あつ]めています。",
+            "id": "Setelah lulus universitas, saya berniat bekerja di perusahaan Jepang. Demi mewujudkan impian itu, sejak sekarang saya mengumpulkan informasi."
+          },
+          {
+            "jp": "インターネットを[使|つか]えば、[遠|とお]くにいても[日本|にほん]のニュースや[文化|ぶんか]を[知|し]ることができます。[毎日|まいにち][聞|き]いているうちに、[自然|しぜん]な[会話|かいわ]もわかるようになりました。",
+            "id": "Kalau memakai internet, meski berada jauh pun bisa tahu berita dan budaya Jepang. Seiring mendengarkan setiap hari, percakapan alami pun menjadi bisa saya pahami."
+          },
+          {
+            "jp": "[最初|さいしょ]は[不安|ふあん]もあるでしょうが、しっかり[準備|じゅんび]しておけば[大丈夫|だいじょうぶ]だと[思|おも]います。",
+            "id": "Awalnya mungkin ada rasa cemas juga, tetapi kalau sudah mempersiapkan diri dengan baik, saya rasa pasti tidak apa-apa."
+          },
+          {
+            "jp": "[一歩|いっぽ]ずつ[計画|けいかく]どおりに[進|すす]んでいきたいです。",
+            "id": "Saya ingin melangkah maju selangkah demi selangkah sesuai rencana."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "festival-culture",
+    "theme": "Festival & Budaya Jepang",
+    "days": [10, 18, 27],
+    "levels": {
+      "mudah": {
+        "title": "[夏|なつ]の[お祭|おまつ]り",
+        "grammar": ["〜ています", "〜たい", "〜てから", "〜ましょう"],
+        "paragraphs": [
+          {
+            "jp": "[先週|せんしゅう]の[土曜日|どようび]、[友達|ともだち]と[日本|にほん]の[お祭|おまつ]りへ[行|い]きました。[町|まち]にはたくさんの[人|ひと]がいました。",
+            "id": "Sabtu minggu lalu, saya pergi ke festival Jepang bersama teman. Di kota ada banyak sekali orang."
+          },
+          {
+            "jp": "[着物|きもの]やゆかたを[着|き]ている[人|ひと]も[多|おお]かったです。とてもきれいで、わたしも[着|き]てみたいです。",
+            "id": "Orang yang memakai kimono dan yukata juga banyak. Sangat indah, saya juga ingin mencobanya."
+          },
+          {
+            "jp": "たこやきを[食|た]べてから、[夜|よる]の[花火|はなび]を[見|み]ました。[大|おお]きい[音|おと]がして、[空|そら]がとてもきれいでした。",
+            "id": "Setelah makan takoyaki, kami melihat kembang api malam. Suaranya besar dan langitnya sangat indah."
+          },
+          {
+            "jp": "[来年|らいねん]もまた[一緒|いっしょ]に[行|い]きましょうと[約束|やくそく]しました。",
+            "id": "Kami berjanji, 'Tahun depan ayo pergi bersama lagi!'"
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[友達|ともだち]の[結婚式|けっこんしき]",
+        "grammar": ["〜たことがあります", "〜てくれてありがとう", "〜なければなりません", "〜たり〜たりしました"],
+        "paragraphs": [
+          {
+            "jp": "[先月|せんげつ]、[日本|にほん]の[友達|ともだち]の[結婚式|けっこんしき]に[招待|しょうたい]されました。[日本|にほん]の[結婚式|けっこんしき]に[参加|さんか]したのは[初|はじ]めてでした。",
+            "id": "Bulan lalu saya diundang ke upacara pernikahan teman Jepang. Ini pertama kalinya saya menghadiri pernikahan Jepang."
+          },
+          {
+            "jp": "[招待状|しょうたいじょう]をもらったら、[早|はや]めに[返事|へんじ]を[出|だ]さなければなりません。[特別|とくべつ]な[日|ひ]なので、きれいな[服|ふく]を[準備|じゅんび]しました。",
+            "id": "Kalau menerima surat undangan, harus segera mengirim balasan. Karena hari spesial, saya menyiapkan pakaian yang rapi."
+          },
+          {
+            "jp": "[式|しき]ではおいしい[料理|りょうり]を[食|た]べたり、みんなで[写真|しゃしん]を[撮|と]ったりしました。[友達|ともだち]に「[招待|しょうたい]してくれてありがとう。おめでとうございます」と[伝|つた]えました。",
+            "id": "Di acara itu kami makan masakan enak, berfoto bersama, dan lain-lain. Saya menyampaikan kepada teman, 'Terima kasih sudah mengundang. Selamat!'"
+          },
+          {
+            "jp": "とても[楽|たの]しい[一日|いちにち]を[過|す]ごすことができました。",
+            "id": "Saya bisa menghabiskan satu hari yang sangat menyenangkan."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[お正月|おしょうがつ]と[忘年会|ぼうねんかい]",
+        "grammar": ["〜そうです", "〜のに", "〜たあとで", "〜でしょう"],
+        "paragraphs": [
+          {
+            "jp": "[日本|にほん]では[十二月|じゅうにがつ]になると、[会社|かいしゃ]や[友達|ともだち]と[忘年会|ぼうねんかい]を[行|おこな]うそうです。[一年|いちねん]の[仕事|しごと]を[振|ふ]り返って、みんなで[飲|の]み[会|かい]をします。",
+            "id": "Di Jepang, katanya saat bulan Desember tiba, diadakan pesta akhir tahun bersama kantor atau teman. Mengingat kembali kerja setahun, lalu mengadakan acara minum bersama."
+          },
+          {
+            "jp": "そして[一月|いちがつ]の[お正月|おしょうがつ]には、[連休|れんきゅう]で[家族|かぞく]の[家|いえ]へ[帰|かえ]る[人|ひと]が[多|おお]いです。[冬|ふゆ]はとても[寒|さむ]いのに、たくさんの[人|ひと]が[神社|じんじゃ]へおまいりに[行|い]きます。",
+            "id": "Lalu saat tahun baru bulan Januari, banyak orang pulang ke rumah keluarga saat libur panjang. Padahal musim dingin sangat dingin, banyak orang pergi berdoa ke kuil."
+          },
+          {
+            "jp": "[国|くに]によって[文化|ぶんか]や[祝|いわ]い[方|かた]がちがうので、[知|し]れば[知|し]るほどおもしろいです。",
+            "id": "Karena budaya dan cara merayakan berbeda-beda di tiap negara, makin tahu makin menarik."
+          },
+          {
+            "jp": "[今年|ことし]の[年末|ねんまつ]は、わたしも[日本|にほん]の[文化|ぶんか]を[体験|たいけん]してみたいと[思|おも]います。",
+            "id": "Akhir tahun ini saya juga ingin mencoba mengalami budaya Jepang."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "moving-living-alone",
+    "theme": "Pindah Rumah & Tinggal Sendiri",
+    "days": [25, 26, 4],
+    "levels": {
+      "mudah": {
+        "title": "[一人暮|ひとりぐ]らしの[部屋|へや]",
+        "grammar": ["〜ています", "〜まえに", "〜たい", "〜ことができます"],
+        "paragraphs": [
+          {
+            "jp": "[先月|せんげつ]、[新|あたら]しいアパートへ[引|ひ]っ[越|こ]しました。[今|いま]は[一人|ひとり]で[住|す]んでいます。",
+            "id": "Bulan lalu saya pindah ke apartemen baru. Sekarang saya tinggal sendirian."
+          },
+          {
+            "jp": "[部屋|へや]は[小|ちい]さいですが、[駅|えき]に[近|ちか]くて[静|しず]かです。[近|ちか]くにスーパーもあるので、[買|か]い[物|もの]がとても[便利|べんり]です。",
+            "id": "Kamarnya kecil, tetapi dekat stasiun dan tenang. Karena di dekat sini ada supermarket juga, belanja sangat praktis."
+          },
+          {
+            "jp": "[洗濯|せんたく]や[掃除|そうじ]もぜんぶ[自分|じぶん]でしています。[休|やす]みの[日|ひ]に[部屋|へや]をきれいにしたいです。",
+            "id": "Mencuci dan bersih-bersih juga semuanya saya lakukan sendiri. Di hari libur saya ingin merapikan kamar."
+          },
+          {
+            "jp": "[友達|ともだち]をよんで、[一緒|いっしょ]にごはんを[食|た]べることができます。",
+            "id": "Saya bisa mengundang teman dan makan bersama."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[引|ひ]っ[越|こ]しの[準備|じゅんび]",
+        "grammar": ["〜ておきます", "〜なければなりません", "〜てもらいました", "〜てしまいました"],
+        "paragraphs": [
+          {
+            "jp": "[引|ひ]っ[越|こ]しの[前|まえ]に、[いらない|いらない][物|もの]を[捨|す]てておきました。[荷物|にもつ]が[多|おお]すぎると[運|はこ]ぶのが[大変|たいへん]だからです。",
+            "id": "Sebelum pindah rumah, saya membuang barang-barang yang tidak perlu terlebih dahulu. Karena kalau barang terlalu banyak, mengangkutnya berat."
+          },
+          {
+            "jp": "[重|おも]い[家具|かぐ]は[一人|ひとり]で[運|はこ]べないので、[友達|ともだち][二人|ふたり]に[手伝|てつだ]ってもらいました。[夕方|ゆうがた]までかかって、とてもつかれてしまいました。",
+            "id": "Karena perabot berat tidak bisa diangkat sendiri, saya minta dibantu 2 orang teman. Memakan waktu sampai sore dan saya sangat kelelahan."
+          },
+          {
+            "jp": "[引|ひ]っ[越|こ]したら、[市役所|しやくしょ]で[住所|じゅうしょ]の[変更|へんこう]もしなければなりません。[ゴミ|ゴミ]の[出|だ]し[方|かた]も[確認|かくにん]しました。",
+            "id": "Setelah pindah, saya juga harus mengubah alamat di balai kota. Cara membuang sampah juga sudah saya pastikan."
+          },
+          {
+            "jp": "[大変|たいへん]でしたが、[新|あたら]しい[生活|せいかつ]がはじまってうれしいです。",
+            "id": "Memang melelahkan, tetapi saya senang kehidupan baru sudah dimulai."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[一人暮|ひとりぐ]らしに[慣|な]れるまで",
+        "grammar": ["〜たばかりです", "〜のに", "〜ようになる", "〜てあります"],
+        "paragraphs": [
+          {
+            "jp": "[一人暮|ひとりぐ]らしを[始|はじ]めたばかりのころは、[毎日|まいにち][料理|りょうり]や[洗濯|せんたく]をするのが[大変|たいへん]でした。[仕事|しごと]でつかれているのに、ごみを[分別|ぶんべつ]して[出|だ]さなくてはいけませんでした。",
+            "id": "Saat baru memulai tinggal sendiri, memasak dan mencuci setiap hari terasa berat. Padahal lelah karena kerja, tetap harus memilah dan membuang sampah."
+          },
+          {
+            "jp": "でも、[半年|はんとし]ぐらいすむと、[家事|かじ]も[早|はや]く[終|お]わらせられるようになりました。[冷蔵庫|れいぞうこ]に[予定|よてい]のメモが[貼|は]ってあるので、ごみの[日|ひ]もわすれません。",
+            "id": "Namun setelah tinggal sekitar setengah tahun, pekerjaan rumah pun menjadi bisa diselesaikan dengan cepat. Karena di kulkas sudah ditempel catatan jadwal, hari sampah pun tidak lupa."
+          },
+          {
+            "jp": "[隣|となり]の[人|ひと]にもあいさつをしておいたので、なにかあればすぐ[相談|そうだん]できます。",
+            "id": "Karena sudah menyapa tetangga sebelah juga, kalau ada apa-apa bisa langsung berkonsultasi."
+          },
+          {
+            "jp": "[一人暮|ひとりぐ]らしは[自由|じゆう]で、いい[経験|けいけん]になると[思|おも]います。",
+            "id": "Tinggal sendiri itu bebas dan menurut saya menjadi pengalaman yang bagus."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "workplace-problem",
+    "theme": "Masalah di Tempat Kerja",
+    "days": [22, 28, 23],
+    "levels": {
+      "mudah": {
+        "title": "[職場|しょくば]での[仕事|しごと]",
+        "grammar": ["〜ています", "〜てください", "〜まえに", "〜てもいいですか"],
+        "paragraphs": [
+          {
+            "jp": "わたしは[今|いま]、[東京|とうきょう]の[工場|こうじょう]で[働|はたら]いています。[職場|しょくば]の[人|ひと]たちはみんなやさしいです。",
+            "id": "Sekarang saya bekerja di pabrik di Tokyo. Orang-orang di tempat kerja semuanya ramah."
+          },
+          {
+            "jp": "[仕事|しごと]を[始|はじ]める[前|まえ]に、[毎日|まいにち][安全|あんぜん]の[確認|かくにん]をしています。[規則|きそく]を[守|まも]ることがとても[大切|たいせつ]です。",
+            "id": "Sebelum memulai pekerjaan, setiap hari kami melakukan pengecekan keselamatan. Mematuhi peraturan sangatlah penting."
+          },
+          {
+            "jp": "[分からない|わからない]ことがあったら、[担当者|たんとうしゃ]に「ちょっと[質問|しつもん]してもいいですか」と[聞|き]きます。[担当者|たんとうしゃ]はていねいに[説明|せつめい]してくれます。",
+            "id": "Kalau ada hal yang tidak dimengerti, saya bertanya ke penanggung jawab, 'Bolehkah saya bertanya sebentar?' Penanggung jawab menjelaskannya dengan sopan."
+          },
+          {
+            "jp": "[今日|きょう]も[遅刻|ちこく]しないで、げんきに[仕事|しごと]をします。",
+            "id": "Hari ini juga saya tidak terlambat dan bekerja dengan semangat."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[仕事|しごと]のミスと[修正|しゅうせい]",
+        "grammar": ["〜てしまいました", "〜なければなりません", "〜てもらいます", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "[昨日|きのう]、[レポート|レポート]の[数字|すうじ]を[間違|まちが]えてしまいました。[原因|げんいん]は[急|いそ]いでいて[確認|かくにん]しなかったことでした。",
+            "id": "Kemarin saya salah mengetik angka pada laporan. Penyebabnya adalah karena terburu-buru dan tidak memeriksa lagi."
+          },
+          {
+            "jp": "すぐに[担当者|たんとうしゃ]に[報告|ほうこく]して、あやまりました。[担当者|たんとうしゃ]は[怒|おこ]らないで、「[詳|くわ]しく[調|しら]べて[修正|しゅうせい]しましょう」といってくれました。",
+            "id": "Saya segera melapor kepada penanggung jawab dan meminta maaf. Penanggung jawab tidak marah dan berkata, 'Mari kita periksa dengan teliti dan revisi.'"
+          },
+          {
+            "jp": "[先輩|せんぱい]にも[手伝|てつだ]ってもらって、[夕方|ゆうがた]までにただしく[直|なお]すことができました。[人間関係|にんげんかんけい]がいい[職場|しょくば]なので、とてもたすかりました。",
+            "id": "Saya juga dibantu senior sehingga bisa memperbaikinya dengan benar sebelum sore. Karena hubungan antarmanusia di tempat kerja baik, saya sangat terbantu."
+          },
+          {
+            "jp": "[次|つぎ]からはかならず[二回|にかい][確認|かくにん]しなければなりません。",
+            "id": "Lain kali saya harus selalu memeriksa dua kali."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[会議|かいぎ]と[連絡|れんらく]の[ルール|ルール]",
+        "grammar": ["〜場合", "〜ようにしています", "〜たほうがいいです", "〜ところです", "〜でしょう"],
+        "paragraphs": [
+          {
+            "jp": "[職場|しょくば]で[席|せき]を[外|はず]す[場合|ばあい]や[外出|がいしゅつ]するときは、かならず[隣|となり]の[人|ひと]に[伝|つた]えるようにしています。[担当者|たんとうしゃ]が[不在|ふざい]だと、[お客|おきゃく]さんがこまるからです。",
+            "id": "Di tempat kerja, apabila meninggalkan tempat duduk atau keluar kantor, saya selalu berusaha memberi tahu orang sebelah. Karena kalau penanggung jawab absen/tidak di tempat, tamu akan kesulitan."
+          },
+          {
+            "jp": "[今日|きょう]は[本社|ほんしゃ]と[支店|してん]の[会議|かいぎ]があって、[今|いま]から[資料|しりょう]を[説明|せつめい]するところです。[反対|はんたい]の[意見|いけん]がでても、まず[理由|りゆう]をよく[聞|き]いたほうがいいと[思|おも]います。",
+            "id": "Hari ini ada rapat kantor pusat dan cabang, dan sekarang saya baru akan menjelaskan materinya. Meski muncul pendapat yang menentang, menurut saya sebaiknya dengarkan alasannya dulu baik-baik."
+          },
+          {
+            "jp": "[会社|かいしゃ]の[許可|きょか]をもらって[早|はや]く[帰|かえ]るときも、[理由|りゆう]をきちんと[説明|せつめい]すれば[理解|りかい]してもらえるでしょう。",
+            "id": "Saat pulang lebih awal dengan izin perusahaan pun, kalau menjelaskan alasannya dengan jelas pasti akan dimengerti."
+          },
+          {
+            "jp": "おたがいに[ルール|ルール]を[守|まも]れば、もっと[働|はたら]きやすい[職場|しょくば]になると[思|おも]います。",
+            "id": "Kalau saling mematuhi aturan, saya rasa tempat kerja akan menjadi lebih nyaman."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "disaster-safety",
+    "theme": "Persiapan Menghadapi Bencana",
+    "days": [24, 15, 21],
+    "levels": {
+      "mudah": {
+        "title": "[地震|じしん]の[準備|じゅんび]",
+        "grammar": ["〜ています", "〜てください", "〜てはいけません", "〜まえに"],
+        "paragraphs": [
+          {
+            "jp": "[日本|にほん]は[地震|じしん]が[多|おお]い[国|くに]です。わたしも[先月|せんげつ]、[小|ちい]さい[地震|じしん]を[経験|けいけん]しました。",
+            "id": "Jepang adalah negara yang sering mengalami gempa. Bulan lalu saya juga mengalami gempa kecil."
+          },
+          {
+            "jp": "[地震|じしん]のときは、あわてて[外|そと]へ[出|で]てはいけません。まず[机|つくえ]の[下|した]に[入|はい]って、[頭|あたま]を[守|まも]ってください。",
+            "id": "Saat gempa, tidak boleh panik lalu keluar. Pertama masuklah ke bawah meja dan lindungi kepala."
+          },
+          {
+            "jp": "[部屋|へや]には[水|みず]と[食|た]べ[物|もの]と[懐中電灯|かいちゅうでんとう]を[置|お]いています。[逃|に]げる[場所|ばしょ]も[地図|ちず]で[確認|かくにん]しています。",
+            "id": "Di kamar saya menaruh air, makanan, dan senter. Tempat evakuasi juga sudah saya pastikan di peta."
+          },
+          {
+            "jp": "[危|あぶ]ないことがおきる[前|まえ]に、しっかり[準備|じゅんび]をしておきたいです。",
+            "id": "Sebelum hal berbahaya terjadi, saya ingin mempersiapkannya dengan baik."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[台風|たいふう]の[日|ひ]の[注意|ちゅうい]",
+        "grammar": ["〜かもしれません", "〜ておきます", "〜てはいけません", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "ニュースによると、[明日|あした]は[大|おお]きい[台風|たいふう]が[来|く]るかもしれません。[強|つよ]い[風|かぜ]と[大雨|おおあめ]で、[電車|でんしゃ]が[止|と]まるかもしれないそうです。",
+            "id": "Menurut berita, besok mungkin akan datang topan besar. Katanya karena angin kencang dan hujan lebat, kereta mungkin berhenti."
+          },
+          {
+            "jp": "[停電|ていでん]になるかもしれないので、[今日|きょう]のうちにスマホを[充電|じゅうでん]しておきます。[水|みず]やパンも[三日分|みっかぶん][買|か]っておきました。",
+            "id": "Karena mungkin terjadi pemadaman listrik, hari ini juga saya mengisi daya ponsel terlebih dahulu. Air dan roti untuk 3 hari juga sudah saya beli."
+          },
+          {
+            "jp": "[台風|たいふう]の[日|ひ]は[川|かわ]や[海|うみ]の[近|ちか]くへ[行|い]ってはいけません。[とても危ない|とてもあぶない]からです。",
+            "id": "Pada hari topan, tidak boleh pergi ke dekat sungai atau laut. Karena sangat berbahaya."
+          },
+          {
+            "jp": "[窓|まど]をしっかり[閉|し]めて、[安全|あんぜん]な[家|いえ]の[中|なか]ですごします。",
+            "id": "Saya menutup jendela rapat-rapat dan berada di dalam rumah yang aman."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[防災|ぼうさい]の[大切|たいせつ]さ",
+        "grammar": ["〜ために", "〜てあります", "〜たほうがいいです", "〜ようにしています"],
+        "paragraphs": [
+          {
+            "jp": "[大|おお]きい[災害|さいがい]がおきたときにこまらないために、[普段|ふだん]から[防災|ぼうさい]グッズを[準備|じゅんび]しておいたほうがいいです。[玄関|げんかん]の[近|ちか]くには[非常用|ひじょうよう]のかばんが[置|お]いてあります。",
+            "id": "Agar tidak kesulitan saat bencana besar terjadi, sebaiknya menyiapkan perlengkapan siaga bencana sejak hari biasa. Di dekat pintu masuk sudah ditaruh tas darurat."
+          },
+          {
+            "jp": "[家族|かぞく]や[友達|ともだち]とも、[電話|でんわ]がつながらないときにどこで[会|あ]うか[決|き]めてあります。[近|ちか]くの[小学校|しょうがっこう]が[避難場所|ひなんばしょ]です。",
+            "id": "Bersama keluarga dan teman pun sudah ditentukan akan bertemu di mana jika telepon tidak tersambung. SD terdekat adalah tempat evakuasi."
+          },
+          {
+            "jp": "[会社|かいしゃ]や[町|まち]の[避難訓練|ひなんくんれん]にはなるべく[参加|さんか]するようにしています。[一回|いっかい]でも[経験|けいけん]しておけば、いざというときも[落ち着いて|おちついて][行動|こうどう]できるでしょう。",
+            "id": "Saya selalu berusaha sebisa mungkin mengikuti latihan evakuasi kantor atau kota. Kalau sudah mengalami sekali saja, saat darurat pun pasti bisa bertindak dengan tenang."
+          },
+          {
+            "jp": "[自分|じぶん]の[命|いのち]を[守|まも]る[知識|ちしき]は、だれにとっても[大切|たいせつ]です。",
+            "id": "Pengetahuan untuk melindungi nyawa sendiri sangat penting bagi siapa pun."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "shopping-mall",
+    "theme": "Belanja Baju & Oleh-oleh di Mal",
+    "days": [4, 5, 11, 14],
+    "levels": {
+      "mudah": {
+        "title": "デパートで[買|か]い[物|もの]",
+        "grammar": ["〜ています", "〜たい", "〜てもいいですか", "〜つもりです"],
+        "paragraphs": [
+          {
+            "jp": "[今日|きょう]は[友達|ともだち]と[駅|えき]の[近|ちか]くのデパートへ[行|い]きます。[冬|ふゆ]の[新|あたら]しい[服|ふく]とくつを[買|か]いたいです。",
+            "id": "Hari ini saya pergi ke mal dekat stasiun bersama teman. Saya ingin membeli baju musim dingin baru dan sepatu."
+          },
+          {
+            "jp": "[三階|さんがい]の[店|みせ]には[白|しろ]いシャツや[黒|くろ]いコートがたくさん[並|なら]んでいます。[店員|てんいん]に「これを[着|き]てみてもいいですか」と[聞|き]きました。",
+            "id": "Di toko lantai 3 berjajar banyak kemeja putih dan mantel hitam. Saya bertanya kepada pegawai toko, 'Bolehkah saya mencoba memakai ini?'"
+          },
+          {
+            "jp": "[鏡|かがみ]で[見|み]ると、サイズもちょうどよかったです。[値段|ねだん]は[五千円|ごせんえん]でしたが、とてもあたたかいので[買|か]いました。",
+            "id": "Saat dilihat di cermin, ukurannya pas sekali. Harganya 5.000 yen, tetapi karena sangat hangat saya membelinya."
+          },
+          {
+            "jp": "[地下|ちか]の[売|う]り[場|ば]で[家族|かぞく]のためにお[菓子|かし]も[買|か]うつもりです。",
+            "id": "Di bagian penjualan lantai bawah tanah, saya juga berencana membeli camilan untuk keluarga."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "お[土産|みやげ]を[選|えら]ぶ[日|ひ]",
+        "grammar": ["〜ながら", "〜やすい", "〜すぎる", "〜てみます", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "[来月|らいげつ][国|くに]へ[帰|かえ]るので、[友達|ともだち]と[一緒|いっしょ]にお[土産|みやげ]を[探|さが]しに[行|い]きました。[色々|いろいろ]な[店|みせ]を[見|み]ながら[歩|ある]きました。",
+            "id": "Karena bulan depan saya pulang ke negara asal, saya pergi mencari oleh-oleh bersama teman. Kami berjalan sambil melihat bermacam-macam toko."
+          },
+          {
+            "jp": "[最初|さいしょ]に[見|み]た[お茶|おちゃ]のセットはきれいでしたが、[箱|はこ]が[大|おお]きすぎて[重|おも]かったです。スーツケースに[入|い]りやすい[小|ちい]さいものを[選|えら]ぶことにしました。",
+            "id": "Set teh yang pertama dilihat memang bagus, tetapi kotaknya terlalu besar dan berat. Saya memutuskan memilih barang kecil yang mudah masuk ke koper."
+          },
+          {
+            "jp": "[試食|ししょく]のクッキーを[食|た]べてみると、とてもおいしかったです。[値段|ねだん]も[安|やす]かったので、[五箱|ごはこ][買|か]いました。",
+            "id": "Saat saya coba cicipi kue kering sampelnya, rasanya sangat enak. Karena harganya juga murah, saya membeli 5 kotak."
+          },
+          {
+            "jp": "たくさん[歩|ある]いて[足|あし]がつかれましたが、いいお[土産|みやげ]がみつかってよかったです。",
+            "id": "Kaki saya lelah karena banyak berjalan, tetapi syukurlah bisa menemukan oleh-oleh yang bagus."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[上手|じょうず]な[買|か]い[物|もの]のコツ",
+        "grammar": ["〜ために", "〜のに", "〜たほうがいいです", "〜ようにしています"],
+        "paragraphs": [
+          {
+            "jp": "セールで[安|やす]いと、つい[必要|ひつよう]ない[物|もの]まで[買|か]ってしまうことがあります。[昨日|きのう]も[見|み]るだけだったのに、[青|あお]いかばんを[買|か]ってしまいました。",
+            "id": "Kalau sedang diskon murah, kadang tanpa sadar membeli barang yang tidak perlu. Kemarin juga padahal cuma mau melihat, saya malah membeli tas biru."
+          },
+          {
+            "jp": "[無駄|むだ]な[買|か]い[物|もの]をしないために、[店|みせ]へ[行|い]く[前|まえ]に[買|か]うもののリストを[書|か]くようにしています。[値段|ねだん]も[別|べつ]の[店|みせ]と[比|くら]べたほうがいいです。",
+            "id": "Agar tidak berbelanja boros, sebelum pergi ke toko saya selalu berusaha menulis daftar belanjaan. Harganya juga sebaiknya dibandingkan dengan toko lain."
+          },
+          {
+            "jp": "[日本|にほん]の[店|みせ]は[ポイント|ポイント]カードを作っておけば、[次|つぎ]の[買|か]い[物|もの]で[使|つか]えるので[お得|おとく]です。",
+            "id": "Di toko Jepang kalau sudah membuat kartu poin, bisa dipakai pada belanja berikutnya sehingga lebih hemat."
+          },
+          {
+            "jp": "[計画|けいかく]をたてて[買|か]い[物|もの]をすれば、お[金|かね]も[時間|じかん]も[大切|たいせつ]にできるでしょう。",
+            "id": "Kalau berbelanja dengan rencana, uang maupun waktu pasti bisa dijaga dengan baik."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "train-commute",
+    "theme": "Naik Kereta & Tersesat di Stasiun",
+    "days": [1, 2, 3, 22],
+    "levels": {
+      "mudah": {
+        "title": "[朝|あさ]の[電車|でんしゃ]",
+        "grammar": ["〜ています", "〜まえに", "〜てから", "〜ことができます"],
+        "paragraphs": [
+          {
+            "jp": "わたしは[毎日|まいにち][電車|でんしゃ]で[会社|かいしゃ]へ[行|い]っています。[朝|あさ][七時|しちじ][半|はん]に[家|いえ]を[出|で]て、[駅|えき]まで[十分|じゅっぷん][歩|ある]きます。",
+            "id": "Setiap hari saya pergi ke kantor naik kereta. Saya keluar rumah pukul 7.30 pagi dan berjalan 10 menit ke stasiun."
+          },
+          {
+            "jp": "[電車|でんしゃ]に[乗|の]る[前|まえ]に、ICカードに[千円|せんえん]チャージします。カードがあると、[切符|きっぷ]を[買|か]わないで[入|はい]ることができます。",
+            "id": "Sebelum naik kereta, saya mengisi saldo 1.000 yen ke kartu IC. Kalau punya kartu, bisa masuk tanpa membeli tiket kertas."
+          },
+          {
+            "jp": "[三|みっ]つ[目|め]の[駅|えき]で[降|お]りてから、[東|ひがし]の[出口|でぐち]を[出|で]ます。[会社|かいしゃ]は[駅|えき]から[近|ちか]いです。",
+            "id": "Setelah turun di stasiun ketiga, saya keluar dari pintu timur. Kantor saya dekat dari stasiun."
+          },
+          {
+            "jp": "[朝|あさ]の[電車|でんしゃ]は[人|ひと]が[多|おお]いですが、[時間|じかん]どおりに[着|つ]きます。",
+            "id": "Kereta pagi memang ramai orang, tetapi tiba tepat waktu."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[大|おお]きい[駅|えき]で[道|みち]に[迷|まよ]った[日|ひ]",
+        "grammar": ["〜てしまいました", "〜てもらいました", "〜ので", "〜たら"],
+        "paragraphs": [
+          {
+            "jp": "[先週|せんしゅう]、[初|はじ]めて[新宿|しんじゅく][駅|えき]で[乗|の]り[換|か]えをしました。[出口|でぐち]がとても[多|おお]いので、[道|みち]に[迷|まよ]ってしまいました。",
+            "id": "Minggu lalu untuk pertama kalinya saya transit di Stasiun Shinjuku. Karena pintu keluarnya sangat banyak, saya tersesat."
+          },
+          {
+            "jp": "[案内板|あんないばん]を[見|み]てもよくわからなかったので、[駅員|えきいん]に[聞|き]いてみました。[駅員|えきいん]が[地図|ちず]を[見|み]ながら[親切|しんせつ]に[教|おし]えてくれました。",
+            "id": "Meski melihat papan petunjuk tetap kurang paham, jadi saya mencoba bertanya pada petugas stasiun. Petugas menjelaskannya dengan ramah sambil melihat peta."
+          },
+          {
+            "jp": "「[階段|かいだん]を[上|あ]がって、[左|ひだり]へ[真|ま]っすぐ[行|い]ったら[五番線|ごばんせん]がありますよ」といわれました。",
+            "id": "Beliau berkata, 'Kalau naik tangga lalu jalan lurus ke kiri, ada peron 5.'"
+          },
+          {
+            "jp": "おかげで[約束|やくそく]の[時間|じかん]に[間|ま]に[合|あ]って、ほっとしました。",
+            "id": "Berkat beliau saya sempat tepat waktu untuk janji dan merasa lega."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[満員電車|まんいんでんしゃ]をさける[工夫|くふう]",
+        "grammar": ["〜のに", "〜ようにしています", "〜たほうがいいです", "〜ば"],
+        "paragraphs": [
+          {
+            "jp": "[東京|とうきょう]の[朝|あさ][八時|はちじ]の[電車|でんしゃ]は、[少|すこ]し[早|はや]く[駅|えき]へ[行|い]ったのに、もう[人|ひと]がいっぱいです。[毎日|まいにち][満員電車|まんいんでんしゃ]に[乗|の]るのは[大変|たいへん]です。",
+            "id": "Kereta pukul 8 pagi di Tokyo, padahal saya pergi ke stasiun agak awal, orang sudah penuh sesak. Naik kereta penuh setiap hari itu melelahkan."
+          },
+          {
+            "jp": "そのため、[今|いま]は[三十分|さんじゅっぷん][早|はや]く[家|いえ]を[出|で]るようにしています。[七時|しちじ]ごろの[電車|でんしゃ]に[乗|の]れば、[座|すわ]れることが[多|おお]いです。",
+            "id": "Karena itu, sekarang saya selalu berusaha keluar rumah 30 menit lebih awal. Kalau naik kereta sekitar jam 7, sering bisa dapat tempat duduk."
+          },
+          {
+            "jp": "[座|すわ]って[行|い]く[間|あいだ]に、[単語|たんご]や[漢字|かんじ]を[復習|ふくしゅう]したほうがいいと[思|おも]います。[会社|かいしゃ]の[近|ちか]くの[喫茶店|きっさてん]で[朝|あさ]コーヒーを[飲|の]む[時間|じかん]もできました。",
+            "id": "Sambil duduk di perjalanan, saya rasa sebaiknya mengulang kosakata dan kanji. Saya juga jadi punya waktu minum kopi pagi di kafe dekat kantor."
+          },
+          {
+            "jp": "[少|すこ]しの[工夫|くふう]で、[朝|あさ]の[気持|きも]ちがとても[楽|らく]になるでしょう。",
+            "id": "Dengan sedikit usaha, suasana hati di pagi hari pasti menjadi jauh lebih ringan."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "hobby-photo",
+    "theme": "Hobi Fotografi di Taman",
+    "days": [8, 9, 11, 23],
+    "levels": {
+      "mudah": {
+        "title": "わたしの[趣味|しゅみ]",
+        "grammar": ["〜ています", "〜たい", "〜ことができます", "〜てから"],
+        "paragraphs": [
+          {
+            "jp": "わたしの[趣味|しゅみ]は[写真|しゃしん]を[撮|と]ることです。[休|やす]みの[日|ひ]にカメラをもって[公園|こうえん]へ[行|い]きます。",
+            "id": "Hobi saya adalah mengambil foto. Di hari libur saya membawa kamera dan pergi ke taman."
+          },
+          {
+            "jp": "[公園|こうえん]には[大|おお]きい[木|き]やきれいな[花|はな]があります。[鳥|とり]や[犬|いぬ]の[写真|しゃしん]も[撮|と]ることができます。",
+            "id": "Di taman ada pohon besar dan bunga yang indah. Saya juga bisa memotret burung dan anjing."
+          },
+          {
+            "jp": "[夕方|ゆうがた]の[赤|あか]い[空|そら]を[撮|と]ってから、[家|いえ]へ[帰|かえ]ります。[撮|と]った[写真|しゃしん]をパソコンで[見|み]るのが[楽|たの]しいです。",
+            "id": "Setelah memotret langit merah sore hari, saya pulang ke rumah. Melihat foto yang diambil di komputer itu menyenangkan."
+          },
+          {
+            "jp": "[次|つぎ]の[秋|あき]は[山|やま]へ[行|い]って、[紅葉|こうよう]の[写真|しゃしん]を[撮|と]りたいです。",
+            "id": "Musim gugur berikutnya saya ingin pergi ke gunung dan memotret daun musim gugur."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[カメラ|カメラ]の[練習|れんしゅう]と[友達|ともだち]",
+        "grammar": ["〜たり〜たりします", "〜てみます", "〜ながら", "〜そうです"],
+        "paragraphs": [
+          {
+            "jp": "[先月|せんげつ]、[友達|ともだち]といっしょに[写真|しゃしん]のクラブに[入|はい]りました。[週末|しゅうまつ]はみんなで[町|まち]を[歩|ある]きながら[写真|しゃしん]を[撮|と]ったり、[見|み]せ[合|あ]ったりしています。",
+            "id": "Bulan lalu saya bergabung dengan klub fotografi bersama teman. Saat akhir pekan kami berjalan menyusuri kota sambil memotret dan saling memperlihatkan foto."
+          },
+          {
+            "jp": "[夜|よる]の[町|まち]を[撮|と]るのはむずかしそうですが、[今度|こんど][挑戦|ちょうせん]してみたいです。[先輩|せんぱい]がカメラの[使|つか]い[方|かた]を[詳|くわ]しく[教|おし]えてくれます。",
+            "id": "Memotret kota di malam hari kelihatannya sulit, tetapi lain kali saya ingin mencobanya. Senior mengajarkan cara memakai kamera secara detail."
+          },
+          {
+            "jp": "[同|おな]じ[趣味|しゅみ]の[人|ひと]と[話|はな]すと、とても[楽|たの]しくて[元気|げんき]がでます。",
+            "id": "Berbicara dengan orang yang punya hobi sama sangat menyenangkan dan memberi semangat."
+          },
+          {
+            "jp": "[来年|らいねん]はみんなで[写真|しゃしん]の[展覧会|てんらんかい]を[開|ひら]く[予定|よてい]です。",
+            "id": "Tahun depan kami berencana mengadakan pameran foto bersama."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "[一枚|いちまい]の[写真|しゃしん]の[思|おも]い[出|で]",
+        "grammar": ["〜たことがあります", "〜ようになる", "〜のに", "〜たばかりです"],
+        "paragraphs": [
+          {
+            "jp": "[前|まえ]はスマホでしか[写真|しゃしん]を[撮|と]ったことがありませんでしたが、[去年|きょねん][中古|ちゅうこ]のカメラを[買|か]いました。[最初|さいしょ]は[暗|くら]い[写真|しゃしん]ばかりだったのに、[練習|れんしゅう]するうちにきれいに[撮|と]れるようになりました。",
+            "id": "Dulu saya hanya pernah memotret dengan ponsel, tetapi tahun lalu saya membeli kamera bekas. Padahal awalnya selalu menghasilkan foto gelap, seiring berlatih saya menjadi bisa memotret dengan bagus."
+          },
+          {
+            "jp": "[昨日|きのう]も[海|うみ]の[近|ちか]くで[夕日|ゆうひ]を[撮|と]ったばかりです。[雲|くも]の[間|あいだ]から[光|ひかり]がさして、とても[感動|かんどう]しました。",
+            "id": "Kemarin juga saya baru saja memotret matahari terbenam di dekat laut. Cahaya masuk di antara awan, saya sangat terharu."
+          },
+          {
+            "jp": "[写真|しゃしん]を[残|のこ]しておけば、[何年|なんねん]たってもそのときの[気持|きも]ちを[思|おも]い[出|だ]せるでしょう。",
+            "id": "Kalau menyimpan foto, berapa tahun pun berlalu pasti bisa mengingat kembali perasaan saat itu."
+          },
+          {
+            "jp": "これからも[日本|にほん]の[四季|しき]をたくさん[記録|きろく]していきたいと[思|おも]います。",
+            "id": "Ke depannya saya ingin terus merekam banyak momen empat musim di Jepang."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "first-arubaito",
+    "theme": "Hari Pertama Kerja Paruh Waktu",
+    "days": [13, 14, 22, 28],
+    "levels": {
+      "mudah": {
+        "title": "はじめてのアルバイト",
+        "grammar": ["〜ています", "〜まえに", "〜てください", "〜たい"],
+        "paragraphs": [
+          {
+            "jp": "[今週|こんしゅう]から[駅|えき]の[前|まえ]のレストランでアルバイトを[始|はじ]めました。[週|しゅう]に[三回|さんかい]、[夕方|ゆうがた][五時|ごじ]から[九時|くじ]まで[働|はたら]いています。",
+            "id": "Mulai minggu ini saya memulai kerja paruh waktu di restoran depan stasiun. Tiga kali seminggu saya bekerja dari jam 5 sore sampai jam 9 malam."
+          },
+          {
+            "jp": "[仕事|しごと]の[前|まえ]に、エプロンを[着|き]て[手|て]をよく[洗|あら]います。[店長|てんちょう]が「[お客|おきゃく]さんが[来|き]たら、げんきにいらっしゃいませと[言|い]ってください」と[教|おし]えてくれました。",
+            "id": "Sebelum bekerja, saya memakai celemek dan mencuci tangan baik-baik. Manajer toko mengajari, 'Kalau tamu datang, tolong ucapkan irasshaimase dengan semangat.'"
+          },
+          {
+            "jp": "わたしは[水|みず]を[運|はこ]んだり、テーブルをふいたりします。[少|すこ]し[緊張|きんちょう]しますが、とても[楽|たの]しいです。",
+            "id": "Saya membawakan air, mengelap meja, dan lain-lain. Agak gugup, tetapi sangat menyenangkan."
+          },
+          {
+            "jp": "[早|はや]くメニューをぜんぶ[覚|おぼ]えたいです。",
+            "id": "Saya ingin cepat menghafal semua menu."
+          }
+        ]
+      },
+      "sedang": {
+        "title": "[忙|いそが]しい[週末|しゅうまつ]の[店|みせ]",
+        "grammar": ["〜ながら", "〜てしまいました", "〜てもらいました", "〜ので"],
+        "paragraphs": [
+          {
+            "jp": "[土曜日|どようび]の[夜|よる]は[お客|おきゃく]さんがとても[多|おお]いので、[店|みせ]の[中|なか]がすごく[忙|いそが]しくなります。[注文|ちゅうもん]を[聞|き]きながら[料理|りょうり]を[運|はこ]びます。",
+            "id": "Karena Sabtu malam tamunya sangat banyak, di dalam restoran menjadi sangat sibuk. Saya mengantar masakan sambil mendengar pesanan."
+          },
+          {
+            "jp": "[昨日|きのう]は[急|いそ]いでいて、お[皿|さら]を[一枚|いちまい][割|わ]ってしまいました。でも、[先輩|せんぱい]がすぐにかたづけるのを[手伝|てつだ]ってくれました。",
+            "id": "Kemarin karena terburu-buru saya malah memecahkan 1 piring. Tetapi senior langsung membantu saya membereskannya."
+          },
+          {
+            "jp": "「[最初|さいしょ]はだれでも[失敗|しっぱい]するから[大丈夫|だいじょうぶ]だよ」といってくれて、[安心|あんしん]しました。",
+            "id": "Beliau berkata 'Awalnya siapa pun pernah salah jadi tidak apa-apa', sehingga saya merasa lega."
+          },
+          {
+            "jp": "[仕事|しごと]のあとで、おいしいまかないを[食|た]べて[家|いえ]へ[帰|かえ]りました。",
+            "id": "Setelah kerja, saya makan makanan karyawan yang enak lalu pulang ke rumah."
+          }
+        ]
+      },
+      "sulit": {
+        "title": "アルバイトで[学|まな]んだこと",
+        "grammar": ["〜たばかりです", "〜ようになる", "〜ようにしています", "〜ために"],
+        "paragraphs": [
+          {
+            "jp": "アルバイトを[始|はじ]めたばかりのころは、[敬語|けいご]がうまく[話|はな]せなくて[困|こま]りました。[お客|おきゃく]さんの[質問|しつもん]にすぐ[答|こた]えるために、[家|いえ]でも[練習|れんしゅう]するようにしています。",
+            "id": "Saat baru memulai kerja paruh waktu, saya kesulitan karena belum bisa berbicara bahasa sopan dengan baik. Agar bisa langsung menjawab pertanyaan tamu, saya selalu berusaha berlatih di rumah juga."
+          },
+          {
+            "jp": "[二か月|にかげつ]たった[今|いま]は、[笑顔|えがお]で[自然|しぜん]に[案内|あんない]できるようになりました。[お客|おきゃく]さんに「ありがとう、おいしかったよ」といわれるのがいちばんうれしいです。",
+            "id": "Sekarang setelah 2 bulan berlalu, saya menjadi bisa melayani dengan senyuman secara alami. Dipuji tamu 'Terima kasih, enak sekali' adalah hal yang paling membahagiakan."
+          },
+          {
+            "jp": "アルバイトは、お[金|かね]をもらうだけでなく、[日本語|にほんご]や[日本|にほん]のマナーを[学|まな]ぶいい[機会|きかい]だと[思|おも]います。",
+            "id": "Kerja paruh waktu bukan hanya mendapat uang, tetapi juga kesempatan bagus untuk belajar bahasa Jepang dan tata krama Jepang."
+          },
+          {
+            "jp": "この[経験|けいけん]は、きっと[将来|しょうらい]の[仕事|しごと]にも[役|やく]に[立|た]つでしょう。",
+            "id": "Pengalaman ini pasti akan bermanfaat juga untuk pekerjaan di masa depan."
+          }
+        ]
+      }
+    }
+  }
+]

@@ -15,6 +15,7 @@ class StudyController extends Controller
             'categories' => $dataService->getKanjiCategories(),
             'bookDays' => $dataService->getKanjiBookDays(),
             'bookCards' => $dataService->getKanjiBookCards(),
+            'kanjiStories' => $dataService->getKanjiStories(),
         ]);
     }
 
@@ -52,6 +53,41 @@ class StudyController extends Controller
         return view('study.bunpou', [
             'bunpouList' => $dataService->getBunpouList(),
             'categories' => $dataService->getBunpouCategories(),
+        ]);
+    }
+
+    public function conjugation(JftDataService $dataService): View
+    {
+        return view('study.conjugation', [
+            'conjugation' => $dataService->getConjugationData(),
+        ]);
+    }
+
+    public function counters(JftDataService $dataService): View
+    {
+        return view('study.counters', [
+            'countersData' => $dataService->getCountersData(),
+        ]);
+    }
+
+    public function particles(JftDataService $dataService): View
+    {
+        return view('study.particles', [
+            'particlesData' => $dataService->getParticlesData(),
+        ]);
+    }
+
+    public function kaiwa(JftDataService $dataService): View
+    {
+        return view('study.kaiwa', [
+            'kaiwaData' => $dataService->getKaiwaData(),
+        ]);
+    }
+
+    public function kosoado(JftDataService $dataService): View
+    {
+        return view('study.kosoado', [
+            'kosoadoData' => $dataService->getKosoadoData(),
         ]);
     }
 }

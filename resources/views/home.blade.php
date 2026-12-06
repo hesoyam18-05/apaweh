@@ -3,204 +3,246 @@
 @section('title', 'Beranda — Simulasi & Belajar JFT-Basic')
 
 @section('content')
-<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5 sm:py-12">
-    <!-- Hero Banner -->
-    <section class="relative overflow-hidden rounded-3xl bg-slate-900 px-4 py-7 sm:px-12 sm:py-14 text-white shadow-xl">
-        <div class="pointer-events-none absolute -right-12 -top-12 h-72 w-72 rounded-full bg-rose-600/20 blur-3xl"></div>
-        <div class="pointer-events-none absolute right-10 bottom-4 font-jp text-[120px] sm:text-[180px] font-bold leading-none text-white/[0.04] select-none">
-            合格
-        </div>
-
-        <div class="relative z-10 max-w-3xl">
-            <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-medium text-rose-200 backdrop-blur">
-                <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
-                Standar CEFR A2 • Prometric CBT Interface
-            </div>
-
-            <h1 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
-                Simulasi & Belajar <span class="text-rose-400">JFT-Basic</span>
+<div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+    <!-- Pembuka -->
+    <section class="grid gap-6 border-b border-stone-300 py-7 sm:py-16 md:grid-cols-[1fr_auto] md:items-end">
+        <div>
+            <p class="text-xs text-stone-500 sm:text-sm">Persiapan Japan Foundation Test for Basic Japanese</p>
+            <h1 class="mt-2.5 text-3xl font-extrabold leading-tight text-stone-900 sm:mt-3 sm:text-5xl">
+                Belajar dan latihan<br>JFT-Basic, <span class="text-red-800">satu tempat.</span>
             </h1>
-
-            <p class="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">
-                Platform persiapan lengkap <strong>Japan Foundation Test for Basic Japanese</strong>. Pelajari Kanji, Kosakata (Kotoba), dan Tata Bahasa (Bunpou) secara interaktif, lalu uji kesiapan Anda melalui antarmuka simulasi CBT resmi dengan sistem penilaian akurat.
+            <p class="mt-4 max-w-xl text-sm leading-relaxed text-stone-600 sm:mt-5 sm:text-base">
+                Pelajari kanji, kosakata, dan pola kalimat level A2, lalu coba soal dalam tampilan ujian CBT dengan timer dan penilaian otomatis.
             </p>
-
-            <div class="mt-5 grid gap-3 sm:mt-7 sm:flex sm:flex-wrap sm:items-center [&>a]:justify-center">
+            <div class="mt-6 flex flex-col items-stretch gap-3 sm:mt-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
                 <a href="{{ route('exam.index') }}"
-                   class="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-rose-600/30 transition hover:bg-rose-500">
-                    Mulai Simulasi Ujian
-                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                    </svg>
+                   class="inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-red-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-red-900">
+                    Mulai simulasi ujian
                 </a>
                 <a href="{{ route('study.kanji') }}"
-                   class="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/20">
-                    Mulai Belajar Materi
+                   class="inline-flex min-h-10 items-center justify-center text-sm font-semibold text-stone-800 underline decoration-red-800 decoration-2 underline-offset-4 hover:text-red-800 sm:justify-start">
+                    atau mulai dari materi
                 </a>
             </div>
         </div>
+        <div class="hidden select-none font-jp text-8xl font-bold leading-none text-stone-300 md:block" aria-hidden="true"
+             style="writing-mode: vertical-rl">日本語</div>
     </section>
 
-    <!-- 4 Kartu Navigasi Utama -->
-    <section class="mt-10">
-        <div class="flex items-end justify-between mb-4 sm:mb-6">
-            <div>
-                <h2 class="text-xl font-bold text-slate-900">Menu Utama Pembelajaran & Ujian</h2>
-                <p class="text-sm text-slate-500 mt-0.5">Pilih modul belajar atau langsung masuk ke mode simulasi ujian.</p>
-            </div>
-        </div>
+    <!-- Daftar materi -->
+    <section class="py-8 sm:py-12">
+        <h2 class="text-xl font-extrabold text-stone-900">Isi situs</h2>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-5">
-            <!-- Card 1: Latihan Kanji -->
-            <a href="{{ route('study.kanji') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6 transition duration-200 hover:-translate-y-1 hover:border-rose-300 hover:shadow-md">
-                <div>
-                    <div class="flex items-center justify-between">
-                        <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-50 text-rose-600 font-jp text-2xl font-bold group-hover:bg-rose-600 group-hover:text-white transition">
-                            漢
-                        </div>
-                        <span class="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
-                            {{ $stats['kanji_count'] }} Kanji
+        <ol class="mt-4 divide-y divide-stone-300 border-y border-stone-300 sm:mt-5">
+            <li>
+                <a href="{{ route('study.kanji') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">漢</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Latihan Kanji</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['kanji_count'] }} kanji</span>
                         </span>
-                    </div>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900 group-hover:text-rose-600 transition">
-                        Latihan Kanji
-                    </h3>
-                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-                        Flashcard interaktif lengkap dengan Onyomi, Kunyomi, kata contoh, serta kuis cara baca dan arti Kanji.
-                    </p>
-                </div>
-                <div class="mt-6 flex items-center text-sm font-semibold text-rose-600">
-                    Buka Flashcard & Kuis
-                    <svg class="ml-1.5 h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                    </svg>
-                </div>
-            </a>
-
-            <!-- Card 2: List Kosakata (Kotoba) -->
-            <a href="{{ route('study.kotoba') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6 transition duration-200 hover:-translate-y-1 hover:border-indigo-300 hover:shadow-md">
-                <div>
-                    <div class="flex items-center justify-between">
-                        <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600 font-jp text-2xl font-bold group-hover:bg-indigo-600 group-hover:text-white transition">
-                            語
-                        </div>
-                        <span class="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
-                            {{ $stats['kotoba_count'] }} Kosakata
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Flashcard dengan onyomi, kunyomi, dan kata contoh, plus kuis cara baca dan arti.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['kanji_count'] }} kanji</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.kotoba') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">語</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Kosakata (Kotoba)</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['kotoba_count'] }} kata</span>
                         </span>
-                    </div>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition">
-                        List Kosakata (Kotoba)
-                    </h3>
-                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-                        Daftar kosakata penting dengan pencarian cepat, filter topik/jenis kata, dan mode sembunyikan arti untuk hafalan.
-                    </p>
-                </div>
-                <div class="mt-6 flex items-center text-sm font-semibold text-indigo-600">
-                    Jelajahi Kosakata
-                    <svg class="ml-1.5 h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                    </svg>
-                </div>
-            </a>
-
-            <!-- Card 3: List Bunpou (Tata Bahasa) -->
-            <a href="{{ route('study.bunpou') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 shadow-sm sm:p-6 transition duration-200 hover:-translate-y-1 hover:border-amber-300 hover:shadow-md">
-                <div>
-                    <div class="flex items-center justify-between">
-                        <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-600 font-jp text-2xl font-bold group-hover:bg-amber-600 group-hover:text-white transition">
-                            文
-                        </div>
-                        <span class="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
-                            {{ $stats['bunpou_count'] }} Pola
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Cari kata, saring menurut topik atau jenis kata, dan sembunyikan arti untuk menghafal.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['kotoba_count'] }} kata</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.bunpou') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">文</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Tata Bahasa (Bunpou)</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['bunpou_count'] }} pola</span>
                         </span>
-                    </div>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900 group-hover:text-amber-600 transition">
-                        List Bunpou (Tata Bahasa)
-                    </h3>
-                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-                        Pola kalimat level A2 lengkap dengan rumus pembentukan, penjelasan fungsi, dan contoh kalimat ber-furigana.
-                    </p>
-                </div>
-                <div class="mt-6 flex items-center text-sm font-semibold text-amber-600">
-                    Pelajari Pola Kalimat
-                    <svg class="ml-1.5 h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                    </svg>
-                </div>
-            </a>
-
-            <!-- Card 4: Simulasi Ujian JFT-Basic -->
-            <a href="{{ route('exam.index') }}"
-               class="group relative flex flex-col justify-between rounded-2xl border-2 border-slate-900 bg-slate-900 p-4 text-white sm:p-6 shadow-md transition duration-200 hover:-translate-y-1 hover:bg-slate-800">
-                <div>
-                    <div class="flex items-center justify-between">
-                        <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-600 text-white font-jp text-2xl font-bold">
-                            試
-                        </div>
-                        <span class="rounded-full bg-white/15 px-2.5 py-1 text-xs font-semibold text-rose-200">
-                            {{ $stats['exam_question_total'] }} Soal • {{ $stats['exam_duration'] }}m
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Pola kalimat A2 dengan rumus, penjelasan, dan contoh kalimat berfurigana.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['bunpou_count'] }} pola</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.particles') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">助</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Partikel (助詞)</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['particle_count'] }} partikel</span>
                         </span>
-                    </div>
-                    <h3 class="mt-5 text-lg font-bold text-white">
-                        Simulasi Ujian JFT-Basic
-                    </h3>
-                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">
-                        Simulasi mode CBT Prometric lengkap dengan timer, flag ragu-ragu, random sampling soal, dan sertifikat hasil skor.
-                    </p>
-                </div>
-                <div class="mt-6 flex items-center text-sm font-semibold text-rose-400">
-                    Masuk Ruang Ujian
-                    <svg class="ml-1.5 h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                    </svg>
-                </div>
-            </a>
-        </div>
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Fungsi は, が, に, で, を, へ, から, まで, と, や, も, の, perbandingan pasangan yang sering tertukar, dan kuis isian.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['particle_count'] }} partikel</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.conjugation') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">変</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Perubahan Kata (Kerja &amp; Sifat)</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['verb_form_count'] }} bentuk · い/な</span>
+                        </span>
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Konjugasi kata kerja kelompok 1, 2, dan 3 (て, ない, た, kamus, かのうけい hingga けんじょうご) serta kata sifat い dan な.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['verb_form_count'] }} bentuk · い/な</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.counters') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">暦</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Tanggal, Bulan, Tahun &amp; Satuan</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">Kalender · {{ $stats['counter_count'] }} satuan</span>
+                        </span>
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Cara membaca tanggal 1–31, bulan, tahun, hari, dan satuan benda (lembar, buah, lantai, orang, batang, dll.) plus kuis.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">Kalender · {{ $stats['counter_count'] }} satuan</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.kaiwa') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">話</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Percakapan Harian (Kaiwa &amp; Aizuchi)</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['kaiwa_count'] }} situasi</span>
+                        </span>
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Ungkapan dan respons alami di tempat kerja, restoran, rumah sakit, bertamu, menolak halus, dan kuis respons situasional.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['kaiwa_count'] }} situasi</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('study.kosoado') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-stone-400 group-hover:text-red-800 sm:w-10 sm:text-3xl">方</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Kata Tunjuk (こそあど) &amp; Arah/Posisi</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">こそあど · 20 arah/posisi</span>
+                        </span>
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Ringkasan これ・この・ここ・こちら, posisi benda (上・下・前・隣・間), arah mata angin, penunjuk jalan, dan kuis cepat.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">こそあど · 20 arah/posisi</span>
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('exam.index') }}" class="group flex items-start gap-3.5 py-4 sm:items-baseline sm:gap-6 sm:py-5">
+                    <span class="w-9 shrink-0 text-center font-jp text-2xl font-bold text-red-800 sm:w-10 sm:text-3xl">試</span>
+                    <span class="min-w-0 flex-1">
+                        <span class="flex flex-wrap items-baseline justify-between gap-x-2">
+                            <span class="font-serif text-base font-bold text-stone-900 group-hover:text-red-800 sm:text-lg">Simulasi Ujian</span>
+                            <span class="text-xs tabular-nums text-stone-500 sm:hidden">{{ $stats['exam_question_total'] }} soal · {{ $stats['exam_duration'] }}m</span>
+                        </span>
+                        <span class="mt-1 block text-sm leading-relaxed text-stone-600">Tampilan ujian CBT dengan timer, penanda ragu-ragu, dan lembar hasil skor.</span>
+                    </span>
+                    <span class="hidden shrink-0 text-sm tabular-nums text-stone-500 sm:inline">{{ $stats['exam_question_total'] }} soal · {{ $stats['exam_duration'] }} menit</span>
+                </a>
+            </li>
+        </ol>
     </section>
 
-    <!-- Ringkasan Struktur Penilaian -->
-    <section class="mt-10 rounded-2xl border border-stone-200 bg-white p-4 sm:p-8 shadow-sm">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 border-b border-stone-100">
-            <div>
-                <h2 class="text-lg font-bold text-slate-900">Struktur Penilaian Resmi JFT-Basic</h2>
-                <p class="text-sm text-slate-500">Formula skor: Total 3 sesi aktif + Base Score 10 (Sesi Choukai dilewati sementara).</p>
-            </div>
-            <span class="inline-flex items-center rounded-lg bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
-                Standar Lulus: ≥ 80% (atau ≥ 200 / 250)
-            </span>
-        </div>
+    <!-- Struktur penilaian -->
+    <section class="pb-6">
+        <h2 class="text-xl font-extrabold text-stone-900">Struktur penilaian</h2>
+        <p class="mt-1 text-sm text-stone-600">
+            Skor = total tiga sesi aktif + skor dasar 10. Sesi Choukai dilewati untuk sementara. Batas lulus: 80% (200 dari 250).
+        </p>
 
-        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div class="rounded-xl bg-stone-50 p-4 border border-stone-200/70">
-                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Section 1</div>
-                <div class="mt-1 font-bold text-slate-900">Moji to Goi</div>
-                <div class="text-xs text-slate-500 mt-0.5">Script & Vocabulary</div>
-                <div class="mt-3 text-sm font-semibold text-slate-800">13 Soal × 3 Poin = <span class="text-rose-600">39</span></div>
-            </div>
-            <div class="rounded-xl bg-stone-50 p-4 border border-stone-200/70">
-                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Section 2</div>
-                <div class="mt-1 font-bold text-slate-900">Kaiwa to Hyougen</div>
-                <div class="text-xs text-slate-500 mt-0.5">Conversation & Expression</div>
-                <div class="mt-3 text-sm font-semibold text-slate-800">15 Soal × 4 Poin = <span class="text-rose-600">60</span></div>
-            </div>
-            <div class="rounded-xl bg-stone-100/80 p-4 border border-dashed border-stone-300 opacity-75">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Section 3</span>
-                    <span class="rounded bg-slate-200 px-1.5 py-0.5 text-[10px] font-bold text-slate-600">SKIPPED</span>
+        <!-- Tampilan HP: daftar ringkas tanpa scroll menyamping -->
+        <dl class="mt-4 divide-y divide-stone-200 border-y border-stone-400 text-sm sm:hidden">
+            <div class="flex items-baseline justify-between gap-3 py-3">
+                <div>
+                    <dt class="font-semibold text-stone-900">Moji to Goi</dt>
+                    <dd class="text-xs text-stone-600">Aksara &amp; kosakata</dd>
                 </div>
-                <div class="mt-1 font-bold text-slate-700">Choukai (Listening)</div>
-                <div class="text-xs text-slate-500 mt-0.5">Belum disertakan</div>
-                <div class="mt-3 text-sm font-medium text-slate-500">Slot standar: 15 × 4 = 60</div>
+                <dd class="shrink-0 text-right tabular-nums">
+                    <span class="font-semibold text-stone-900">39</span>
+                    <span class="block text-xs text-stone-500">13 × 3</span>
+                </dd>
             </div>
-            <div class="rounded-xl bg-stone-50 p-4 border border-stone-200/70">
-                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Section 4</div>
-                <div class="mt-1 font-bold text-slate-900">Dokkai</div>
-                <div class="text-xs text-slate-500 mt-0.5">Reading Comprehension</div>
-                <div class="mt-3 text-sm font-semibold text-slate-800">15 Soal × 5 Poin = <span class="text-rose-600">75</span></div>
+            <div class="flex items-baseline justify-between gap-3 py-3">
+                <div>
+                    <dt class="font-semibold text-stone-900">Kaiwa to Hyougen</dt>
+                    <dd class="text-xs text-stone-600">Percakapan &amp; ungkapan</dd>
+                </div>
+                <dd class="shrink-0 text-right tabular-nums">
+                    <span class="font-semibold text-stone-900">60</span>
+                    <span class="block text-xs text-stone-500">15 × 4</span>
+                </dd>
             </div>
+            <div class="flex items-baseline justify-between gap-3 py-3 text-stone-400">
+                <div>
+                    <dt class="line-through">Choukai</dt>
+                    <dd class="text-xs">Mendengarkan (belum ada)</dd>
+                </div>
+                <dd class="shrink-0 text-right tabular-nums">
+                    <span>60</span>
+                    <span class="block text-xs">15 × 4</span>
+                </dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-3 py-3">
+                <div>
+                    <dt class="font-semibold text-stone-900">Dokkai</dt>
+                    <dd class="text-xs text-stone-600">Membaca</dd>
+                </div>
+                <dd class="shrink-0 text-right tabular-nums">
+                    <span class="font-semibold text-stone-900">75</span>
+                    <span class="block text-xs text-stone-500">15 × 5</span>
+                </dd>
+            </div>
+        </dl>
+
+        <!-- Tampilan Tablet / Laptop: tabel -->
+        <div class="mt-5 hidden overflow-x-auto sm:block">
+            <table class="w-full min-w-[32rem] border-y border-stone-400 text-left text-sm">
+                <thead class="border-b border-stone-300 text-xs text-stone-500">
+                    <tr>
+                        <th class="py-2 pr-4 font-semibold">Sesi</th>
+                        <th class="py-2 pr-4 font-semibold">Isi</th>
+                        <th class="py-2 pr-4 text-right font-semibold">Soal × poin</th>
+                        <th class="py-2 text-right font-semibold">Maks</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-stone-200 tabular-nums">
+                    <tr>
+                        <td class="py-3 pr-4 font-semibold text-stone-900">Moji to Goi</td>
+                        <td class="py-3 pr-4 text-stone-600">Aksara & kosakata</td>
+                        <td class="py-3 pr-4 text-right">13 × 3</td>
+                        <td class="py-3 text-right font-semibold">39</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 pr-4 font-semibold text-stone-900">Kaiwa to Hyougen</td>
+                        <td class="py-3 pr-4 text-stone-600">Percakapan & ungkapan</td>
+                        <td class="py-3 pr-4 text-right">15 × 4</td>
+                        <td class="py-3 text-right font-semibold">60</td>
+                    </tr>
+                    <tr class="text-stone-400">
+                        <td class="py-3 pr-4 line-through">Choukai</td>
+                        <td class="py-3 pr-4">Mendengarkan (belum ada)</td>
+                        <td class="py-3 pr-4 text-right">15 × 4</td>
+                        <td class="py-3 text-right">60</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 pr-4 font-semibold text-stone-900">Dokkai</td>
+                        <td class="py-3 pr-4 text-stone-600">Membaca</td>
+                        <td class="py-3 pr-4 text-right">15 × 5</td>
+                        <td class="py-3 text-right font-semibold">75</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
     </section>
 </div>

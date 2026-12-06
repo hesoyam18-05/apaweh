@@ -19,11 +19,13 @@ class ExamController extends Controller
     {
         $summary = $dataService->getExamSummary();
         $packages = $dataService->getExamPackages();
+        $randomPackage = $dataService->getRandomGuidelinePackageDescriptor();
         $activeExam = $request->session()->get(self::SESSION_EXAM_KEY);
 
         return view('exam.index', [
             'summary' => $summary,
             'packages' => $packages,
+            'randomPackage' => $randomPackage,
             'hasActiveExam' => is_array($activeExam) && ! empty($activeExam['questions']),
             'activePackageName' => $activeExam['metadata']['package_name'] ?? null,
         ]);
@@ -33,6 +35,7 @@ class ExamController extends Controller
     {
         $packages = $dataService->getExamPackages();
         $validSlugs = array_column($packages, 'slug');
+        $validSlugs[] = JftDataService::RANDOM_GUIDELINE_SLUG;
         $requestedPackage = $request->input('package');
         $packageSlug = is_string($requestedPackage) && in_array($requestedPackage, $validSlugs, true)
             ? $requestedPackage

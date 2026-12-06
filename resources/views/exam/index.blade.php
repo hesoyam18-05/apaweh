@@ -3,193 +3,461 @@
 @section('title', 'Pilih Paket & Instruksi Simulasi Ujian — JFT-Basic')
 
 @section('content')
-<div class="mx-auto max-w-6xl px-3 pt-3 pb-[calc(6rem+env(safe-area-inset-bottom))] sm:px-6 sm:py-10 lg:px-8"
-     x-data="{
-        packages: {{ \Illuminate\Support\Js::from($packages) }},
-        selectedSlug: {{ \Illuminate\Support\Js::from($packages[0]['slug'] ?? '') }},
-        get selectedPackage() {
-            return this.packages.find(p => p.slug === this.selectedSlug) || this.packages[0] || null;
-        }
-     }">
+<div class="mx-auto max-w-6xl px-4 pt-6 pb-[calc(6rem+env(safe-area-inset-bottom))] sm:px-6 sm:py-10 lg:px-8"
+     x-data="examIndexApp({{ \Illuminate\Support\Js::from(array_merge([$randomPackage], $packages)) }})">
 
     @if(session('status'))
-        <div class="mb-6 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-medium text-amber-800">
+        <div class="mb-5 border-l-2 border-red-800 bg-[#fbf9f4] px-4 py-3 text-sm font-medium text-stone-800">
             {{ session('status') }}
         </div>
     @endif
 
-    <div class="rounded-2xl border border-stone-200 bg-white shadow-sm sm:rounded-3xl">
-        <!-- Header -->
-        <div class="rounded-t-2xl bg-slate-900 px-3 py-3 text-white sm:rounded-t-3xl sm:px-10 sm:py-8">
-            <div class="flex items-center justify-between gap-3 sm:gap-6">
-                <div class="min-w-0">
-                    <span class="hidden rounded-full border border-rose-500/30 bg-rose-600/20 px-3 py-1 text-xs font-semibold text-rose-300 sm:inline-flex">
-                        Prometric CBT Simulation • {{ $summary['metadata']['level'] ?? 'CEFR A2' }}
-                    </span>
-                    <h1 class="text-base font-extrabold leading-tight tracking-tight sm:mt-3 sm:text-3xl">
-                        Simulasi Ujian Resmi JFT-Basic
-                    </h1>
-                    <p class="mt-1.5 hidden text-sm text-slate-300 sm:block">
-                        Pilih paket soal PDF yang ingin dikerjakan. Soal ditampilkan berurutan persis seperti isi PDF (tanpa diacak).
-                    </p>
-                </div>
-                <div class="shrink-0 rounded-lg border border-white/15 bg-white/10 px-2.5 py-1.5 text-right sm:rounded-2xl sm:px-5 sm:py-3.5">
-                    <div class="sr-only text-xs uppercase tracking-wider text-slate-300 sm:not-sr-only">Durasi Simulasi</div>
-                    <div class="whitespace-nowrap text-xs font-bold text-white sm:text-2xl">{{ $summary['metadata']['duration_minutes'] ?? 45 }} Menit</div>
-                </div>
+    <!-- Header Editorial (Ringkas, tanpa banner gelap) -->
+    <div class="border-b border-stone-300 pb-5">
+        <div class="flex items-center gap-2 text-xs font-semibold text-stone-500">
+            <a href="{{ route('home') }}" class="hover:text-red-800 hover:underline">Beranda</a>
+            <span>/</span>
+            <span class="text-red-800">Simulasi Ujian</span>
+        </div>
+        <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <h1 class="text-2xl font-extrabold text-stone-900 sm:text-3xl">Pilih Paket Soal Ujian</h1>
+                <p class="mt-1 text-sm text-stone-600">
+                    Tersedia {{ count($packages) }} paket soal ({{ $summary['metadata']['level'] ?? 'CEFR A2' }}). Soal ditampilkan berurutan sesuai paket asli.
+                </p>
+            </div>
+            <div class="flex items-center gap-4 text-xs font-semibold tabular-nums text-stone-600">
+                <span>Durasi: <strong class="text-stone-900">{{ $summary['metadata']['duration_minutes'] ?? 45 }} menit</strong></span>
+                <span class="text-stone-300">|</span>
+                <span>Lulus: <strong class="text-stone-900">&ge; 80%</strong></span>
             </div>
         </div>
 
-        <div class="space-y-5 p-3 sm:space-y-8 sm:p-10">
-            <!-- PILIH PAKET SOAL -->
-            <div>
-                <div class="mb-3 flex flex-col justify-between gap-2 sm:mb-4 sm:flex-row sm:items-center">
-                    <div>
-                        <h2 class="text-base font-bold text-slate-900 sm:text-lg">Pilih Paket Soal Ujian</h2>
-                        <p class="mt-0.5 text-xs text-slate-500 sm:hidden">Pilih paket, lalu ketuk Mulai Ujian.</p>
-                        <p class="hidden text-xs text-slate-500 sm:block">Tersedia {{ count($packages) }} paket soal dari bank PDF (sesi Choukai dilewati sementara).</p>
+        @if($hasActiveExam)
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border border-stone-300 bg-[#fbf9f4] px-4 py-3">
+                <p class="text-sm text-stone-700">
+                    Ada sesi ujian yang sedang berjalan: <strong class="font-jp text-stone-900">{{ $activePackageName ?? 'Ujian Berjalan' }}</strong>
+                </p>
+                <a href="{{ route('exam.cbt') }}"
+                   class="inline-flex min-h-10 items-center bg-stone-900 px-4 py-2 text-xs font-semibold text-white transition hover:bg-stone-800">
+                    Lanjutkan Ujian &rarr;
+                </a>
+            </div>
+        @endif
+
+        <!-- Tab Utama Halaman Simulasi -->
+        <div class="mt-5 -mb-5 grid grid-cols-3 gap-1 sm:flex sm:flex-wrap sm:gap-x-6 sm:gap-y-1">
+            <button type="button" @click="examTab = 'packages'"
+                    :class="examTab === 'packages' ? 'border-red-800 text-stone-900' : 'border-transparent text-stone-500 hover:text-stone-900'"
+                    class="min-h-11 border-b-2 px-1 text-center text-xs font-semibold transition sm:text-left sm:text-sm">
+                Paket Soal
+            </button>
+            <button type="button" @click="examTab = 'history'"
+                    :class="examTab === 'history' ? 'border-red-800 text-stone-900' : 'border-transparent text-stone-500 hover:text-stone-900'"
+                    class="min-h-11 border-b-2 px-1 text-center text-xs font-semibold transition sm:text-left sm:text-sm">
+                Riwayat Skor (<span x-text="history.length"></span>)
+            </button>
+            <button type="button" @click="examTab = 'wrong'"
+                    :class="examTab === 'wrong' ? 'border-red-800 text-stone-900' : 'border-transparent text-stone-500 hover:text-stone-900'"
+                    class="min-h-11 border-b-2 px-1 text-center text-xs font-semibold transition sm:text-left sm:text-sm">
+                Soal Salah (<span x-text="wrongBank.length"></span>)
+            </button>
+        </div>
+    </div>
+
+    <!-- TAB 1: PILIH PAKET SOAL -->
+    <!-- Layout 2 Kolom di Laptop: Kiri daftar paket, Kanan panel mulai (sticky, tanpa scroll) -->
+    <div x-show="examTab === 'packages'" class="mt-6 grid min-w-0 gap-6 lg:grid-cols-[1fr_340px] lg:items-start">
+        <!-- KOLOM KIRI: DAFTAR PAKET -->
+        <div class="min-w-0 space-y-6">
+            <!-- KARTU KHUSUS: ACAK SOAL SESUAI PEDOMAN JFT-BASIC -->
+            <button type="button"
+                    @click="selectedSlug = '{{ $randomPackage['slug'] }}'"
+                    :aria-pressed="selectedSlug === '{{ $randomPackage['slug'] }}'"
+                    :class="selectedSlug === '{{ $randomPackage['slug'] }}'
+                        ? 'border-red-800 bg-white ring-1 ring-red-800'
+                        : 'border-stone-400 bg-[#fbf9f4] hover:border-red-800 hover:bg-white'"
+                    class="w-full cursor-pointer border-2 p-4 text-left transition">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                    <div class="min-w-0">
+                        <span class="inline-block border border-red-800 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-red-800">
+                            Mode Acak · Pedoman Resmi JFT-Basic
+                        </span>
+                        <h2 class="mt-1.5 font-serif text-lg font-extrabold text-stone-900">
+                            {{ $randomPackage['name'] }}
+                        </h2>
+                        <p class="mt-0.5 text-xs leading-relaxed text-stone-600">
+                            Mengambil soal secara acak dari seluruh bank soal sesuai kuota resmi tiap sub-bagian (ごのいみ 3, ごのようほう 3, かんじのよみ 4, かんじのいみ 3, ぶんぽう 7, ひょうげん 8, ないようりかい 10, じょうほうけんさく 5).
+                        </p>
                     </div>
-                    <template x-if="selectedPackage">
-                        <div class="hidden flex-wrap items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-bold text-rose-800 sm:inline-flex">
-                            <span>Terpilih:</span>
-                            <span x-text="selectedPackage.name"></span>
-                            <span>•</span>
-                            <span x-text="selectedPackage.counts.total + ' Soal (Maks ' + selectedPackage.max_score + ' Poin)'"></span>
+                    <span :class="selectedSlug === '{{ $randomPackage['slug'] }}' ? 'bg-red-800 text-white' : 'border border-stone-300 bg-white text-stone-700'"
+                          class="shrink-0 px-2.5 py-1 text-xs font-bold tabular-nums">
+                        {{ $randomPackage['counts']['total'] }} soal
+                    </span>
+                </div>
+                <div class="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200 pt-2.5 text-[11px] font-semibold tabular-nums text-stone-600">
+                    <div class="flex flex-wrap gap-x-3 gap-y-0.5 font-jp">
+                        <span>もじ {{ $randomPackage['counts']['moji_goi'] }}</span>
+                        <span>かいわ {{ $randomPackage['counts']['kaiwa_hyougen'] }}</span>
+                        <span>どっかい {{ $randomPackage['counts']['dokkai'] }}</span>
+                    </div>
+                    <span class="text-red-800">Maks {{ $randomPackage['max_score'] }} poin</span>
+                </div>
+            </button>
+
+            <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                @foreach($packages as $pkg)
+                    <button type="button"
+                            @click="selectedSlug = '{{ $pkg['slug'] }}'"
+                            :aria-pressed="selectedSlug === '{{ $pkg['slug'] }}'"
+                            :class="selectedSlug === '{{ $pkg['slug'] }}'
+                                ? 'border-red-800 bg-white ring-1 ring-red-800'
+                                : 'border-stone-300 bg-[#fbf9f4] hover:border-stone-500 hover:bg-white'"
+                            class="flex min-w-0 cursor-pointer flex-col justify-between border p-3.5 text-left transition sm:p-4">
+                        <div class="min-w-0">
+                            <div class="flex items-start justify-between gap-2">
+                                <span class="min-w-0 font-jp text-sm font-bold wrap-anywhere text-stone-900 sm:text-base">{{ $pkg['name'] }}</span>
+                                <span :class="selectedSlug === '{{ $pkg['slug'] }}' ? 'bg-red-800 text-white' : 'border border-stone-300 bg-white text-stone-600'"
+                                      class="shrink-0 px-2 py-0.5 text-[11px] font-semibold tabular-nums">
+                                    {{ $pkg['counts']['total'] ?? 0 }} soal
+                                </span>
+                            </div>
+                            <p class="mt-1 hidden truncate text-[11px] text-stone-500 sm:block">{{ $pkg['source_file'] }}</p>
+                            <template x-if="bestForPackage('{{ $pkg['slug'] }}', '{{ addslashes($pkg['name']) }}')">
+                                <p class="mt-1.5 text-[11px] font-semibold tabular-nums"
+                                   :class="bestForPackage('{{ $pkg['slug'] }}', '{{ addslashes($pkg['name']) }}').passed ? 'text-emerald-800' : 'text-red-800'"
+                                   x-text="(bestForPackage('{{ $pkg['slug'] }}', '{{ addslashes($pkg['name']) }}').passed ? '✓ Lulus · ' : 'Terbaik: ') + bestForPackage('{{ $pkg['slug'] }}', '{{ addslashes($pkg['name']) }}').percentage + '%'"></p>
+                            </template>
                         </div>
-                    </template>
-                </div>
 
-                @if($hasActiveExam)
-                    <a href="{{ route('exam.cbt') }}"
-                       class="mb-3 inline-flex min-h-11 items-center rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm font-bold text-indigo-700 hover:bg-indigo-100">
-                        Lanjutkan: {{ $activePackageName ?? 'Ujian Berjalan' }} &rarr;
-                    </a>
-                @endif
-
-                <div class="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3">
-                    @foreach($packages as $pkg)
-                        <button type="button"
-                                @click="selectedSlug = '{{ $pkg['slug'] }}'"
-                                :aria-pressed="selectedSlug === '{{ $pkg['slug'] }}'"
-                                :class="selectedSlug === '{{ $pkg['slug'] }}'
-                                    ? 'border-rose-600 bg-rose-50/70 ring-2 ring-rose-600/20 shadow-sm'
-                                    : 'border-stone-200 bg-white hover:border-slate-400 hover:bg-stone-50'"
-                                class="min-w-0 text-left rounded-2xl border-2 p-3 sm:p-4 transition cursor-pointer flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-start justify-between gap-2">
-                                    <span class="font-bold text-slate-900 font-jp text-sm sm:text-base">{{ $pkg['name'] }}</span>
-                                    <span :class="selectedSlug === '{{ $pkg['slug'] }}' ? 'bg-rose-600 text-white' : 'bg-stone-100 text-slate-600'"
-                                          class="rounded-full px-2.5 py-0.5 text-[11px] font-bold shrink-0">
-                                        {{ $pkg['counts']['total'] ?? 0 }} Soal
-                                    </span>
-                                </div>
-                                <p class="mt-0.5 hidden truncate text-[11px] text-slate-400 sm:block">{{ $pkg['source_file'] }}</p>
+                        <div class="mt-3 flex flex-wrap items-center justify-between gap-x-2 gap-y-1 border-t border-stone-200 pt-2.5 text-[11px] font-medium tabular-nums text-stone-600">
+                            <div class="flex flex-wrap gap-x-2.5 gap-y-0.5 font-jp">
+                                <span>もじ {{ $pkg['counts']['moji_goi'] ?? 0 }}</span>
+                                <span>かいわ {{ $pkg['counts']['kaiwa_hyougen'] ?? 0 }}</span>
+                                <span>どっかい {{ $pkg['counts']['dokkai'] ?? 0 }}</span>
                             </div>
-
-                            <div class="mt-3 hidden flex-wrap items-center justify-between gap-1 border-t border-stone-200/70 pt-2.5 text-[11px] font-semibold text-slate-600 sm:flex">
-                                <div class="flex flex-wrap gap-1.5">
-                                    <span class="rounded bg-stone-100 px-1.5 py-0.5">もじ {{ $pkg['counts']['moji_goi'] ?? 0 }}</span>
-                                    <span class="rounded bg-stone-100 px-1.5 py-0.5">かいわ {{ $pkg['counts']['kaiwa_hyougen'] ?? 0 }}</span>
-                                    <span class="rounded bg-stone-100 px-1.5 py-0.5">どっかい {{ $pkg['counts']['dokkai'] ?? 0 }}</span>
-                                </div>
-                                <span class="text-rose-700 font-bold">Maks {{ $pkg['max_score'] }}</span>
-                            </div>
-                        </button>
-                    @endforeach
-                </div>
+                            <span class="font-semibold text-red-800">Maks {{ $pkg['max_score'] }}</span>
+                        </div>
+                    </button>
+                @endforeach
             </div>
 
-            <!-- Rincian Sesi & Bobot -->
-            <div>
-                <h2 class="mb-3 text-base font-bold text-slate-900 sm:text-lg">Struktur Urutan Soal & Bobot Penilaian</h2>
-                <p class="mb-2 text-xs text-slate-500 sm:hidden">Geser tabel untuk melihat rincian penilaian.</p>
-                <div class="overflow-x-auto overscroll-x-contain rounded-2xl border border-stone-200" tabindex="0" role="region" aria-label="Struktur dan bobot bagian ujian">
-                    <table class="min-w-[34rem] w-full divide-y divide-stone-200 text-sm">
-                        <thead class="bg-stone-50 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
-                            <tr>
-                                <th class="px-5 py-3.5">Bagian Ujian</th>
-                                <th class="px-5 py-3.5">Soal di Paket Terpilih</th>
-                                <th class="px-5 py-3.5">Bobot / Soal</th>
-                                <th class="px-5 py-3.5">Status</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-stone-100 bg-white">
-                            @foreach($summary['sections'] as $section)
-                                <tr class="{{ $section['enabled'] ? '' : 'bg-stone-50/70 text-slate-400' }}">
-                                    <td class="px-5 py-4">
-                                        <div class="font-bold {{ $section['enabled'] ? 'text-slate-900' : 'text-slate-500' }}">
+            <!-- Rincian Sub-kategori (collapsible agar halaman tetap ringkas) -->
+            <div class="border border-stone-300 bg-[#fbf9f4]">
+                <button type="button"
+                        @click="showDetails = !showDetails"
+                        :aria-expanded="showDetails"
+                        class="flex min-h-11 w-full items-center justify-between gap-3 px-4 py-3 text-left text-sm font-semibold text-stone-900 hover:bg-stone-200/40">
+                    <span>Rincian Struktur Soal &amp; Bobot Penilaian</span>
+                    <span class="shrink-0 text-xs font-medium text-red-800" x-text="showDetails ? 'Tutup' : 'Lihat rincian'"></span>
+                </button>
+
+                <div x-show="showDetails" x-cloak class="border-t border-stone-300 bg-white">
+                    <div class="divide-y divide-stone-200">
+                        @foreach($summary['sections'] as $section)
+                            <div class="p-4 {{ $section['enabled'] ? '' : 'bg-stone-50/70 text-stone-400' }}">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div class="min-w-0">
+                                        <div class="text-sm font-bold {{ $section['enabled'] ? 'text-stone-900' : 'line-through text-stone-500' }}">
                                             {{ $section['title'] }}
                                         </div>
                                         @if($section['enabled'] && !empty($section['subcategories']))
-                                            <div class="mt-1 flex flex-wrap gap-1.5">
-                                                @foreach($section['subcategories'] as $sub)
-                                                    <span class="rounded bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
-                                                        {{ $sub['label'] }}
-                                                    </span>
-                                                @endforeach
-                                            </div>
+                                            <p class="mt-1 text-xs leading-relaxed text-stone-600">
+                                                {{ implode(' · ', array_column($section['subcategories'], 'label')) }}
+                                            </p>
+                                        @elseif(!$section['enabled'])
+                                            <p class="mt-0.5 text-xs text-stone-500">Sesi mendengarkan dilewati sementara</p>
                                         @endif
-                                    </td>
-                                    <td class="px-5 py-4 font-semibold">
-                                        @if($section['enabled'])
-                                            <span x-text="selectedPackage ? (selectedPackage.counts['{{ $section['key'] }}'] + ' Soal') : '{{ $section['question_count'] }} Soal'"></span>
-                                        @else
-                                            {{ $section['question_count'] }} Soal
-                                        @endif
-                                    </td>
-                                    <td class="px-5 py-4">{{ $section['points_per_question'] }} Poin</td>
-                                    <td class="px-5 py-4">
-                                        @if($section['enabled'])
-                                            <span class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
-                                                Aktif (Urutan Asli PDF)
-                                            </span>
-                                        @else
-                                            <span class="inline-flex items-center rounded-full bg-stone-200 px-2.5 py-0.5 text-xs font-semibold text-slate-600">
-                                                Dilewati Sementara
-                                            </span>
-                                        @endif
-                                    </td>
-                                </tr>
-                            @endforeach
-                        </tbody>
-                        <tfoot class="bg-slate-900 text-white text-sm">
-                            <tr>
-                                <td class="px-5 py-3.5 font-bold">Total Paket Terpilih + Base Score (+{{ $summary['base_score'] }})</td>
-                                <td class="px-5 py-3.5 font-bold" x-text="selectedPackage ? (selectedPackage.counts.total + ' Soal') : '-'"></td>
-                                <td class="px-5 py-3.5 text-slate-300">-</td>
-                                <td class="px-5 py-3.5 font-extrabold text-rose-300" x-text="selectedPackage ? ('Maks ' + selectedPackage.max_score + ' Poin') : '-'"></td>
-                            </tr>
-                        </tfoot>
-                    </table>
+                                    </div>
+                                    <div class="shrink-0 text-right text-xs tabular-nums">
+                                        <div class="font-bold {{ $section['enabled'] ? 'text-stone-900' : 'text-stone-500' }}">
+                                            @if($section['enabled'])
+                                                <span x-text="selectedPackage ? (selectedPackage.counts['{{ $section['key'] }}'] + ' soal') : '{{ $section['question_count'] }} soal'"></span>
+                                            @else
+                                                {{ $section['question_count'] }} soal
+                                            @endif
+                                        </div>
+                                        <div class="text-stone-500">{{ $section['points_per_question'] }} poin/soal</div>
+                                    </div>
+                                </div>
+                            </div>
+                        @endforeach
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- KOLOM KANAN (LAPTOP): PANEL MULAI STICKY — LANGSUNG KLIK TANPA SCROLL -->
+        <aside class="hidden border border-stone-300 bg-white p-5 lg:sticky lg:top-24 lg:block">
+            <p class="text-xs font-bold uppercase tracking-wider text-stone-500">Paket Terpilih</p>
+            <h2 class="mt-1 font-jp text-xl font-extrabold wrap-anywhere text-stone-900"
+                x-text="selectedPackage ? selectedPackage.name : 'Belum tersedia'"></h2>
+            <p class="mt-0.5 truncate text-xs text-stone-500" x-text="selectedPackage?.source_file ?? ''"></p>
+
+            <dl class="mt-4 divide-y divide-stone-200 border-y border-stone-300 text-sm tabular-nums">
+                <div class="flex items-center justify-between py-2.5">
+                    <dt class="text-stone-600">Jumlah soal</dt>
+                    <dd class="font-bold text-stone-900" x-text="selectedPackage ? (selectedPackage.counts.total + ' soal') : '-'"></dd>
+                </div>
+                <div class="flex items-center justify-between py-2.5">
+                    <dt class="text-stone-600">Durasi ujian</dt>
+                    <dd class="font-bold text-stone-900">{{ $summary['metadata']['duration_minutes'] ?? 45 }} menit</dd>
+                </div>
+                <div class="flex items-center justify-between py-2.5">
+                    <dt class="text-stone-600">Skor maks (+{{ $summary['base_score'] }} dasar)</dt>
+                    <dd class="font-bold text-red-800" x-text="selectedPackage ? (selectedPackage.max_score + ' poin') : '-'"></dd>
+                </div>
+            </dl>
+
+            <!-- Ringkasan singkat 3 sesi aktif -->
+            <div class="mt-4 space-y-1.5 text-xs text-stone-600 tabular-nums">
+                @foreach($summary['sections'] as $section)
+                    @if($section['enabled'])
+                        <div class="flex items-center justify-between">
+                            <span>{{ $section['short_title'] ?? $section['title'] }}</span>
+                            <span class="font-semibold text-stone-800"
+                                  x-text="selectedPackage ? (selectedPackage.counts['{{ $section['key'] }}'] + ' × {{ $section['points_per_question'] }} poin') : '-'"></span>
+                        </div>
+                    @endif
+                @endforeach
+                <div class="flex items-center justify-between text-stone-400">
+                    <span class="line-through">Choukai (Listening)</span>
+                    <span>dilewati</span>
                 </div>
             </div>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-wrap items-center justify-between gap-3 border-t border-stone-200 pt-4">
-                <a href="{{ route('home') }}"
-                   class="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-stone-100 transition">
-                    &larr; Kembali ke Menu Utama
-                </a>
+            <form action="{{ route('exam.start') }}" method="POST" class="mt-5">
+                @csrf
+                <input type="hidden" name="package" :value="selectedSlug">
+                <button type="submit" :disabled="!selectedPackage"
+                        class="flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 bg-red-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-900 disabled:opacity-40">
+                    Mulai Simulasi Ujian &rarr;
+                </button>
+            </form>
 
-                <form action="{{ route('exam.start') }}" method="POST"
-                      class="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-2 border-t border-stone-200 bg-white px-3 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] shadow-lg sm:static sm:border-0 sm:p-0 sm:shadow-none">
-                    @csrf
-                    <input type="hidden" name="package" :value="selectedSlug">
-                    <div class="min-w-0 sm:hidden" aria-live="polite">
-                        <p class="text-xs font-medium text-slate-600">Paket terpilih</p>
-                        <p class="truncate font-jp text-sm font-bold text-slate-900" x-text="selectedPackage?.name ?? 'Belum tersedia'"></p>
-                    </div>
-                    <button type="submit" :disabled="!selectedPackage"
-                            class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-rose-600 px-3 py-2 text-sm font-bold text-white transition hover:bg-rose-700 disabled:opacity-40 sm:px-7 sm:py-3.5">
-                        <span class="sm:hidden">Mulai Ujian</span>
-                        <span class="hidden sm:inline">Mulai Paket: <span class="font-jp" x-text="selectedPackage?.name ?? ''"></span></span>
-                        <svg class="hidden h-4 w-4 sm:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                        </svg>
-                    </button>
-                </form>
-            </div>
-        </div>
+            <a href="{{ route('home') }}"
+               class="mt-3 block text-center text-xs font-semibold text-stone-600 hover:text-stone-900 hover:underline">
+                &larr; Kembali ke Beranda
+            </a>
+        </aside>
     </div>
+
+    <!-- TAB 2: RIWAYAT SKOR -->
+    <section x-show="examTab === 'history'" x-cloak class="mt-6">
+        <div class="border border-stone-300 bg-white p-4 sm:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
+                <div>
+                    <h2 class="font-serif text-xl font-extrabold text-stone-900">Riwayat Skor Simulasi</h2>
+                    <p class="mt-0.5 text-xs text-stone-600">Tersimpan otomatis di browser perangkat ini setiap kali Anda menyelesaikan simulasi ujian.</p>
+                </div>
+                <button x-show="history.length > 0" type="button" @click="clearHistory()"
+                        class="min-h-9 border border-stone-300 bg-[#fbf9f4] px-3 py-1 text-xs font-semibold text-stone-600 hover:text-red-800">
+                    Hapus Riwayat
+                </button>
+            </div>
+
+            <template x-if="history.length === 0">
+                <div class="py-8 text-center">
+                    <p class="text-sm text-stone-600">Belum ada riwayat simulasi ujian tersimpan di perangkat ini.</p>
+                    <button type="button" @click="examTab = 'packages'"
+                            class="mt-4 min-h-10 bg-red-800 px-5 py-2 text-xs font-semibold text-white hover:bg-red-900">
+                        Pilih Paket &amp; Mulai Ujian &rarr;
+                    </button>
+                </div>
+            </template>
+
+            <template x-if="history.length > 0">
+                <ul class="mt-2 divide-y divide-stone-200 text-sm">
+                    <template x-for="h in history" :key="h.key">
+                        <li class="flex flex-wrap items-center justify-between gap-2 py-3">
+                            <div class="min-w-0">
+                                <div class="font-jp text-sm font-bold wrap-anywhere text-stone-900" x-text="h.package_name"></div>
+                                <div class="text-xs text-stone-500" x-text="h.date + ' · Benar ' + h.total_correct + '/' + h.total_questions + ' soal'"></div>
+                            </div>
+                            <div class="shrink-0 text-right tabular-nums">
+                                <span class="text-sm font-extrabold" :class="h.passed ? 'text-emerald-800' : 'text-red-800'"
+                                      x-text="h.total_score + '/' + h.max_score + ' (' + h.percentage + '%)'"></span>
+                                <span class="block text-[11px] font-semibold" :class="h.passed ? 'text-emerald-700' : 'text-stone-500'"
+                                      x-text="h.passed ? 'LULUS' : 'BELUM LULUS'"></span>
+                            </div>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+        </div>
+    </section>
+
+    <!-- TAB 3: BANK SOAL SALAH -->
+    <section x-show="examTab === 'wrong'" x-cloak class="mt-6">
+        <div class="border border-stone-300 bg-white p-4 sm:p-6">
+            <div class="border-b border-stone-200 pb-3">
+                <h2 class="font-serif text-xl font-extrabold text-stone-900">Bank Soal Salah</h2>
+                <p class="mt-0.5 text-xs text-stone-600">Soal yang dijawab salah atau kosong saat simulasi otomatis dikumpulkan di sini untuk dilatih ulang.</p>
+            </div>
+
+            <template x-if="wrongBank.length === 0">
+                <div class="py-8 text-center">
+                    <p class="text-sm text-stone-600">Belum ada soal salah tersimpan.</p>
+                    <button type="button" @click="examTab = 'packages'"
+                            class="mt-4 min-h-10 bg-red-800 px-5 py-2 text-xs font-semibold text-white hover:bg-red-900">
+                        Kerjakan Simulasi Ujian &rarr;
+                    </button>
+                </div>
+            </template>
+
+            <template x-if="wrongBank.length > 0 && !drillActive">
+                <div class="mt-4 space-y-4">
+                    <p class="text-sm text-stone-700">
+                        Tersimpan <strong class="text-stone-900" x-text="wrongBank.length"></strong> soal untuk dilatih ulang. Jika berhasil dijawab benar, soal otomatis terhapus dari daftar ini.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" @click="startWrongDrill()"
+                                class="min-h-11 bg-red-800 px-5 py-2 text-xs font-semibold text-white transition hover:bg-red-900 sm:text-sm">
+                            Latihan Ulang Soal Salah &rarr;
+                        </button>
+                        <button type="button" @click="clearWrongBank()"
+                                class="min-h-11 border border-stone-300 bg-white px-4 py-2 text-xs font-semibold text-stone-600 hover:text-red-800">
+                            Kosongkan Daftar
+                        </button>
+                    </div>
+                </div>
+            </template>
+
+            <template x-if="drillActive && currentDrill">
+                <div class="mt-4 min-w-0 space-y-4">
+                    <div class="flex items-center justify-between gap-2 border-b border-stone-200 pb-2 text-xs text-stone-600">
+                        <span class="tabular-nums">Soal <strong class="text-stone-900" x-text="drillIndex + 1"></strong> / <span x-text="drillList.length"></span> · <span x-text="currentDrill.section_short_title"></span></span>
+                        <button type="button" @click="drillActive = false" class="font-semibold text-stone-500 hover:text-stone-900">Tutup</button>
+                    </div>
+
+                    <div x-show="currentDrill.passage" class="border border-stone-200 bg-[#fbf9f4] p-3 font-jp text-xs leading-relaxed whitespace-pre-line wrap-anywhere text-stone-800" x-html="currentDrill.passage"></div>
+                    <div x-show="currentDrill.image" class="border border-stone-200 bg-[#fbf9f4] p-2">
+                        <img :src="currentDrill.image" alt="Gambar soal" class="mx-auto max-h-48 w-auto object-contain">
+                    </div>
+                    <div class="font-jp text-sm font-bold leading-relaxed whitespace-pre-line wrap-anywhere text-stone-900 sm:text-base" x-html="currentDrill.question"></div>
+
+                    <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                        <template x-for="(opt, oIdx) in currentDrill.options" :key="drillIndex + '-' + oIdx">
+                            <button type="button" @click="answerDrill(oIdx)" :disabled="drillSelected !== null"
+                                    :class="drillOptionClass(oIdx)"
+                                    class="min-h-11 min-w-0 border px-3 py-2.5 text-left font-jp text-xs font-semibold wrap-anywhere transition sm:text-sm">
+                                <span x-html="opt"></span>
+                            </button>
+                        </template>
+                    </div>
+
+                    <div x-show="drillSelected !== null" x-cloak class="flex flex-col gap-2.5 border-t border-stone-200 pt-3 sm:flex-row sm:items-center sm:justify-between">
+                        <div class="min-w-0 space-y-1 text-xs">
+                            <p class="font-bold" :class="drillSelected === currentDrill.correct_index ? 'text-emerald-800' : 'text-red-800'"
+                               x-text="drillSelected === currentDrill.correct_index ? 'Benar! Soal ini dihapus dari daftar salah.' : 'Masih kurang tepat, soal tetap disimpan untuk diulang.'"></p>
+                            <p x-show="currentDrill.explanation" class="text-stone-600" x-text="currentDrill.explanation"></p>
+                        </div>
+                        <button type="button" @click="nextDrill()"
+                                class="min-h-10 shrink-0 bg-red-800 px-4 py-2 text-xs font-semibold text-white hover:bg-red-900">
+                            <span x-text="drillIndex + 1 >= drillList.length ? 'Selesai' : 'Berikutnya →'"></span>
+                        </button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </section>
+
+    <!-- BAR MULAI TETAP DI BAWAH (HP & TABLET < lg) -->
+    <form x-show="examTab === 'packages'" action="{{ route('exam.start') }}" method="POST"
+          class="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-3 border-t border-stone-300 bg-[#f6f2ea] px-4 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] lg:hidden">
+        @csrf
+        <input type="hidden" name="package" :value="selectedSlug">
+        <div class="min-w-0" aria-live="polite">
+            <p class="text-[11px] font-medium text-stone-500">
+                Paket terpilih · <span x-text="selectedPackage ? (selectedPackage.counts.total + ' soal') : ''"></span>
+            </p>
+            <p class="truncate font-jp text-sm font-bold text-stone-900" x-text="selectedPackage?.name ?? 'Belum tersedia'"></p>
+        </div>
+        <button type="submit" :disabled="!selectedPackage"
+                class="inline-flex min-h-11 shrink-0 cursor-pointer items-center justify-center bg-red-800 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-900 disabled:opacity-40">
+            Mulai Ujian &rarr;
+        </button>
+    </form>
 </div>
+
+<script>
+function examIndexApp(packages) {
+    return {
+        packages,
+        examTab: 'packages',
+        selectedSlug: (packages && packages[0]) ? packages[0].slug : '',
+        showDetails: false,
+        history: JSON.parse(localStorage.getItem('jft_exam_history') || '[]'),
+        wrongBank: JSON.parse(localStorage.getItem('jft_exam_wrong_bank') || '[]'),
+        drillActive: false,
+        drillList: [],
+        drillIndex: 0,
+        drillSelected: null,
+
+        get selectedPackage() {
+            return this.packages.find(p => p.slug === this.selectedSlug) || this.packages[0] || null;
+        },
+
+        get currentDrill() {
+            return this.drillList[this.drillIndex] || null;
+        },
+
+        bestForPackage(slug, name) {
+            const matches = this.history.filter(h => h.package_slug === slug || h.package_name === name);
+            if (matches.length === 0) return null;
+            return matches.reduce((best, cur) => (cur.percentage > best.percentage ? cur : best), matches[0]);
+        },
+
+        clearHistory() {
+            this.history = [];
+            localStorage.removeItem('jft_exam_history');
+        },
+
+        clearWrongBank() {
+            this.wrongBank = [];
+            this.drillActive = false;
+            localStorage.removeItem('jft_exam_wrong_bank');
+        },
+
+        startWrongDrill() {
+            if (this.wrongBank.length === 0) return;
+            this.drillList = [...this.wrongBank];
+            this.drillIndex = 0;
+            this.drillSelected = null;
+            this.drillActive = true;
+        },
+
+        answerDrill(idx) {
+            if (this.drillSelected !== null || !this.currentDrill) return;
+            this.drillSelected = idx;
+            if (idx === this.currentDrill.correct_index) {
+                this.wrongBank = this.wrongBank.filter(item => item.id !== this.currentDrill.id);
+                localStorage.setItem('jft_exam_wrong_bank', JSON.stringify(this.wrongBank));
+            }
+        },
+
+        nextDrill() {
+            if (this.drillIndex + 1 >= this.drillList.length) {
+                this.drillActive = false;
+                return;
+            }
+            this.drillIndex++;
+            this.drillSelected = null;
+        },
+
+        drillOptionClass(idx) {
+            if (this.drillSelected === null) {
+                return 'border-stone-300 bg-[#fbf9f4] text-stone-900 hover:border-red-800 hover:bg-white';
+            }
+            if (idx === this.currentDrill.correct_index) {
+                return 'border-emerald-700 bg-emerald-50 text-emerald-900';
+            }
+            if (idx === this.drillSelected) {
+                return 'border-red-800 bg-red-50 text-red-900';
+            }
+            return 'border-stone-200 bg-stone-50 text-stone-400';
+        }
+    };
+}
+</script>
 @endsection

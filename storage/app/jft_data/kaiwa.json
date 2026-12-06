@@ -1,0 +1,228 @@
+{
+  "situations": [
+    {
+      "slug": "work",
+      "title": "Di Tempat Kerja (職場)",
+      "description": "Ungkapan dasar saat masuk kantor, menerima tugas, pulang kerja, dan berbicara dengan atasan atau rekan.",
+      "expressions": [
+        { "jp": "おはようございます。", "meaning": "Selamat pagi (dipakai di tempat kerja kapan saja saat pertama bertemu hari itu).", "reply": "おはようございます。" },
+        { "jp": "おつかれさまでした。", "meaning": "Terima kasih atas kerja kerasnya (saat selesai kerja / bertemu rekan).", "reply": "おつかれさまでした。" },
+        { "jp": "おさきに しつれいします。", "meaning": "Permisi saya pulang duluan.", "reply": "おつかれさまでした。" },
+        { "jp": "しつれいします。", "meaning": "Permisi (saat masuk/keluar ruangan, menelepon, atau memotong pembicaraan).", "reply": "どうぞ。" },
+        { "jp": "かしこまりました。", "meaning": "Baik, saya mengerti (sangat sopan ke atasan/pelanggan).", "reply": "よろしく おねがいします。" },
+        { "jp": "しょうしょう おまちください。", "meaning": "Mohon tunggu sebentar.", "reply": "はい、わかりました。" },
+        { "jp": "もうしわけ ありません。", "meaning": "Mohon maaf yang sebesar-besarnya (sangat sopan).", "reply": "いいえ、だいじょうぶですよ。" }
+      ]
+    },
+    {
+      "slug": "shop",
+      "title": "Toko & Restoran (店・レストラン)",
+      "description": "Ungkapan saat memesan makanan, membayar di kasir, dan berbelanja di minimarket atau restoran.",
+      "expressions": [
+        { "jp": "いらっしゃいませ。", "meaning": "Selamat datang (ucapan staf toko/restoran).", "reply": "（Tidak perlu dibalas, cukup mengangguk/masuk）" },
+        { "jp": "すみません、ちゅうもんを おねがいします。", "meaning": "Permisi, saya mau pesan.", "reply": "はい、ただいま うかがいます。" },
+        { "jp": "おかいけいを おねがいします。", "meaning": "Tolong tagihannya / mau bayar.", "reply": "ぜんぶで 1,200えんに なります。" },
+        { "jp": "べつべつで おねがいします。", "meaning": "Tolong bayar terpisah (split bill).", "reply": "かしこまりました。" },
+        { "jp": "ふくろは いりません。", "meaning": "Tidak perlu kantong plastik.", "reply": "はい、わかりました。" },
+        { "jp": "いただきます。", "meaning": "Selamat makan (diucapkan sebelum makan).", "reply": "どうぞ、めしあがれ。" },
+        { "jp": "ごちそうさまでした。", "meaning": "Terima kasih atas makanannya (setelah makan).", "reply": "おそまつさまでした。" }
+      ]
+    },
+    {
+      "slug": "request",
+      "title": "Meminta Tolong & Menolak Halus",
+      "description": "Cara meminta izin, meminta bantuan dengan sopan, dan menolak ajakan secara halus khas Jepang.",
+      "expressions": [
+        { "jp": "すみませんが、もういちど いって いただけませんか。", "meaning": "Maaf, bisakah Anda mengatakannya sekali lagi?", "reply": "はい、いいですよ。" },
+        { "jp": "ここに すわっても いいですか。", "meaning": "Bolehkah saya duduk di sini?", "reply": "ええ、どうぞ。" },
+        { "jp": "そのひは ちょっと……。", "meaning": "Hari itu agak... (cara halus menolak ajakan di Jepang).", "reply": "そうですか。また こんどに しましょう。" },
+        { "jp": "ざんねんですが、ようじが あります。", "meaning": "Sayang sekali, saya ada urusan.", "reply": "わかりました。また つぎの きかいに。" },
+        { "jp": "いいえ、けっこうです。", "meaning": "Tidak, cukup / tidak usah (menolak tawaran dengan sopan).", "reply": "そうですか。" },
+        { "jp": "てつだいましょうか。", "meaning": "Mau saya bantu?", "reply": "ありがとうございます。おねがいします。" }
+      ]
+    },
+    {
+      "slug": "health",
+      "title": "Kesehatan & Rumah Sakit",
+      "description": "Ungkapan saat kurang enak badan, izin sakit, atau mendoakan teman yang sedang sakit.",
+      "expressions": [
+        { "jp": "おだいじに。", "meaning": "Semoga lekas sembuh (untuk orang yang sakit/terluka).", "reply": "ありがとうございます。" },
+        { "jp": "ぐあいが わるいです。", "meaning": "Badan saya terasa tidak enak.", "reply": "だいじょうぶですか。すこし やすんだほうが いいですよ。" },
+        { "jp": "ねつが あります。", "meaning": "Saya demam.", "reply": "びょういんへ いったほうが いいですね。" },
+        { "jp": "かぜを ひきました。", "meaning": "Saya masuk angin / flu.", "reply": "それは たいへんですね。おだいじに。" },
+        { "jp": "きょうは やすませて いただけませんか。", "meaning": "Bolehkah saya izin libur hari ini?", "reply": "わかりました。ゆっくり やすんでください。" }
+      ]
+    },
+    {
+      "slug": "visit",
+      "title": "Bertamu, Hadiah & Perayaan",
+      "description": "Etika bertamu ke rumah orang Jepang, memberikan oleh-oleh, dan mengucapkan selamat.",
+      "expressions": [
+        { "jp": "おじゃまします。", "meaning": "Permisi (saat masuk ke rumah orang lain).", "reply": "いらっしゃい。どうぞ おあがりください。" },
+        { "jp": "つまらないものですが、どうぞ。", "meaning": "Ini hanya hadiah kecil (ungkapan merendah saat memberi oleh-oleh).", "reply": "わあ、ありがとうございます。" },
+        { "jp": "そろそろ しつれいします。", "meaning": "Sudah saatnya saya pamit pulang.", "reply": "そうですか。また あそびに きてくださいね。" },
+        { "jp": "おめでとう ございます。", "meaning": "Selamat! (ulang tahun, kelulusan, pernikahan, lulus ujian).", "reply": "ありがとうございます。" },
+        { "jp": "おかげさまで、げんきです。", "meaning": "Berkat Anda / puji syukur, saya sehat.", "reply": "それは よかったですね。" }
+      ]
+    },
+    {
+      "slug": "aizuchi",
+      "title": "Aizuchi & Respons Cepat (あいづち)",
+      "description": "Kata-kata tanggapan singkat agar percakapan terdengar alami dan ramah.",
+      "expressions": [
+        { "jp": "そうですね。", "meaning": "Benar juga ya / Iya ya (setuju dengan lawan bicara).", "reply": "—" },
+        { "jp": "そうですか。", "meaning": "Oh, begitu ya (menerima informasi baru).", "reply": "—" },
+        { "jp": "よかったですね。", "meaning": "Syukurlah ya! (ikut senang mendengar kabar baik).", "reply": "ありがとうございます。" },
+        { "jp": "それは たいへんですね。", "meaning": "Wah, berat/repot sekali ya (berempati pada kesulitan orang lain).", "reply": "ええ、ほんとうに。" },
+        { "jp": "どういたしまして。", "meaning": "Sama-sama (balasan dari ありがとうございます).", "reply": "—" },
+        { "jp": "とんでもないです。", "meaning": "Tidak apa-apa / Tidak seberapa (balasan merendah saat dipuji atau diberi terima kasih).", "reply": "—" }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "situation": "work",
+      "context": "Anda selesai kerja lebih dulu dari rekan-rekan di kantor dan hendak pulang.",
+      "lineA": "（Mau pulang duluan dari kantor）",
+      "answer": "おさきに しつれいします。",
+      "options": ["おさきに しつれいします。", "おじゃまします。", "ごちそうさまでした。", "いらっしゃいませ。"],
+      "explain": "Saat pulang kerja lebih dulu, ucapkan おさきに しつれいします (permisi pulang duluan)."
+    },
+    {
+      "id": 2,
+      "situation": "work",
+      "context": "Rekan kerja berkata: 「おさきに しつれいします。」",
+      "lineA": "A: おさきに しつれいします。",
+      "answer": "おつかれさまでした。",
+      "options": ["おつかれさまでした。", "いただきます。", "おめでとうございます。", "おだいじに。"],
+      "explain": "Balasan paling alami saat rekan pulang kerja adalah おつかれさまでした。"
+    },
+    {
+      "id": 3,
+      "situation": "health",
+      "context": "Teman Anda berkata bahwa ia sedang demam dan masuk angin.",
+      "lineA": "A: きのうから かぜを ひいて、ねつが あるんです。",
+      "answer": "それは たいへんですね。おだいじに。",
+      "options": ["それは たいへんですね。おだいじに。", "おめでとうございます。", "ごちそうさまでした。", "おさきに しつれいします。"],
+      "explain": "Untuk orang yang sedang sakit, ucapkan empati それは たいへんですね dan おだいじに (semoga lekas sembuh)."
+    },
+    {
+      "id": 4,
+      "situation": "visit",
+      "context": "Anda baru sampai di depan pintu dan hendak masuk ke rumah teman Jepang.",
+      "lineA": "A: いらっしゃい！どうぞ はいってください。",
+      "answer": "おじゃまします。",
+      "options": ["おじゃまします。", "おつかれさまでした。", "いってきます。", "ただいま。"],
+      "explain": "Saat masuk ke rumah orang lain, ucapkan おじゃまします (permisi mengganggu)."
+    },
+    {
+      "id": 5,
+      "situation": "visit",
+      "context": "Anda memberikan oleh-oleh dari Indonesia kepada tuan rumah.",
+      "lineA": "（Menyerahkan oleh-oleh）",
+      "answer": "つまらないものですが、どうぞ。",
+      "options": ["つまらないものですが、どうぞ。", "ごちそうさまでした。", "おかいけいを おねがいします。", "どういたしまして。"],
+      "explain": "Ungkapan sopan merendah saat memberi hadiah/oleh-oleh adalah つまらないものですが、どうぞ。"
+    },
+    {
+      "id": 6,
+      "situation": "shop",
+      "context": "Anda baru selesai makan di restoran dan hendak meninggalkan meja.",
+      "lineA": "（Selesai makan di restoran / rumah teman）",
+      "answer": "ごちそうさまでした。",
+      "options": ["ごちそうさまでした。", "いただきます。", "おじゃまします。", "いらっしゃいませ。"],
+      "explain": "Setelah selesai makan, ucapkan ごちそうさまでした (terima kasih atas makanannya)."
+    },
+    {
+      "id": 7,
+      "situation": "shop",
+      "context": "Di kasir minimarket, staf bertanya apakah Anda butuh kantong plastik, dan Anda tidak butuh.",
+      "lineA": "A: ふくろは ごりように なりますか。",
+      "answer": "いいえ、ふくろは いりません。",
+      "options": ["いいえ、ふくろは いりません。", "おさきに しつれいします。", "おだいじに。", "おめでとうございます。"],
+      "explain": "Untuk menolak kantong plastik di kasir, gunakan ふくろは いりません atau だいじょうぶです。"
+    },
+    {
+      "id": 8,
+      "situation": "request",
+      "context": "Teman mengajak makan malam hari Jumat, tapi Anda tidak bisa ikut dan ingin menolak dengan halus.",
+      "lineA": "A: きんようびの よる、いっしょに たべませんか。",
+      "answer": "すみません、きんようびは ちょっと……。",
+      "options": ["すみません、きんようびは ちょっと……。", "いいえ、たべたくないです。", "ごちそうさまでした。", "おつかれさまでした。"],
+      "explain": "Di Jepang, menolak ajakan secara halus memakai pola 「〜は ちょっと……」 (hari itu agak...)."
+    },
+    {
+      "id": 9,
+      "situation": "request",
+      "context": "Anda tidak sempat menangkap ucapan lawan bicara karena terlalu cepat.",
+      "lineA": "（Ingin meminta lawan bicara mengulang ucapannya）",
+      "answer": "すみませんが、もういちど いって いただけませんか。",
+      "options": ["すみませんが、もういちど いって いただけませんか。", "もういちど いわないでください。", "そろそろ しつれいします。", "かしこまりました。"],
+      "explain": "Untuk meminta orang mengulang dengan sopan: もういちど いって いただけませんか。"
+    },
+    {
+      "id": 10,
+      "situation": "aizuchi",
+      "context": "Teman memberi kabar gembira bahwa ia lulus ujian JFT-Basic.",
+      "lineA": "A: JFTに ごうかくしました！",
+      "answer": "わあ、よかったですね！おめでとうございます。",
+      "options": ["わあ、よかったですね！おめでとうございます。", "それは たいへんですね。", "おだいじに。", "もうしわけありません。"],
+      "explain": "Saat mendengar kabar baik, balas dengan よかったですね dan おめでとうございます。"
+    },
+    {
+      "id": 11,
+      "situation": "aizuchi",
+      "context": "Atasan memuji bahasa Jepang Anda sangat pandai.",
+      "lineA": "A: にほんごが とても じょうずですね。",
+      "answer": "いいえ、まだまだです。",
+      "options": ["いいえ、まだまだです。", "はい、わたしは じょうずです。", "どういたしまして。", "ごちそうさまでした。"],
+      "explain": "Dalam budaya Jepang, balasan sopan saat dipuji adalah merendah: いいえ、まだまだです (tidak, saya masih jauh/masih belajar)."
+    },
+    {
+      "id": 12,
+      "situation": "visit",
+      "context": "Anda sudah cukup lama bertamu di rumah teman dan ingin pamit pulang.",
+      "lineA": "（Sudah sore dan ingin pamit pulang dari rumah teman）",
+      "answer": "そろそろ しつれいします。",
+      "options": ["そろそろ しつれいします。", "おじゃまします。", "いらっしゃいませ。", "いただきます。"],
+      "explain": "Saat hendak pamit pulang dari rumah orang lain, ucapkan そろそろ しつれいします。"
+    },
+    {
+      "id": 13,
+      "situation": "aizuchi",
+      "context": "Teman bercerita bahwa kemarin dompetnya hilang di kereta.",
+      "lineA": "A: きのう でんしゃで さいふを なくして しまったんです。",
+      "answer": "えっ、それは たいへんでしたね。",
+      "options": ["えっ、それは たいへんでしたね。", "それは よかったですね。", "おめでとうございます。", "おかげさまで。"],
+      "explain": "Untuk menunjukkan simpati atas kejadian buruk yang sudah terjadi, gunakan それは たいへんでしたね。"
+    },
+    {
+      "id": 14,
+      "situation": "visit",
+      "context": "Lama tidak bertemu, kenalan Anda bertanya kabar Anda.",
+      "lineA": "A: おひさしぶりです。おげんきですか。",
+      "answer": "はい、おかげさまで げんきです。",
+      "options": ["はい、おかげさまで げんきです。", "はい、おだいじに。", "はい、けっこうです。", "はい、おじゃまします。"],
+      "explain": "Ungkapan sopan untuk menjawab pertanyaan kabar adalah おかげさまで げんきです。"
+    },
+    {
+      "id": 15,
+      "situation": "work",
+      "context": "Anda terlambat datang ke rapat dan ingin meminta maaf dengan sangat sopan kepada atasan.",
+      "lineA": "（Terlambat masuk ruang rapat）",
+      "answer": "おくれて もうしわけ ありません。",
+      "options": ["おくれて もうしわけ ありません。", "おくれて ありがとうございます。", "おくれて おさきに しつれいします。", "おくれて よかったですね。"],
+      "explain": "Untuk meminta maaf secara formal di tempat kerja: おくれて もうしわけ ありません。"
+    },
+    {
+      "id": 16,
+      "situation": "request",
+      "context": "Teman menawari tambah kopi, tetapi Anda sudah cukup.",
+      "lineA": "A: コーヒー、もういっぱいは いかがですか。",
+      "answer": "いいえ、けっこうです。ありがとうございます。",
+      "options": ["いいえ、けっこうです。ありがとうございます。", "いいえ、いりませんよ！", "はい、おだいじに。", "はい、おじゃまします。"],
+      "explain": "Menolak tawaran makanan/minuman dengan sopan memakai いいえ、けっこうです (tidak, sudah cukup)."
+    }
+  ]
+}
